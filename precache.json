@@ -1,5 +1,5 @@
 {
-  "version": "3707f8f26668",
+  "version": "1831b42d8fd9",
   "archivos": [
     "assets/accesorios/antifaz-cabeza.png",
     "assets/accesorios/antorcha-delante.png",
@@ -314,6 +314,12 @@
     "data/lecciones/u14.js",
     "data/lecciones/u15.js",
     "data/lecciones/u16.js",
+    "data/lecciones/u17.js",
+    "data/lecciones/u18.js",
+    "data/lecciones/u19.js",
+    "data/lecciones/u20.js",
+    "data/lecciones/u21.js",
+    "data/lecciones/u22.js",
     "data/lecciones/v01.js",
     "data/lecciones/v02.js",
     "data/lecciones/v03.js",

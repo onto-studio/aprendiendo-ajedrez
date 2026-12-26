@@ -32,12 +32,18 @@ const AVENTURA = [
   { id: 'u07', titulo: 'El peón', icono: 'wp', accesorio: { id: 'botas', nombre: 'Botas veloces' } },
   { id: 'u08', titulo: 'Capturar y valor', icono: 'balanza', accesorio: { id: 'gafas', nombre: 'Gafas de sabio' } },
   { id: 'u16', titulo: 'Piezas sin defensa', icono: 'ojo' },
+  { id: 'u17', titulo: '¿Qué amenaza?', icono: 'alerta' },
+  { id: 'u18', titulo: 'Contar ataques y defensas', icono: 'balanza' },
   { id: 'u09', titulo: 'Jaque', icono: 'alerta', accesorio: { id: 'antorcha', nombre: 'Antorcha' } },
   { id: 'u10', titulo: 'Jaque mate', icono: 'mate', accesorio: { id: 'espada', nombre: 'Espada de madera' } },
   { id: 'u11', titulo: 'Ahogado y tablas', icono: 'tablas', accesorio: { id: 'banderin', nombre: 'Banderín' } },
+  { id: 'u19', titulo: 'La escalera: dos torres', icono: 'wr' },
+  { id: 'u20', titulo: 'Dama y rey contra rey', icono: 'wq' },
   { id: 'u12', titulo: 'Jugadas especiales', icono: 'magia', accesorio: { id: 'varita', nombre: 'Varita de mago' } },
+  { id: 'u21', titulo: 'Leer y anotar jugadas', icono: 'libro' },
   { id: 'u13', titulo: 'Empezar la partida', icono: 'cohete', accesorio: { id: 'mochila', nombre: 'Mochila aventurera' } },
   { id: 'u14', titulo: 'Primeras tácticas', icono: 'rayo', accesorio: { id: 'antifaz', nombre: 'Antifaz de héroe' } },
+  { id: 'u22', titulo: 'Tu primer torneo', icono: 'trofeo' },
   { id: 'u15', titulo: 'La gran partida', icono: 'trofeo', accesorio: { id: 'trono', nombre: 'Trono dorado' } },
 ].map((u) => ({ ...u, disponible: true }));
 

@@ -2,7 +2,7 @@
 // Ahogado: el rival NO está en jaque, pero no tiene ninguna jugada legal. Es empate (tablas), no victoria.
 // Regla de oro: si vas ganando, déjale al rey rival una jugada... o da mate.
 // Los ejercicios 'mate1' tienen una jugada tentadora que AHOGA y otra que da mate.
-// Las otras tablas (acuerdo, pocas piezas, repetición) solo se explican, sin ejercicios.
+// Las otras tablas (acuerdo, pocas piezas, triple repetición, 50 jugadas) solo se explican, sin ejercicios.
 // revisaDefensa:false en todo: la dama queda al lado del rey rival y aquí no es lo que se quiere enseñar.
 
 const DAMA_G2 = '7k/8/5K2/8/8/8/6Q1/8 w - - 0 1';
@@ -14,7 +14,7 @@ const PISTA_NO_MATE = 'Eso no es mate. ¡Busca la jugada que deja al rey en jaqu
 
 export default {
   id: 'u11',
-  numero: 12,
+  numero: 14,
   titulo: 'Ahogado y tablas',
   diapositivas: [
     {
@@ -127,7 +127,8 @@ export default {
         { di: 'Si los dos jugadores quieren, pueden empatar.', hacer: [] },
         { di: 'La segunda: faltan piezas para dar mate.', hacer: [{ limpiar: true }, { marcar: 'c1', tipo: 'luz' }] },
         { di: 'Un rey y un alfil contra un rey no pueden dar mate.', hacer: [{ marcar: ['e1', 'e8'], tipo: 'pista' }] },
-        { di: 'La tercera: repetir la misma posición varias veces.', hacer: [{ reiniciar: true }, { flecha: ['c1', 'b2'] }, { flecha: ['b2', 'c1'] }] },
+        { di: 'La tercera: que la misma posición salga tres veces.', hacer: [{ reiniciar: true }, { flecha: ['c1', 'b2'] }, { flecha: ['b2', 'c1'] }] },
+        { di: 'La cuarta: 50 jugadas de cada uno sin capturar ni mover peones.', hacer: [{ limpiar: true }] },
         { di: 'En tablas nadie gana. Cada uno se lleva medio punto.', hacer: [] },
       ],
     },
