@@ -12,7 +12,7 @@ const PAREJA = '6k1/8/4n3/8/2B5/4B3/8/6K1 w - - 0 1';
 
 export default {
   id: 's22',
-  numero: 22,
+  numero: 32,
   titulo: 'La pareja de alfiles',
   diapositivas: [
     {

@@ -15,7 +15,7 @@ const W14 = '1r1q2k1/4b1pp/p1rp1p2/1p1NpP2/P3P3/2PQ4/1P4PP/R4R1K w - - 1 23';
 
 export default {
   id: 's27',
-  numero: 27,
+  numero: 37,
   titulo: 'Dos debilidades',
   diapositivas: [
     {

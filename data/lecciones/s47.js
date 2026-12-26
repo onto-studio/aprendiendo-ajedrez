@@ -1,0 +1,152 @@
+// Superaventura: acercar el rey con jaques; peones de alfil y de torre.
+// Línea real: Schian – Illijin, abierto de Berna, 1996 (jugadas de los PGN de Eric).
+// Ejercicios comprobados con python-chess y Stockfish 17 (profundidad 15). Textos de Capi originales (CC BY 4.0).
+// Stockfish (blancas; + favorece a las blancas), profundidad hasta 22, tras cada jugada pedida:
+//   e2 Kc6: mate blanco en 16; e3 Kd3: mate blanco en 6; e4 Qc4+: mate blanco en 4; e5 Qg5+: mate blanco en 3;
+//   línea: empieza mate blanco en 10, termina mate blanco en 7.
+
+export default {
+  id: 's47',
+  numero: 12,
+  titulo: 'Dama contra peón en séptima',
+  diapositivas: [
+    {
+      tipo: 'portada',
+      titulo: 'Dama contra peón',
+      texto: 'Un peón a punto de coronar. Tu dama lo frena y tu rey llega.',
+      estado: 'contento',
+    },
+    {
+      tipo: 'explicacion',
+      fen: '6Q1/8/1K6/8/8/8/3pk3/8 w - - 0 1',
+      modo: 'suelta',
+      pasos: [
+        { di: 'El peón negro está a un paso de coronar.', hacer: [{ marcar: ['d2', 'd1'], tipo: 'pista' }] },
+        { di: 'La dama da jaques hasta que el rey negro se pone delante.', hacer: [{ flecha: ['g8', 'e6'] }] },
+        { di: 'Con el rey delante del peón, ganas un turno para tu rey.', hacer: [{ limpiar: true }, { marcar: 'd1', tipo: 'sol' }] },
+        { di: 'Se repite hasta que tu rey llega a ayudar.', hacer: [{ limpiar: true }, { flecha: ['b6', 'c5'] }] },
+      ],
+    },
+    {
+      tipo: 'tuTurno',
+      ejercicio: {
+        id: 's47-e1',
+        tipo: 'toca',
+        modo: 'ajedrez',
+        fen: '8/K5Q1/8/8/8/8/2kp4/8 w - - 0 1',
+        objetivo: 'toca',
+        acepta: { lista: ['d1'] },
+        solucion: ['d1'],
+        enunciado: 'Toca la casilla donde quieres que se meta el rey negro.',
+        explicacion: 'Si el rey está en d1, el peón no puede coronar.',
+        pistas: { 'toca-otra': 'Es la casilla de coronar.' },
+      },
+    },
+    {
+      tipo: 'tuTurno',
+      ejercicio: {
+        id: 's47-e2',
+        tipo: 'mueve',
+        modo: 'ajedrez',
+        fen: '8/1K6/8/8/8/4Q3/3p4/3k4 w - - 0 1',
+        objetivo: 'llega',
+        solucion: ['b7c6'],
+        enunciado: 'Acerca tu rey: un paso en diagonal hacia el centro.',
+        explicacion: 'Cada turno libre es un paso hacia el peón.',
+        pieza: 'b7',
+        destino: 'c6',
+        pistas: { 'no-cumple-objetivo': 'Camina con el rey hacia el centro.', 'pieza-no-corresponde': 'Camina con el rey hacia el centro.' },
+      },
+    },
+    {
+      tipo: 'explicacion',
+      fen: '8/8/2K5/8/8/6Q1/5p2/7k w - - 0 1',
+      modo: 'suelta',
+      pasos: [
+        { di: 'Ojo con el peón de alfil (columnas c y f).', hacer: [{ marcar: 'f2', tipo: 'pista' }] },
+        { di: 'El rey negro se esconde en la esquina y deja el peón.', hacer: [{ marcar: 'h1', tipo: 'sol' }] },
+        {
+          di: 'Si la dama lo come, es ahogado. ¡Tablas!',
+          hacer: [{ limpiar: true }, { mover: ['g3', 'f2'] }, { marcar: 'h1', tipo: 'objetivo' }],
+        },
+        { di: 'Con el peón de torre (a y h) pasa algo parecido.', hacer: [{ limpiar: true }] },
+      ],
+    },
+    {
+      tipo: 'desafio',
+      titulo: 'Jaques y pasos',
+      ejercicios: [
+        {
+          id: 's47-e3',
+          tipo: 'mueve',
+          modo: 'ajedrez',
+          fen: '8/8/8/8/4K3/Q7/3p4/3k4 w - - 0 1',
+          objetivo: 'llega',
+          solucion: ['e4d3'],
+          enunciado: 'Acerca tu rey: ponlo en la columna del peón, pegado a él.',
+          explicacion: 'El rey y la dama rodean al peón.',
+          pieza: 'e4',
+          destino: 'd3',
+          pistas: { 'no-cumple-objetivo': 'Busca la columna d.', 'pieza-no-corresponde': 'Busca la columna d.' },
+        },
+        {
+          id: 's47-e4',
+          tipo: 'mueve',
+          modo: 'ajedrez',
+          fen: '8/8/8/8/Q7/4K3/3p4/2k5 w - - 0 1',
+          objetivo: 'llega',
+          solucion: ['a4c4'],
+          enunciado: 'Da jaque desde c4 para apartar al rey negro.',
+          explicacion: 'El rey negro tiene que apartarse de la defensa.',
+          pieza: 'a4',
+          destino: 'c4',
+          pistas: { 'no-cumple-objetivo': 'Jaque por la columna c.', 'pieza-no-corresponde': 'Jaque por la columna c.' },
+        },
+        {
+          id: 's47-e5',
+          tipo: 'mueve',
+          modo: 'ajedrez',
+          fen: '8/8/8/3Q4/8/8/4K2p/6k1 w - - 0 1',
+          objetivo: 'llega',
+          solucion: ['d5g5'],
+          enunciado: 'Da jaque por la columna g, desde la fila 5.',
+          explicacion: 'El rey tiene que ir a la esquina.',
+          pieza: 'd5',
+          destino: 'g5',
+          pistas: { 'no-cumple-objetivo': 'La dama se pone en la columna g.', 'pieza-no-corresponde': 'La dama se pone en la columna g.' },
+        },
+        {
+          id: 's47-e6',
+          tipo: 'toca',
+          modo: 'ajedrez',
+          fen: '8/8/3K4/8/1Q6/8/p7/k7 w - - 0 1',
+          objetivo: 'toca',
+          acepta: { lista: ['a2'] },
+          solucion: ['a2'],
+          enunciado: 'Toca el peón que puede salvar a las negras con un ahogado.',
+          explicacion: 'Los peones de la orilla dan refugio en la esquina.',
+          pistas: { 'toca-otra': 'Está en la columna a.' },
+        },
+      ],
+    },
+    {
+      tipo: 'linea',
+      id: 's47-linea',
+      titulo: 'El rey llega a tiempo',
+      cabecera: 'Schian – Illijin · abierto de Berna, 1996',
+      fen: '6Q1/8/8/8/8/3K4/6kp/8 b - - 0 58',
+      lado: 'w',
+      intro: 'Partida real de 1996. Las negras tienen un peón en h2. Como el rey blanco está cerca, la dama gana.',
+      pasos: [
+        { san: 'Kh1 Qd5+', di: 'El rey negro protege el peón y la dama empieza con los jaques.', hacer: [{ flecha: ['d5', 'h1'] }] },
+        { san: 'Kg1 Qd4+', di: 'La dama se acerca dando jaque, sin permitir que el peón corone.' },
+        {
+          san: 'Kg2 Ke2',
+          di: 'Con el rey blanco al lado ya no hay escondite. Las negras no pueden salvarse.',
+          hacer: [{ marcar: 'e2', tipo: 'sol' }],
+        },
+      ],
+    },
+    { tipo: 'premio', texto: '¡Ya sabes frenar un peón con la dama!' },
+  ],
+};

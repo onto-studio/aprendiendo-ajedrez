@@ -17,7 +17,7 @@ const TORRE = '6k1/5ppp/8/8/8/R7/5PPP/6K1 w - - 0 1';
 
 export default {
   id: 's28',
-  numero: 28,
+  numero: 38,
   titulo: 'Cambia de flanco',
   diapositivas: [
     {

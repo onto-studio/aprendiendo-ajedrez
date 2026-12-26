@@ -13,7 +13,7 @@ const ATACADO = '2r3k1/pp3ppp/8/8/2PP4/8/P4PPP/R5K1 w - - 0 1';
 
 export default {
   id: 's12',
-  numero: 12,
+  numero: 21,
   titulo: 'Peones colgantes',
   diapositivas: [
     {

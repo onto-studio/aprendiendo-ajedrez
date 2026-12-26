@@ -14,7 +14,7 @@ const BLOQUEO = 'r4rk1/pp3ppp/2n2n2/3pp3/3PP3/2N2N2/PPP2PPP/R1B2RK1 w - - 0 1';
 
 export default {
   id: 's21',
-  numero: 21,
+  numero: 31,
   titulo: 'Torres unidas',
   diapositivas: [
     {

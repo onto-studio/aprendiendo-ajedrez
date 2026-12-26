@@ -13,7 +13,7 @@ const FEN_42 = '1r2br2/1k2q2p/2p1p3/1pPpPp2/pP1N1P2/P3P2P/4Q1RK/2R5 w - - 2 42';
 
 export default {
   id: 's06',
-  numero: 6,
+  numero: 15,
   titulo: 'Alfil bueno, alfil malo',
   diapositivas: [
     {

@@ -1,5 +1,9 @@
 // Unidad: encerrar al rey con la dama, acercar el propio y dar mate sin ahogar.
 // Posiciones comprobadas con python-chess y Stockfish 17. Textos de Capi originales (CC BY 4.0).
+// Stockfish (blancas; + favorece a las blancas), profundidad hasta 22, tras cada jugada pedida:
+//   e1 Qd3: mate blanco en 8; e2 Qe4: mate blanco en 7; e4 Kf6: mate blanco en 1; e5 Qb8#: mate; e6 Qa8#: mate;
+//   e7 Qc8#: mate; e8 Qe2#: mate; e9 Qh1#: mate; e10 Qxd8+: mate blanco en 11; e11 Qb1#: mate;
+//   práctica (gana): posición mate blanco en 7.
 
 export default {
   id: 'u20',
@@ -42,7 +46,7 @@ export default {
         fen: '8/8/5k2/8/8/3Q4/8/7K w - - 0 1',
         objetivo: 'llega',
         solucion: ['d3e4'],
-        enunciado: 'El rey se movió a f6. Cópialo: otra vez a un salto de caballo.',
+        enunciado: 'El rey fue a f6. Copia su paso: mueve tu dama igual que se movió él.',
         explicacion: 'La dama lo sigue como una sombra y la caja se achica.',
         pieza: 'd3',
         destino: 'e4',
@@ -88,7 +92,7 @@ export default {
         fen: '5k2/3Q4/8/4K3/8/8/8/8 w - - 0 1',
         objetivo: 'llega',
         solucion: ['e5f6'],
-        enunciado: 'El rey negro está encerrado arriba. Acerca tu rey.',
+        enunciado: 'Acerca tu rey: ponlo en la columna del rey negro, dos filas más abajo.',
         explicacion: 'La dama sola no da mate: necesita a su rey.',
         pieza: 'e5',
         destino: 'f6',

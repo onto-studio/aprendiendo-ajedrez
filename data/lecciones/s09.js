@@ -14,7 +14,7 @@ const FEN_21 = '2r1r1k1/1b3pp1/pq2nn1p/1p6/3p4/P1N1PB2/1PQR1PPP/2R1B1K1 w - - 0 
 
 export default {
   id: 's09',
-  numero: 9,
+  numero: 18,
   titulo: 'El peón aislado',
   diapositivas: [
     {

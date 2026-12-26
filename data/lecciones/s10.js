@@ -17,7 +17,7 @@ const FEN_20 = '1k1r3r/qp1bb3/p2ppp2/7p/N3P3/1P3R2/1PPQB1PP/1K1R4 w - - 0 20';
 
 export default {
   id: 's10',
-  numero: 10,
+  numero: 19,
   titulo: 'Peones doblados',
   diapositivas: [
     {

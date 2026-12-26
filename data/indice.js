@@ -674,6 +674,44 @@ export const INDICE = {
       "s02-e7"
     ]
   },
+  "s50": {
+    "estrellas": [
+      "s50-e1",
+      "s50-e2",
+      "s50-e3",
+      "s50-e4",
+      "s50-e5",
+      "s50-e6",
+      "s50-linea"
+    ],
+    "ejercicios": [
+      "s50-e1",
+      "s50-e2",
+      "s50-e3",
+      "s50-e4",
+      "s50-e5",
+      "s50-e6"
+    ]
+  },
+  "s51": {
+    "estrellas": [
+      "s51-e1",
+      "s51-e2",
+      "s51-e3",
+      "s51-e4",
+      "s51-e5",
+      "s51-e6",
+      "s51-linea"
+    ],
+    "ejercicios": [
+      "s51-e1",
+      "s51-e2",
+      "s51-e3",
+      "s51-e4",
+      "s51-e5",
+      "s51-e6"
+    ]
+  },
   "s03": {
     "estrellas": [
       "s03-e1",
@@ -693,6 +731,145 @@ export const INDICE = {
       "s03-e5",
       "s03-e6",
       "s03-e7"
+    ]
+  },
+  "s41": {
+    "estrellas": [
+      "s41-e1",
+      "s41-e2",
+      "s41-e3",
+      "s41-e4",
+      "s41-e5",
+      "s41-e6",
+      "s41-e7",
+      "s41-linea",
+      "s41-partida-dificil"
+    ],
+    "ejercicios": [
+      "s41-e1",
+      "s41-e2",
+      "s41-e3",
+      "s41-e4",
+      "s41-e5",
+      "s41-e6",
+      "s41-e7"
+    ]
+  },
+  "s42": {
+    "estrellas": [
+      "s42-e1",
+      "s42-e2",
+      "s42-e3",
+      "s42-e4",
+      "s42-e5",
+      "s42-e6",
+      "s42-linea"
+    ],
+    "ejercicios": [
+      "s42-e1",
+      "s42-e2",
+      "s42-e3",
+      "s42-e4",
+      "s42-e5",
+      "s42-e6"
+    ]
+  },
+  "s36": {
+    "estrellas": [
+      "s36-e1",
+      "s36-e2",
+      "s36-e3",
+      "s36-e4",
+      "s36-e5",
+      "s36-e6",
+      "s36-e7",
+      "s36-linea"
+    ],
+    "ejercicios": [
+      "s36-e1",
+      "s36-e2",
+      "s36-e3",
+      "s36-e4",
+      "s36-e5",
+      "s36-e6",
+      "s36-e7"
+    ]
+  },
+  "s43": {
+    "estrellas": [
+      "s43-e1",
+      "s43-e2",
+      "s43-e3",
+      "s43-e4",
+      "s43-e5",
+      "s43-e6",
+      "s43-linea",
+      "s43-partida-dificil"
+    ],
+    "ejercicios": [
+      "s43-e1",
+      "s43-e2",
+      "s43-e3",
+      "s43-e4",
+      "s43-e5",
+      "s43-e6"
+    ]
+  },
+  "s44": {
+    "estrellas": [
+      "s44-e1",
+      "s44-e2",
+      "s44-e3",
+      "s44-e4",
+      "s44-e5",
+      "s44-e6",
+      "s44-linea"
+    ],
+    "ejercicios": [
+      "s44-e1",
+      "s44-e2",
+      "s44-e3",
+      "s44-e4",
+      "s44-e5",
+      "s44-e6"
+    ]
+  },
+  "s45": {
+    "estrellas": [
+      "s45-e1",
+      "s45-e2",
+      "s45-e3",
+      "s45-e4",
+      "s45-e5",
+      "s45-e6",
+      "s45-linea"
+    ],
+    "ejercicios": [
+      "s45-e1",
+      "s45-e2",
+      "s45-e3",
+      "s45-e4",
+      "s45-e5",
+      "s45-e6"
+    ]
+  },
+  "s47": {
+    "estrellas": [
+      "s47-e1",
+      "s47-e2",
+      "s47-e3",
+      "s47-e4",
+      "s47-e5",
+      "s47-e6",
+      "s47-linea"
+    ],
+    "ejercicios": [
+      "s47-e1",
+      "s47-e2",
+      "s47-e3",
+      "s47-e4",
+      "s47-e5",
+      "s47-e6"
     ]
   },
   "s04": {
@@ -1006,6 +1183,25 @@ export const INDICE = {
       "s18-e6"
     ]
   },
+  "s46": {
+    "estrellas": [
+      "s46-e1",
+      "s46-e2",
+      "s46-e3",
+      "s46-e4",
+      "s46-e5",
+      "s46-e6",
+      "s46-linea"
+    ],
+    "ejercicios": [
+      "s46-e1",
+      "s46-e2",
+      "s46-e3",
+      "s46-e4",
+      "s46-e5",
+      "s46-e6"
+    ]
+  },
   "s19": {
     "estrellas": [
       "s19-e1",
@@ -1303,6 +1499,25 @@ export const INDICE = {
       "s33-e6"
     ]
   },
+  "s53": {
+    "estrellas": [
+      "s53-e1",
+      "s53-e2",
+      "s53-e3",
+      "s53-e4",
+      "s53-e5",
+      "s53-e6",
+      "s53-linea"
+    ],
+    "ejercicios": [
+      "s53-e1",
+      "s53-e2",
+      "s53-e3",
+      "s53-e4",
+      "s53-e5",
+      "s53-e6"
+    ]
+  },
   "s34": {
     "estrellas": [
       "s34-e1",
@@ -1324,6 +1539,25 @@ export const INDICE = {
       "s34-e6",
       "s34-e7",
       "s34-e8"
+    ]
+  },
+  "s52": {
+    "estrellas": [
+      "s52-e1",
+      "s52-e2",
+      "s52-e3",
+      "s52-e4",
+      "s52-e5",
+      "s52-e6",
+      "s52-linea"
+    ],
+    "ejercicios": [
+      "s52-e1",
+      "s52-e2",
+      "s52-e3",
+      "s52-e4",
+      "s52-e5",
+      "s52-e6"
     ]
   },
   "s35": {
@@ -1349,27 +1583,6 @@ export const INDICE = {
       "s35-e7",
       "s35-e8",
       "s35-e9"
-    ]
-  },
-  "s36": {
-    "estrellas": [
-      "s36-e1",
-      "s36-e2",
-      "s36-e3",
-      "s36-e4",
-      "s36-e5",
-      "s36-e6",
-      "s36-e7",
-      "s36-linea"
-    ],
-    "ejercicios": [
-      "s36-e1",
-      "s36-e2",
-      "s36-e3",
-      "s36-e4",
-      "s36-e5",
-      "s36-e6",
-      "s36-e7"
     ]
   },
   "s37": {
@@ -1414,6 +1627,46 @@ export const INDICE = {
       "s38-e8"
     ]
   },
+  "s48": {
+    "estrellas": [
+      "s48-e1",
+      "s48-e2",
+      "s48-e3",
+      "s48-e4",
+      "s48-e5",
+      "s48-e6",
+      "s48-linea",
+      "s48-partida-dificil"
+    ],
+    "ejercicios": [
+      "s48-e1",
+      "s48-e2",
+      "s48-e3",
+      "s48-e4",
+      "s48-e5",
+      "s48-e6"
+    ]
+  },
+  "s49": {
+    "estrellas": [
+      "s49-e1",
+      "s49-e2",
+      "s49-e3",
+      "s49-e4",
+      "s49-e5",
+      "s49-e6",
+      "s49-linea",
+      "s49-partida-dificil"
+    ],
+    "ejercicios": [
+      "s49-e1",
+      "s49-e2",
+      "s49-e3",
+      "s49-e4",
+      "s49-e5",
+      "s49-e6"
+    ]
+  },
   "s39": {
     "estrellas": [
       "s39-e1",
@@ -1433,6 +1686,25 @@ export const INDICE = {
       "s39-e5",
       "s39-e6",
       "s39-e7"
+    ]
+  },
+  "s54": {
+    "estrellas": [
+      "s54-e1",
+      "s54-e2",
+      "s54-e3",
+      "s54-e4",
+      "s54-e5",
+      "s54-e6",
+      "s54-linea"
+    ],
+    "ejercicios": [
+      "s54-e1",
+      "s54-e2",
+      "s54-e3",
+      "s54-e4",
+      "s54-e5",
+      "s54-e6"
     ]
   },
   "s40": {

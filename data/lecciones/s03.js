@@ -12,7 +12,7 @@ const ITALIANA = 'r1bqkb1r/pppp1ppp/2n2n2/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq 
 
 export default {
   id: 's03',
-  numero: 3,
+  numero: 5,
   titulo: 'Rey a salvo',
   diapositivas: [
     {

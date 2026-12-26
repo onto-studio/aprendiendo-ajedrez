@@ -1,5 +1,7 @@
 // Unidad: contar atacantes y defensores antes de cambiar.
 // Posiciones comprobadas con python-chess y Stockfish 17. Textos de Capi originales (CC BY 4.0).
+// Stockfish (blancas; + favorece a las blancas), profundidad hasta 22, tras cada jugada pedida:
+//   e3 Nxd5: +4.7; e4 exd5: +9.1; e5 Bg2: +7.9; e6 Bd3: +3.0; e8 Nxe5: +8.3; e9 fxe5: +4.6; e10 Nxc5: +8.5.
 
 export default {
   id: 'u18',
@@ -167,7 +169,7 @@ export default {
           fen: '6k1/p4ppp/2n5/4p3/8/5N2/1B4PP/4R1K1 w - - 0 1',
           objetivo: 'llega',
           solucion: ['f3e5'],
-          enunciado: 'Cuenta: tres atacantes y un defensor. Haz la primera captura.',
+          enunciado: 'Tres atacantes y un defensor. Empieza la captura con tu caballo.',
           explicacion: 'El caballo abre. Detrás esperan el alfil y la torre.',
           pieza: 'f3',
           destino: 'e5',

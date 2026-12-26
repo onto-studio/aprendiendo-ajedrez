@@ -1,0 +1,173 @@
+// Superaventura: construir el puente.
+// Línea real: Polugaevsky – Korchnoi, Evian, 1977 (jugadas de los PGN de Eric).
+// Ejercicios comprobados con python-chess y Stockfish 17 (profundidad 15). Textos de Capi originales (CC BY 4.0).
+// Stockfish (blancas; + favorece a las blancas), profundidad hasta 22, tras cada jugada pedida:
+//   e1 Rd1+: +8.9; e2 Rd4: +13.4; e3 Kc7: +90.6; e4 Kc6: +90.6; e5 Kb6: +90.8; e6 b8=Q: +91.1;
+//   línea: empieza -6.6, termina mate negro en 10; práctica (gana): posición +43.9.
+
+export default {
+  id: 's49',
+  numero: 51,
+  titulo: 'Lucena: ganar con torre',
+  diapositivas: [
+    {
+      tipo: 'portada',
+      titulo: 'La posición de Lucena',
+      texto: 'Tu peón está a un paso. Falta construir un puente para tu rey.',
+      estado: 'contento',
+    },
+    {
+      tipo: 'explicacion',
+      fen: '1K1k4/1P6/8/8/8/8/r7/2R5 w - - 0 1',
+      modo: 'suelta',
+      pasos: [
+        { di: 'El rey está delante del peón y no puede salir.', hacer: [{ marcar: 'b8', tipo: 'pista' }] },
+        { di: 'Un jaque aleja al rey negro.', hacer: [{ mover: ['c1', 'd1'] }, { mover: ['d8', 'e7'] }] },
+        { di: 'La torre sube a la cuarta fila: ahí será el puente.', hacer: [{ mover: ['d1', 'd4'] }] },
+        {
+          di: 'El rey sale y, cuando lo jaqueen, la torre se interpone.',
+          hacer: [{ limpiar: true }, { flecha: ['b8', 'c7'] }, { flecha: ['d4', 'b4'] }],
+        },
+      ],
+    },
+    {
+      tipo: 'tuTurno',
+      ejercicio: {
+        id: 's49-e1',
+        tipo: 'mueve',
+        modo: 'ajedrez',
+        fen: '1K1k4/1P6/8/8/8/8/r7/2R5 w - - 0 1',
+        objetivo: 'llega',
+        solucion: ['c1d1'],
+        enunciado: 'Primero aleja al rey negro con un jaque.',
+        explicacion: 'El rey negro se va más lejos de tu peón.',
+        pieza: 'c1',
+        destino: 'd1',
+        pistas: { 'no-cumple-objetivo': 'La torre da jaque por la columna d.', 'pieza-no-corresponde': 'La torre da jaque por la columna d.' },
+      },
+    },
+    {
+      tipo: 'tuTurno',
+      ejercicio: {
+        id: 's49-e2',
+        tipo: 'mueve',
+        modo: 'ajedrez',
+        fen: '1K6/1P2k3/8/8/8/8/r7/3R4 w - - 2 2',
+        objetivo: 'llega',
+        solucion: ['d1d4'],
+        enunciado: 'Prepara el puente: torre a la cuarta fila.',
+        explicacion: 'Desde d4 podrá tapar los jaques.',
+        pieza: 'd1',
+        destino: 'd4',
+        pistas: { 'no-cumple-objetivo': 'Sube la torre a d4.', 'pieza-no-corresponde': 'Sube la torre a d4.' },
+      },
+    },
+    {
+      tipo: 'explicacion',
+      fen: '1K6/1P2k3/8/8/3R4/8/8/r7 w - - 4 3',
+      modo: 'suelta',
+      pasos: [
+        { di: 'Error típico: salir con el rey sin puente. Los jaques no acaban.', hacer: [{ marcar: 'b8', tipo: 'pista' }] },
+        {
+          di: 'Con la torre en d4, el rey ya puede salir.',
+          hacer: [
+            { mover: ['b8', 'c7'] },
+            { mover: ['a1', 'c1'] },
+            { mover: ['c7', 'b6'] },
+            { mover: ['c1', 'b1'] },
+            { mover: ['b6', 'c6'] },
+            { mover: ['b1', 'c1'] },
+            { mover: ['c6', 'b5'] },
+            { mover: ['c1', 'b1'] },
+          ],
+        },
+        { di: 'Y la torre tapa: ¡puente terminado!', hacer: [{ mover: ['d4', 'b4'] }, { marcar: 'b4', tipo: 'sol' }] },
+      ],
+    },
+    {
+      tipo: 'desafio',
+      titulo: 'Construye el puente',
+      ejercicios: [
+        {
+          id: 's49-e3',
+          tipo: 'mueve',
+          modo: 'ajedrez',
+          fen: '1K6/1P2k3/8/8/3R4/8/8/r7 w - - 4 3',
+          objetivo: 'llega',
+          solucion: ['b8c7'],
+          enunciado: 'La torre ya está lista. Saca tu rey bajando en diagonal.',
+          explicacion: 'El peón queda libre para coronar.',
+          pieza: 'b8',
+          destino: 'c7',
+          pistas: { 'no-cumple-objetivo': 'El rey sale a c7.', 'pieza-no-corresponde': 'El rey sale a c7.' },
+        },
+        {
+          id: 's49-e4',
+          tipo: 'mueve',
+          modo: 'ajedrez',
+          fen: '8/1P2k3/8/1K6/3R4/8/8/1r6 w - - 12 7',
+          objetivo: 'salJaque',
+          solucion: ['b5c6', 'b5a6', 'b5c5', 'b5a5', 'b5c4', 'b5a4', 'd4b4'],
+          enunciado: 'Jaque a tu rey. Construye el puente.',
+          explicacion: 'La torre tapa el jaque y protege al peón.',
+          pistas: {
+            'deja-rey-en-jaque': 'Pon la torre entre el rey y la torre negra.',
+            'no-responde-jaque': 'Pon la torre entre el rey y la torre negra.',
+          },
+        },
+        {
+          id: 's49-e5',
+          tipo: 'mueve',
+          modo: 'ajedrez',
+          fen: '8/1PK1k3/8/8/3R4/8/8/2r5 w - - 6 4',
+          objetivo: 'llega',
+          solucion: ['c7b6'],
+          enunciado: 'Sal del jaque hacia delante, cerca de tu peón.',
+          explicacion: 'El rey baja hacia donde está la torre para taparse.',
+          pieza: 'c7',
+          destino: 'b6',
+          pistas: { 'no-cumple-objetivo': 'Mantén el rey junto al peón.', 'pieza-no-corresponde': 'Mantén el rey junto al peón.' },
+        },
+        {
+          id: 's49-e6',
+          tipo: 'mueve',
+          modo: 'ajedrez',
+          fen: '8/1PK5/p7/5k2/8/8/8/8 w - - 0 1',
+          objetivo: 'corona',
+          solucion: ['b7b8q'],
+          enunciado: 'El peón ya puede llegar. ¡Corónalo!',
+          explicacion: 'Con dama nueva, la partida está ganada.',
+          pistas: { 'no-cumple-objetivo': 'Avanza el peón.' },
+        },
+      ],
+    },
+    {
+      tipo: 'linea',
+      id: 's49-linea',
+      titulo: 'Korchnoi levanta el puente',
+      cabecera: 'Polugaevsky – Korchnoi · Evian, 1977',
+      fen: '2R5/8/8/4r3/8/8/3p1K2/3k4 w - - 8 60',
+      lado: 'b',
+      intro: 'Partida real de 1977. Tú llevas las negras: el peón está en d2 y hay que sacar al rey para que corone.',
+      pasos: [
+        { san: 'Rc7 Rf5+', di: 'Primero un jaque para alejar al rey blanco.' },
+        { san: 'Kg2 Ke2', di: 'El rey negro sale de delante del peón.', hacer: [{ marcar: 'e2', tipo: 'sol' }] },
+        { san: 'Re7+ Kd3 Rd7+ Ke3', di: 'Las blancas dan jaques y el rey negro camina hacia su torre.' },
+        {
+          san: 'Re7+ Kd4 Rd7+ Rd5',
+          di: 'La torre se interpone: ¡el puente! Ya no hay jaques y el peón coronará.',
+          hacer: [{ marcar: 'd5', tipo: 'sol' }],
+        },
+      ],
+    },
+    {
+      tipo: 'partida',
+      id: 's49-partida',
+      texto: 'Ahora tú: construye el puente y gana.',
+      niveles: ['dificil'],
+      fen: '1K1k4/1P6/8/8/8/8/r7/2R5 w - - 0 1',
+      meta: 'gana',
+    },
+    { tipo: 'premio', texto: '¡Ya sabes construir el puente de Lucena!' },
+  ],
+};

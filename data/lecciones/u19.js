@@ -1,5 +1,9 @@
 // Unidad: el mate con dos torres desde el centro.
 // Posiciones comprobadas con python-chess y Stockfish 17. Textos de Capi originales (CC BY 4.0).
+// Stockfish (blancas; + favorece a las blancas), profundidad hasta 22, tras cada jugada pedida:
+//   e1 Ra4: mate blanco en 6; e2 Rb5+: mate blanco en 5; e3 Ra6+: mate blanco en 3; e4 Rh6: mate blanco en 3;
+//   e6 Rh6: mate blanco en 3; e7 Ra5+: mate blanco en 4; e8 Rb8#: mate; e9 Rh8#: mate; e10 Rh8#: mate;
+//   práctica (gana): posición mate blanco en 6.
 
 export default {
   id: 'u19',
@@ -126,7 +130,7 @@ export default {
           fen: '8/2k5/3R4/8/8/8/8/R6K w - - 0 1',
           objetivo: 'llega',
           solucion: ['d6h6'],
-          enunciado: 'El rey ataca tu torre sin defensa. Ponla a salvo sin soltar la fila 6.',
+          enunciado: 'El rey ataca tu torre. Llévala al otro extremo de la fila 6.',
           explicacion: 'Se aleja y sigue siendo pared.',
           pieza: 'd6',
           destino: 'h6',

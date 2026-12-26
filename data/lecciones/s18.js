@@ -10,7 +10,7 @@ const PROTEGIDO = '6k1/pp3p1p/8/3P4/4P3/8/PP4PP/4K3 w - - 0 1';
 
 export default {
   id: 's18',
-  numero: 18,
+  numero: 27,
   titulo: 'Pasado y protegido',
   diapositivas: [
     {

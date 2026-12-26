@@ -17,7 +17,7 @@ const INICIO = 'r2q1rk1/1p3pbp/p2p2p1/2pPnn2/2P5/8/PPN1BPPP/1RBQ1RK1 w - - 5 14'
 
 export default {
   id: 's32',
-  numero: 32,
+  numero: 42,
   titulo: 'Sacrificio posicional',
   diapositivas: [
     {

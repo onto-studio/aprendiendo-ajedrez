@@ -13,7 +13,7 @@ const DESPUES_DE_E5 = 'r1bq1rk1/2p1bppp/pn3n2/1p1pP3/3P4/1B3N1P/PP3PP1/RNBQR1K1 
 
 export default {
   id: 's26',
-  numero: 26,
+  numero: 36,
   titulo: 'Ventaja de espacio',
   diapositivas: [
     {

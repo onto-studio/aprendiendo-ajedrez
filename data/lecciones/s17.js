@@ -9,7 +9,7 @@ const PASADO = '1n4k1/pp3p1p/8/3P4/8/8/PP4PP/4K3 w - - 0 1';
 
 export default {
   id: 's17',
-  numero: 17,
+  numero: 26,
   titulo: 'El peón pasado',
   diapositivas: [
     {

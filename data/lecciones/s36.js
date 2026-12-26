@@ -12,7 +12,7 @@ const BASICA = '8/8/8/3k4/8/3K4/3P4/8 w - - 0 1';
 
 export default {
   id: 's36',
-  numero: 36,
+  numero: 8,
   titulo: 'La oposición',
   diapositivas: [
     {

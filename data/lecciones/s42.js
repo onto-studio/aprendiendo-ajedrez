@@ -1,0 +1,158 @@
+// Superaventura: saber sin calcular si el rey alcanza al peón.
+// Línea real: Chigorin – Steinitz, campeonato del mundo, La Habana, 1889 (jugadas de los PGN de Eric).
+// Ejercicios comprobados con python-chess y Stockfish 17 (profundidad 15). Textos de Capi originales (CC BY 4.0).
+// Stockfish (blancas; + favorece a las blancas), profundidad hasta 22, tras cada jugada pedida:
+//   e2 a5: mate blanco en 12; e3 Kd4: +0.0; e4 a6: mate blanco en 15; e5 Kd5: +0.0; e6 h6: mate blanco en 12;
+//   línea: empieza +6.0, termina +9.8.
+
+export default {
+  id: 's42',
+  numero: 7,
+  titulo: 'La regla del cuadrado',
+  diapositivas: [
+    {
+      tipo: 'portada',
+      titulo: 'La regla del cuadrado',
+      texto: 'Con un cuadrado imaginario sabrás si el rey alcanza al peón.',
+      estado: 'contento',
+    },
+    {
+      tipo: 'explicacion',
+      fen: '8/8/6k1/8/1P6/8/8/4K3 w - - 0 1',
+      modo: 'suelta',
+      pasos: [
+        {
+          di: 'Desde el peón hasta la casilla de coronar hay 5 casillas.',
+          hacer: [{ marcar: ['b4', 'b5', 'b6', 'b7', 'b8'], tipo: 'zona' }],
+        },
+        {
+          di: 'Dibuja un cuadrado con ese lado, hacia el rey rival.',
+          hacer: [{ limpiar: true }, { marcar: ['b4', 'f4', 'b8', 'f8'], tipo: 'sol' }],
+        },
+        { di: 'Si el rey está dentro, o entra en su turno, alcanza al peón.', hacer: [{ marcar: 'g6', tipo: 'pista' }] },
+        { di: 'Si no puede entrar, el peón llega y se vuelve dama.', hacer: [{ limpiar: true }] },
+      ],
+    },
+    {
+      tipo: 'tuTurno',
+      ejercicio: {
+        id: 's42-e1',
+        tipo: 'toca',
+        modo: 'ajedrez',
+        fen: '8/8/8/8/1P5k/8/8/4K3 w - - 0 1',
+        objetivo: 'toca',
+        acepta: { lista: ['f4', 'f8'] },
+        solucion: ['f4'],
+        enunciado: 'Toca una esquina del cuadrado que está lejos del peón.',
+        explicacion: 'El cuadrado va de b4 a f4 y sube hasta la fila 8.',
+        pistas: { 'toca-otra': 'Cuenta desde el peón hacia la derecha: igual que hacia arriba.' },
+      },
+    },
+    {
+      tipo: 'tuTurno',
+      ejercicio: {
+        id: 's42-e2',
+        tipo: 'mueve',
+        modo: 'ajedrez',
+        fen: '8/8/8/5k2/P7/8/8/7K w - - 0 1',
+        objetivo: 'llega',
+        solucion: ['a4a5'],
+        enunciado: 'El rey negro está fuera del cuadrado. ¿Qué haces?',
+        explicacion: 'El peón corre solo y nadie lo alcanza.',
+        pieza: 'a4',
+        destino: 'a5',
+        pistas: { 'no-cumple-objetivo': 'No necesitas al rey: avanza el peón.', 'pieza-no-corresponde': 'No necesitas al rey: avanza el peón.' },
+      },
+    },
+    {
+      tipo: 'explicacion',
+      fen: '8/7k/8/4K3/p7/8/8/8 w - - 0 1',
+      modo: 'suelta',
+      pasos: [
+        { di: 'Ahora corre un peón negro. Su cuadrado llega hasta d1.', hacer: [{ marcar: ['a4', 'd4', 'a1', 'd1'], tipo: 'sol' }] },
+        { di: 'Tu rey está fuera. Error típico: ir recto hacia abajo.', hacer: [{ marcar: 'e5', tipo: 'pista' }] },
+        { di: 'En diagonal entra en el cuadrado y lo alcanza.', hacer: [{ limpiar: true }, { flecha: ['e5', 'd4'] }] },
+      ],
+    },
+    {
+      tipo: 'desafio',
+      titulo: 'Dentro o fuera',
+      ejercicios: [
+        {
+          id: 's42-e3',
+          tipo: 'mueve',
+          modo: 'ajedrez',
+          fen: '8/7k/8/4K3/p7/8/8/8 w - - 0 1',
+          objetivo: 'llega',
+          solucion: ['e5d4'],
+          enunciado: 'Alcanza al peón negro. Entra en su cuadrado.',
+          explicacion: 'Desde d4 el rey llega a tiempo.',
+          pieza: 'e5',
+          destino: 'd4',
+          pistas: { 'no-cumple-objetivo': 'El camino bueno va en diagonal.', 'pieza-no-corresponde': 'El camino bueno va en diagonal.' },
+        },
+        {
+          id: 's42-e4',
+          tipo: 'mueve',
+          modo: 'ajedrez',
+          fen: '8/6p1/4k3/P7/8/8/6P1/6K1 w - - 0 1',
+          objetivo: 'llega',
+          solucion: ['a5a6'],
+          enunciado: 'Hay un peón que el rey negro no alcanza. Avánzalo.',
+          explicacion: 'El rey negro quedó fuera del cuadrado.',
+          pieza: 'a5',
+          destino: 'a6',
+          pistas: { 'no-cumple-objetivo': '¿Qué peón está lejos del rey negro?', 'pieza-no-corresponde': '¿Qué peón está lejos del rey negro?' },
+        },
+        {
+          id: 's42-e5',
+          tipo: 'mueve',
+          modo: 'ajedrez',
+          fen: 'k7/8/2K5/7p/8/8/8/8 w - - 0 1',
+          objetivo: 'llega',
+          solucion: ['c6d5'],
+          enunciado: 'Detén al peón negro antes de que corone.',
+          explicacion: 'El rey se acerca en diagonal y lo alcanza.',
+          pieza: 'c6',
+          destino: 'd5',
+          pistas: { 'no-cumple-objetivo': 'Entra en el cuadrado del peón.', 'pieza-no-corresponde': 'Entra en el cuadrado del peón.' },
+        },
+        {
+          id: 's42-e6',
+          tipo: 'mueve',
+          modo: 'ajedrez',
+          fen: '8/8/8/7P/8/1k6/8/7K w - - 0 1',
+          objetivo: 'llega',
+          solucion: ['h5h6'],
+          enunciado: 'El rey negro está lejos. No lo esperes: ¡corre con el peón!',
+          explicacion: 'El peón corona sin ayuda.',
+          pieza: 'h5',
+          destino: 'h6',
+          pistas: { 'no-cumple-objetivo': 'Mira el cuadrado: el rey no entra.', 'pieza-no-corresponde': 'Mira el cuadrado: el rey no entra.' },
+        },
+      ],
+    },
+    {
+      tipo: 'linea',
+      id: 's42-linea',
+      titulo: 'El rey que salió del cuadrado',
+      cabecera: 'Chigorin – Steinitz · campeonato del mundo, La Habana, 1889',
+      fen: '8/8/8/1k2p1pp/4P3/K3P3/P5PP/8 b - - 0 55',
+      lado: 'w',
+      intro: 'Partida real del campeonato del mundo de 1889. El rey negro va a comer peones al otro lado. Mira el peón de la columna a.',
+      pasos: [
+        { san: 'Kc4 Kb2', di: 'El rey negro entra por el centro. El blanco se queda cerca de sus peones.' },
+        {
+          san: 'Kd3 a4',
+          di: 'El peón de a2 empieza a correr. Su cuadrado llega hasta la columna e.',
+          hacer: [{ marcar: ['a4', 'e4', 'a8', 'e8'], tipo: 'sol' }],
+        },
+        { san: 'Ke2 a5', di: 'El rey negro sigue hacia la derecha, buscando más peones.' },
+        { san: 'Kf2 a6', di: 'Ahora el rey negro ya quedó fuera del cuadrado del peón.', hacer: [{ marcar: 'f2', tipo: 'x' }] },
+        { san: 'Kxg2 a7', di: 'Las negras comen peones, pero el de a7 está a un paso.' },
+        { san: 'Kxh2 a8=Q', di: 'El peón corona. Con una dama nueva, Chigorin ganó.', hacer: [{ marcar: 'a8', tipo: 'objetivo' }] },
+      ],
+    },
+    { tipo: 'premio', texto: '¡Ya sabes usar la regla del cuadrado!' },
+  ],
+};

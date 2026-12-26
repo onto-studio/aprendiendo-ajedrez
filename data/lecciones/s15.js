@@ -10,7 +10,7 @@ const MINORIA = 'r1b1rnk1/pp2qppp/2p5/3p4/3Pn3/2NBPN2/PPQ2PPP/1R3RK1 w - - 0 13'
 
 export default {
   id: 's15',
-  numero: 15,
+  numero: 24,
   titulo: 'Ataque de minoría',
   diapositivas: [
     {

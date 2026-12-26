@@ -14,7 +14,7 @@ const INICIO = '2b2rk1/r1q3p1/p3ppQp/1p1pP3/3N1P2/3R4/PPP3PP/1K1R4 w - - 5 22';
 
 export default {
   id: 's31',
-  numero: 31,
+  numero: 41,
   titulo: 'Enroques opuestos',
   diapositivas: [
     {

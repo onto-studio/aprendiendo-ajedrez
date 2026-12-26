@@ -1,0 +1,142 @@
+// Superaventura: cambiar atacantes, devolver material y buscar el jaque perpetuo.
+// Línea real: Petrosian – Spassky, campeonato del mundo, Moscú, 1966 (jugadas de los PGN de Eric).
+// Ejercicios comprobados con python-chess y Stockfish 17 (profundidad 15). Textos de Capi originales (CC BY 4.0).
+// Stockfish (blancas; + favorece a las blancas), profundidad hasta 22, tras cada jugada pedida:
+//   e1 Qxg5: -5.6; e2 Qg5+: +0.0; e3 Rxd5: +7.9; e4 Qd8#: mate; e5 Qc8+: +0.0; e6 Qxe5: +8.3;
+//   línea: empieza +0.2, termina +0.1.
+
+export default {
+  id: 's53',
+  numero: 44,
+  titulo: 'Defender cuando vas mal',
+  diapositivas: [
+    {
+      tipo: 'portada',
+      titulo: 'Defender cuando vas mal',
+      texto: 'No te rindas: cambia atacantes, devuelve algo o busca jaques sin fin.',
+      estado: 'contento',
+    },
+    {
+      tipo: 'explicacion',
+      fen: 'rr4k1/5ppp/8/8/8/8/5PPP/4Q1K1 w - - 0 1',
+      modo: 'suelta',
+      pasos: [
+        { di: 'Vas mal: dos torres valen más que tu dama sin apoyo.', hacer: [] },
+        { di: 'Si tu rival no puede taparse, tus jaques no terminan.', hacer: [{ flecha: ['e1', 'e8'] }] },
+        { di: 'Jaque tras jaque sin salida: eso es jaque perpetuo, y son tablas.', hacer: [{ limpiar: true }] },
+      ],
+    },
+    {
+      tipo: 'tuTurno',
+      ejercicio: {
+        id: 's53-e1',
+        tipo: 'mueve',
+        modo: 'ajedrez',
+        fen: 'rr4k1/5ppp/8/6q1/8/6Q1/5P1P/6K1 w - - 0 1',
+        objetivo: 'captura',
+        solucion: ['g3g5'],
+        enunciado: 'Te atacan. Cambia la dama atacante.',
+        explicacion: 'Sin damas, el peligro para tu rey se va.',
+        destino: 'g5',
+        pistas: { 'no-cumple-objetivo': 'Come la dama rival.' },
+      },
+    },
+    {
+      tipo: 'tuTurno',
+      ejercicio: {
+        id: 's53-e2',
+        tipo: 'mueve',
+        modo: 'ajedrez',
+        fen: '5rk1/5p1p/8/3Q4/8/8/rr3PPP/6K1 w - - 0 1',
+        objetivo: 'llega',
+        solucion: ['d5g5'],
+        enunciado: 'Vas mal. Empieza el jaque perpetuo.',
+        explicacion: 'El rey negro no puede escapar de los jaques.',
+        pieza: 'd5',
+        destino: 'g5',
+        pistas: { 'no-cumple-objetivo': 'Da jaque por la columna g.', 'pieza-no-corresponde': 'Da jaque por la columna g.' },
+      },
+    },
+    {
+      tipo: 'explicacion',
+      fen: '6k1/5ppp/8/3q4/8/8/5PPP/3R2K1 w - - 0 1',
+      modo: 'suelta',
+      pasos: [
+        { di: 'Devolver material también salva: una torre por la dama.', hacer: [{ flecha: ['d1', 'd5'] }] },
+        { di: 'Error típico: aferrarse a todo y recibir mate.', hacer: [{ limpiar: true }] },
+      ],
+    },
+    {
+      tipo: 'desafio',
+      titulo: 'Salva la partida',
+      ejercicios: [
+        {
+          id: 's53-e3',
+          tipo: 'mueve',
+          modo: 'ajedrez',
+          fen: '6k1/5ppp/8/3q4/8/8/5PPP/3R2K1 w - - 0 1',
+          objetivo: 'captura',
+          solucion: ['d1d5'],
+          enunciado: 'Tienes menos piezas, pero hay una ganga. Encuéntrala.',
+          explicacion: 'La dama no tenía defensa.',
+          destino: 'd5',
+          pistas: { 'no-cumple-objetivo': 'Tu torre ve la columna d.' },
+        },
+        {
+          id: 's53-e4',
+          tipo: 'mueve',
+          modo: 'ajedrez',
+          fen: '6k1/5ppp/8/8/8/8/r1r2PPP/3Q2K1 w - - 0 1',
+          objetivo: 'mate1',
+          solucion: ['d1d8'],
+          enunciado: 'Aunque vayas perdiendo, mira bien: ¡tienes mate!',
+          explicacion: 'La última fila negra estaba sola.',
+          pistas: { 'no-cumple-objetivo': 'Jaque en la fila 8.' },
+        },
+        {
+          id: 's53-e5',
+          tipo: 'mueve',
+          modo: 'ajedrez',
+          fen: '6k1/6p1/7p/8/8/8/rr4PP/2Q4K w - - 0 1',
+          objetivo: 'llega',
+          solucion: ['c1c8'],
+          enunciado: 'Empieza los jaques sin fin desde la fila 8.',
+          explicacion: 'El rey negro tiene que ir y volver: tablas.',
+          pieza: 'c1',
+          destino: 'c8',
+          pistas: { 'no-cumple-objetivo': 'Empieza en c8.', 'pieza-no-corresponde': 'Empieza en c8.' },
+        },
+        {
+          id: 's53-e6',
+          tipo: 'mueve',
+          modo: 'ajedrez',
+          fen: '4r1k1/5ppp/8/4q3/8/8/4QPPP/4R1K1 w - - 0 1',
+          objetivo: 'captura',
+          solucion: ['e2e5'],
+          enunciado: 'Cambia las damas para quitar fuerza al ataque.',
+          explicacion: 'Con menos atacantes es más fácil defender.',
+          destino: 'e5',
+          pistas: { 'no-cumple-objetivo': 'Tu dama puede comer la dama.' },
+        },
+      ],
+    },
+    {
+      tipo: 'linea',
+      id: 's53-linea',
+      titulo: 'Petrosian encuentra las tablas',
+      cabecera: 'Petrosian – Spassky · campeonato del mundo, Moscú, 1966',
+      fen: 'r4r1k/p1pb4/1p1p3p/3PN2P/2PB1p2/8/PPp2P1P/6RK b - - 1 33',
+      lado: 'w',
+      intro: 'Partida real por el título mundial. Las negras están por coronar en c1. Las blancas se salvan con jaques sin fin.',
+      pasos: [
+        { san: 'dxe5 Bxe5+', di: 'Las negras comen el caballo y el alfil blanco da jaque.' },
+        { san: 'Kh7 Rg7+', di: 'La torre se une al ataque por la columna g.' },
+        { san: 'Kh8 Rf7+', di: 'Jaque descubierto: el alfil apunta al rey.' },
+        { san: 'Kg8 Rg7+', di: 'El rey vuelve y la torre también.' },
+        { san: 'Kh8 Rg6+ Kh7 Rg7+', di: 'El rey no puede escapar: la partida terminó en tablas.', hacer: [{ marcar: 'g7', tipo: 'sol' }] },
+      ],
+      final: 'tablas',
+    },
+    { tipo: 'premio', texto: '¡Ya sabes defenderte cuando vas mal!' },
+  ],
+};

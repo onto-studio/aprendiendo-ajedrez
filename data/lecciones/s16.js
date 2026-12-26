@@ -10,7 +10,7 @@ const MAYORIA = '6k1/2p2ppp/8/8/8/8/1PP2PPP/6K1 w - - 0 1';
 
 export default {
   id: 's16',
-  numero: 16,
+  numero: 25,
   titulo: 'Mayoría de peones',
   diapositivas: [
     {

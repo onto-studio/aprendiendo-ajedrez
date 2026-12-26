@@ -9,7 +9,7 @@ const AUTOPISTA = '6k1/ppp1pppp/8/8/8/8/PPP1PPPP/3RK3 w - - 0 1';
 
 export default {
   id: 's19',
-  numero: 19,
+  numero: 29,
   titulo: 'Columna abierta',
   diapositivas: [
     {

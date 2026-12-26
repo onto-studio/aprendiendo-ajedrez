@@ -11,7 +11,7 @@ const SIN_PEONES = 'r3k2r/p5pp/1p6/8/8/2N5/PPP2PPP/R3K2R w KQkq - 0 1';
 
 export default {
   id: 's04',
-  numero: 4,
+  numero: 13,
   titulo: 'Casillas débiles',
   diapositivas: [
     {

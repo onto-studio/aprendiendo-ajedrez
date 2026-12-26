@@ -14,7 +14,7 @@ const INICIO = '5k2/p1p4R/1pr3p1/3p2P1/P2P1P2/2PBn3/6K1/8 w - - 1 33';
 
 export default {
   id: 's35',
-  numero: 35,
+  numero: 47,
   titulo: 'Rey activo',
   diapositivas: [
     {

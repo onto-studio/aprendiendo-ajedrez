@@ -19,7 +19,7 @@ const F37 = '2n2k2/4q2Q/4pNn1/pb1pP3/1p1P2P1/1P4K1/P4P2/8 w - - 4 37';
 
 export default {
   id: 's30',
-  numero: 30,
+  numero: 40,
   titulo: 'Ataque al rey enrocado',
   diapositivas: [
     {

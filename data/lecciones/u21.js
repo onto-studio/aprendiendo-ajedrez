@@ -1,5 +1,8 @@
 // Unidad: leer y jugar Cf3, Axe5, O-O, + y #, en español y en inglés.
 // Posiciones comprobadas con python-chess y Stockfish 17. Textos de Capi originales (CC BY 4.0).
+// Stockfish (blancas; + favorece a las blancas), profundidad hasta 22, tras cada jugada pedida:
+//   e1 Nf3: +0.3; e2 e4: +0.3; e4 Bxf7+: +5.5; e5 O-O: +0.2; e6 Nxe5: +5.9; e8 Ra8#: mate; e9 Kd3: +81.4;
+//   e10 Re7+: +91.7; e11 Qxd5: +9.2; e12 b8=Q: mate blanco en 10.
 
 export default {
   id: 'u21',

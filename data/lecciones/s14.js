@@ -10,7 +10,7 @@ const ANTES = 'r2qr1k1/p4pp1/1pn5/3p1N1n/3P3p/P2QPP2/1B4PP/4RRK1 w - - 2 18';
 
 export default {
   id: 's14',
-  numero: 14,
+  numero: 23,
   titulo: 'Romper el centro',
   diapositivas: [
     {

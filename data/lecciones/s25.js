@@ -13,7 +13,7 @@ const MATE = '4r1k1/5ppp/8/8/8/8/5PPP/4R1K1 w - - 0 1';
 
 export default {
   id: 's25',
-  numero: 25,
+  numero: 35,
   titulo: 'Quita al defensor',
   diapositivas: [
     {

@@ -14,7 +14,7 @@ const POS_15 = 'r3r1k1/2p1qppp/p1n1bn2/1pb1p1B1/4P3/2P1NN2/PPB1QPPP/R4RK1 w - - 
 
 export default {
   id: 's40',
-  numero: 40,
+  numero: 54,
   titulo: 'La gran estrategia',
   diapositivas: [
     {

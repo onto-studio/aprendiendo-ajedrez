@@ -1,5 +1,8 @@
 // Unidad: qué quiere el rival (mover, defender, tapar, comer o atacar algo mayor).
 // Posiciones comprobadas con python-chess y Stockfish 17. Textos de Capi originales (CC BY 4.0).
+// Stockfish (blancas; + favorece a las blancas), profundidad hasta 22, tras cada jugada pedida:
+//   e2 Nb2: -5.7; e4 d3: -0.5; e5 c3: +7.0; e6 exd4: +12.6; e7 Nxg5: mate blanco en 7; e8 Re8#: mate;
+//   e9 Ne7+: +5.3; e10 g3: +0.0.
 
 export default {
   id: 'u17',

@@ -14,7 +14,7 @@ const DESPUES_15 = 'r4rk1/ppp2p2/3b3p/2p1p1p1/4P3/3P1PBP/PPP2P2/R4RK1 b - - 0 15
 
 export default {
   id: 's39',
-  numero: 39,
+  numero: 52,
   titulo: 'Convierte tu ventaja',
   diapositivas: [
     {

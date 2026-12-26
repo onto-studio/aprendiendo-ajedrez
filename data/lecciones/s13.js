@@ -11,7 +11,7 @@ const CADENA = 'r1b1kb1r/pp3ppp/1qn1p3/3pPn2/1P1P4/P4N2/5PPP/RNBQKB1R w KQkq - 1
 
 export default {
   id: 's13',
-  numero: 13,
+  numero: 22,
   titulo: 'Cadenas de peones',
   diapositivas: [
     {

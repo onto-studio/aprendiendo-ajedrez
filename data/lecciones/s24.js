@@ -17,7 +17,7 @@ const CABALLO_ACTIVO = '6k1/pp3pp1/4p2p/3n4/8/2N5/PPP2PPP/6K1 w - - 0 1';
 
 export default {
   id: 's24',
-  numero: 24,
+  numero: 34,
   titulo: 'Cuándo cambiar piezas',
   diapositivas: [
     {

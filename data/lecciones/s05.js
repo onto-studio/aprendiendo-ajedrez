@@ -11,7 +11,7 @@ const PASIVA = '4k3/pppp1ppp/8/8/4B3/8/PPPP1PPP/2B1K3 w - - 0 1';
 
 export default {
   id: 's05',
-  numero: 5,
+  numero: 14,
   titulo: 'Piezas activas',
   diapositivas: [
     {

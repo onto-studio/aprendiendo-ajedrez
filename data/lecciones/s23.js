@@ -15,7 +15,7 @@ const FINAL = '8/5k2/3b4/8/8/2P5/2K1B3/8 w - - 0 1';
 
 export default {
   id: 's23',
-  numero: 23,
+  numero: 33,
   titulo: 'Alfiles de otro color',
   diapositivas: [
     {

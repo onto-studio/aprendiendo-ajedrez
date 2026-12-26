@@ -16,7 +16,7 @@ const INICIO = '2rr2k1/pp2ppbp/1qn2np1/5b2/3P4/NN2P1P1/P3QPBP/R1BR2K1 w - - 3 15
 
 export default {
   id: 's34',
-  numero: 34,
+  numero: 45,
   titulo: 'Frena su ruptura',
   diapositivas: [
     {

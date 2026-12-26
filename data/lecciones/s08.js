@@ -14,7 +14,7 @@ const FEN_46 = '6k1/1p2rpp1/1b1q3p/p6P/3p2P1/PQ1N1P2/1PR1P3/1K6 w - - 0 46';
 
 export default {
   id: 's08',
-  numero: 8,
+  numero: 17,
   titulo: 'Caballo contra alfil',
   diapositivas: [
     {

@@ -13,7 +13,7 @@ const DESPUES_43 = '8/5pk1/p5pp/P7/2r5/6P1/2p2P1P/2R3K1 w - - 2 44';
 
 export default {
   id: 's37',
-  numero: 37,
+  numero: 48,
   titulo: 'Torre tras el peón pasado',
   diapositivas: [
     {

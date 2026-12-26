@@ -16,7 +16,7 @@ const BATERIA = 'r1bqr1k1/pppnbpp1/7p/2P5/3PN3/3Q1N2/PPB1p1PP/R4RK1 w - - 0 15';
 
 export default {
   id: 's33',
-  numero: 33,
+  numero: 43,
   titulo: 'La iniciativa',
   diapositivas: [
     {

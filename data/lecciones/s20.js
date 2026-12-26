@@ -11,7 +11,7 @@ const PEONES_EN_7 = '5k2/1R3p1p/8/8/8/8/5PPP/6K1 w - - 0 1';
 
 export default {
   id: 's20',
-  numero: 20,
+  numero: 30,
   titulo: 'Torre en séptima',
   diapositivas: [
     {

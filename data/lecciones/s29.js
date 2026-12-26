@@ -16,7 +16,7 @@ const P14 = 'r1b2qrk/pp3p2/n2p1n1p/1BpPp3/P3P3/2P1NPN1/1P4P1/R2QR1K1 w - - 0 8';
 
 export default {
   id: 's29',
-  numero: 29,
+  numero: 39,
   titulo: 'Profilaxis',
   diapositivas: [
     {

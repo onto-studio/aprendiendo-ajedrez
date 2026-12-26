@@ -13,7 +13,7 @@ const INICIO = '5k2/p1p5/1p3rp1/n2p4/P2P1P2/2PB2P1/6K1/7R w - - 2 30';
 
 export default {
   id: 's38',
-  numero: 38,
+  numero: 49,
   titulo: 'Torre activa',
   diapositivas: [
     {

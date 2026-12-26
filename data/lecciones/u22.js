@@ -1,5 +1,8 @@
 // Unidad: pieza tocada, reloj, jugada ilegal, tablas, saludo y planilla (reglas de la FIDE).
 // Posiciones comprobadas con python-chess y Stockfish 17. Textos de Capi originales (CC BY 4.0).
+// Stockfish (blancas; + favorece a las blancas), profundidad hasta 22, tras cada jugada pedida:
+//   e1 Nc3: +0.1; e2 Nxg5: mate blanco en 5; e4 Be1: mate negro en 1; e5 O-O: +0.2; e7 Re8#: mate;
+//   e8 c8=Q: mate blanco en 11; e9 Qxd5: +9.3.
 
 export default {
   id: 'u22',

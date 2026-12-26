@@ -11,7 +11,7 @@ const RETRASADO = '6k1/pp3ppp/3p4/4p3/4P3/2N5/PPP2PPP/3R2K1 w - - 0 1';
 
 export default {
   id: 's11',
-  numero: 11,
+  numero: 20,
   titulo: 'El peón retrasado',
   diapositivas: [
     {

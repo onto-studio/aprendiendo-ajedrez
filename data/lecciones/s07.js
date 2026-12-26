@@ -12,7 +12,7 @@ const FEN_12 = '1r1qkbnr/5ppp/p1npb3/3Np3/1pP1P3/N3B3/PP3PPP/R2QKB1R w KQk - 0 1
 
 export default {
   id: 's07',
-  numero: 7,
+  numero: 16,
   titulo: 'El caballo avanzado',
   diapositivas: [
     {
