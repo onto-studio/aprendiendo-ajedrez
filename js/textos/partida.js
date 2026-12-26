@@ -19,6 +19,9 @@ export const TEXTOS_PARTIDA = {
   tablas: 'Tablas: nadie ganó. ¡Buen trabajo!',
   ahogado: 'Es ahogado: el rey no puede moverse pero no hay jaque. Eso son tablas.',
   otraPartida: 'Otra partida',
+  meta: { gana: 'Tu meta: dar jaque mate.', tablas: 'Tu meta: hacer tablas. ¡No te dejes ganar!' },
+  metaLograda: '¡Lo lograste! Así se juega este final.',
+  otraVez: 'Casi. ¡Inténtalo otra vez! Cada intento te enseña algo.',
   bloqueado: 'Primero juega una partida con Capi. Cuando acabe, seguimos.',
   ayudaOfrecida: '¿Quieres una pista o terminar la partida?',
 };

@@ -138,3 +138,15 @@ Tono para niños: "mira", "fíjate", "¿ves?". Explica la idea con una imagen si
 1. `node tools/validar.mjs <tus ids>` sin errores.
 2. Relee: ¿alguna frase de Capi afirma algo que no verificaste? ¿Hay jugadas que no están en la fuente? ¿Hay alguna anécdota inventada? Corrige o borra.
 3. Informa: lista de ids con título final, partida (jugadores, torneo, año) y archivo fuente, número de ejercicios, y cualquier duda o recorte (por ejemplo, "línea cortada en la jugada 30").
+
+## Práctica de un final (`partida` desde una posición)
+
+```js
+{ tipo: 'partida', id: 's41-partida', texto: 'Ahora tú: da mate con la torre.', niveles: ['dificil'],
+  fen: '8/8/8/4k3/8/8/8/R3K3 w - - 0 1', meta: 'gana' }   // meta: 'gana' | 'tablas'
+```
+
+- `fen` y `meta` van juntos; juegan las blancas. Con un solo nivel la partida empieza sola.
+- Con `meta: 'tablas'` se puede poner `jugadas: 20`: aguantar 20 jugadas sin perder material también cumple la meta.
+- Cumplir la meta vale como ganar (3 estrellas, 2 con pistas). No cumplirla no da estrellas ni castigo: Capi anima a repetir.
+- Comprueba antes que el rival de la app (minimax) juegue la posición de forma razonable.

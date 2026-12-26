@@ -9,6 +9,7 @@ import { NIVELES } from '../js/motor/niveles.js';
 import { ejerciciosDe, idsDeDiapositiva } from '../js/lecciones.js';
 import { zonaPorId } from '../data/unidades.js';
 import { compilarLinea, sanesDe } from '../js/reglas/linea.js';
+import { METAS, final } from '../js/sesion/partida-reglas.js';
 
 const OBJETIVOS = ['llega', 'captura', 'mate1', 'corona', 'salJaque', 'recoge', 'toca'];
 const ACCIONES = ['marcar', 'flecha', 'mover', 'limpiar', 'reiniciar', 'coordenadas'];
@@ -181,6 +182,22 @@ export function validarLinea(d, idx) {
   return errores;
 }
 
+/** Una partida con `fen` y `meta` (práctica de un final): posición jugable, turno de blancas y meta conocida. */
+export function validarPractica(d) {
+  if (d.fen === undefined && d.meta === undefined && d.jugadas === undefined) return [];
+  const errores = [];
+  if (!d.fen) errores.push('una práctica necesita "fen"');
+  if (!METAS.includes(d.meta)) errores.push(`"meta" debe ser ${METAS.join(' o ')}`);
+  if (d.jugadas !== undefined && !(d.meta === 'tablas' && Number.isInteger(d.jugadas) && d.jugadas > 0)) errores.push('"jugadas" es un entero y solo va con meta tablas');
+  if (errores.length) return errores;
+  try {
+    const pos = PosicionAjedrez.desdeFen(d.fen);
+    if (pos.turno !== 'w') errores.push('en la práctica empiezan las blancas');
+    else if (final(pos)) errores.push('la posición ya está terminada');
+  } catch (e) { errores.push(`FEN inválido (${e.message})`); }
+  return errores;
+}
+
 /** Valida una lección entera (ya pasada por `preparar`). */
 export function validarLeccion(leccion, meta) {
   const errores = [];
@@ -202,6 +219,7 @@ export function validarLeccion(leccion, meta) {
       case 'partida':
         if (!d.id || !d.texto) mal(`diapositiva ${i + 1}: partida sin id o texto`);
         if (!d.niveles?.length || d.niveles.some((n) => !NIVELES[n])) mal(`diapositiva ${i + 1}: partida con niveles desconocidos`);
+        errores.push(...validarPractica(d).map((m) => `${leccion.id}: diapositiva ${i + 1}: ${m}`));
         break;
       case 'linea': errores.push(...validarLinea(d, i).map((m) => `${leccion.id}: ${m}`)); break;
       default: mal(`diapositiva ${i + 1}: tipo desconocido "${d.tipo}"`);

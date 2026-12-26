@@ -139,3 +139,15 @@ Al terminar: `validar` con tus ids, relee tus textos buscando faltas y afirmacio
 1. `node tools/validar.mjs <id>` en cada lección → "Todo en orden".
 2. Relee los textos buscando: errores de ortografía, comentarios de más de 260 caracteres, afirmaciones dudosas (en caso de duda, quítala).
 3. Comprueba que ningún archivo pase de 600 líneas.
+
+## Práctica de un final (`partida` desde una posición)
+
+```js
+{ tipo: 'partida', id: 's41-partida', texto: 'Ahora tú: da mate con la torre.', niveles: ['dificil'],
+  fen: '8/8/8/4k3/8/8/8/R3K3 w - - 0 1', meta: 'gana' }   // meta: 'gana' | 'tablas'
+```
+
+- `fen` y `meta` van juntos; juegan las blancas. Con un solo nivel la partida empieza sola.
+- Con `meta: 'tablas'` se puede poner `jugadas: 20`: aguantar 20 jugadas sin perder material también cumple la meta.
+- Cumplir la meta vale como ganar (3 estrellas, 2 con pistas). No cumplirla no da estrellas ni castigo: Capi anima a repetir.
+- Comprueba antes que el rival de la app (minimax) juegue la posición de forma razonable.

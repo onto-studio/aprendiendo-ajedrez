@@ -16,7 +16,7 @@ const abiertas = [];
 // Pase lo que pase en una prueba, su temporizador de inactividad no debe dejar el proceso colgado.
 afterEach(() => { while (abiertas.length) abiertas.pop().destruir(); });
 
-function montar(fen, nivel = SIN_DESCUIDO) {
+function montar(fen, nivel = SIN_DESCUIDO, extra = {}) {
   const eventos = { frases: [], errores: [], sonidos: [], marcas: [], flechas: 0, terminada: null };
   const tablero = {
     el: { dataset: {} }, seleccion: null,
@@ -31,7 +31,7 @@ function montar(fen, nivel = SIN_DESCUIDO) {
   };
   const sonido = { reproducir: (s) => eventos.sonidos.push(s) };
   const sesion = new SesionPartida({
-    nivel, id: 'u15-partida-dificil', tablero, avatar, sonido, fen, pausaRival: 0, tiempoInactividad: 1e9,
+    nivel, id: 'u15-partida-dificil', tablero, avatar, sonido, fen, pausaRival: 0, tiempoInactividad: 1e9, ...extra,
     alTerminar: (r) => { eventos.terminada = r; }, alError: (t) => eventos.errores.push(t),
   });
   sesion.iniciar();
@@ -155,4 +155,24 @@ test('una partida a mitad: el niño mueve y Capi contesta con una jugada legal',
   assert.equal(sesion.pos.fen().split(' ')[5], '2', 'se jugó una jugada de cada lado');
   assert.ok(tablero.el.dataset.fen.includes(' w '), 'el FEN publicado se actualizó');
   sesion.destruir();
+});
+
+test('práctica: lograr la meta vale como ganar; no lograrla no da estrellas ni regaña', async () => {
+  const gana = montar(MATE_PARA_BLANCAS, SIN_DESCUIDO, { meta: 'gana' });
+  gana.tablero.onIntento('a1', 'a8');
+  await hasta(() => gana.eventos.terminada);
+  assert.deepEqual([gana.eventos.terminada.cumplida, gana.eventos.terminada.estrellas], [true, 3]);
+
+  const ahoga = montar(AHOGADO_PARA_BLANCAS, SIN_DESCUIDO, { meta: 'gana' });
+  ahoga.tablero.onIntento('f1', 'f7');
+  await hasta(() => ahoga.eventos.terminada);
+  assert.deepEqual([ahoga.eventos.terminada.cumplida, ahoga.eventos.terminada.estrellas], [false, 0]);
+  assert.equal(ahoga.eventos.frases.at(-1).estado, 'animando');
+});
+
+test('práctica de tablas: aguantar las jugadas pedidas sin perder material la cumple', async () => {
+  const { tablero, eventos } = montar('4k3/r7/8/8/8/8/7R/4K3 w - - 0 1', SIN_DESCUIDO, { meta: 'tablas', jugadas: 1 });
+  tablero.onIntento('h2', 'h3');
+  await hasta(() => eventos.terminada);
+  assert.deepEqual([eventos.terminada.resultado, eventos.terminada.motivo, eventos.terminada.cumplida], ['tablas', 'aguanto', true]);
 });

@@ -15,3 +15,14 @@ export function final(pos, colorNino = COLOR_NINO) {
 
 /** El objetivo "libre" deja pasar cualquier jugada legal y deja que el diagnóstico explique las que no lo son. */
 export const EJERCICIO_LIBRE = Object.freeze({ id: 'partida', tipo: 'mueve', modo: 'ajedrez', objetivo: 'libre', unidad: 15, revisaDefensa: false });
+
+export const METAS = ['gana', 'tablas'];
+
+/** ¿El niño logró la meta de una práctica? Quien buscaba tablas y ganó, también la logró. */
+export const metaLograda = (meta, resultado) => resultado === meta || (meta === 'tablas' && resultado === 'gana');
+
+/** Material del niño menos el del rival (peón 1, caballo y alfil 3, torre 5, dama 9). */
+export function balance(piezas, color = COLOR_NINO) {
+  const VALE = { p: 1, n: 3, b: 3, r: 5, q: 9, k: 0 };
+  return [...piezas.values()].reduce((s, p) => s + (p.c === color ? 1 : -1) * VALE[p.t], 0);
+}

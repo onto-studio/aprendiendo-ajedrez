@@ -27,7 +27,8 @@ export function crearPartida(slide, ctx) {
   const el = h('div', { class: 'partida' }, niveles, juego);
 
   let sesion = null;
-  const terminoAlguna = () => ids.some((id) => ctx.resueltos.has(id));
+  let intentada = false; // en una práctica basta con haberlo intentado: no lograrlo no cierra el camino
+  const terminoAlguna = () => intentada || ids.some((id) => ctx.resueltos.has(id));
 
   function tarjetaNivel(n) {
     const id = `${slide.id}-${n}`;
@@ -39,7 +40,9 @@ export function crearPartida(slide, ctx) {
       h('span', { class: 'nivel-estrellas', 'aria-hidden': 'true' }, estrellasEn(mejor)));
   }
 
+  // Una práctica tiene un solo nivel: no hay nada que elegir.
   function elegirNivel() {
+    if (slide.fen && slide.niveles.length === 1) { sesion?.destruir(); empezar(slide.niveles[0]); ctx.avatar.decir(slide.texto, { estado: 'contento' }); return; }
     sesion?.destruir();
     sesion = null;
     juego.hidden = true;
@@ -51,8 +54,11 @@ export function crearPartida(slide, ctx) {
   }
 
   function alTerminar(res) {
-    ctx.resueltos.set(res.id, res);
-    ctx.almacen.guardarEjercicio(res.id, res);
+    intentada = true;
+    if (res.cumplida !== false) {
+      ctx.resueltos.set(res.id, res);
+      ctx.almacen.guardarEjercicio(res.id, res);
+    }
     ctx.almacen.registrarJuego(); // racha diaria
     ganadas.replaceChildren(...estrellasEn(res.estrellas, 26));
     otra.hidden = false;
@@ -65,13 +71,14 @@ export function crearPartida(slide, ctx) {
     juego.hidden = false;
     otra.hidden = true;
     ganadas.replaceChildren();
-    consigna.textContent = T.jugando(nivel.nombre);
+    consigna.textContent = slide.meta ? T.meta[slide.meta] : T.jugando(nivel.nombre);
     tablero.coordenadas(ctx.almacen.ajustes.coordenadas);
     sesion = new SesionPartida({
       nivel, id: `${slide.id}-${n}`, tablero, avatar: ctx.avatar, sonido: ctx.sonido,
       alTerminar, alError: (tipo) => ctx.almacen.registrarError(tipo), alCambiar: () => ctx.refrescar(),
+      fen: slide.fen, meta: slide.meta, jugadas: slide.jugadas,
     });
-    ctx.avatar.temaFrases = [T.jugando(nivel.nombre)];
+    ctx.avatar.temaFrases = [consigna.textContent];
     sesion.iniciar();
     ctx.refrescar();
   }

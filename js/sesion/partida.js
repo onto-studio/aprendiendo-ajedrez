@@ -10,7 +10,7 @@ import { empujoncito } from '../textos/pistas.js';
 import { TEXTOS } from '../textos/interfaz.js';
 import { TEXTOS_PARTIDA as T } from '../textos/partida.js';
 import { esperar } from '../ui/dom.js';
-import { COLOR_NINO, EJERCICIO_LIBRE, final } from './partida-reglas.js';
+import { COLOR_NINO, EJERCICIO_LIBRE, balance, final, metaLograda } from './partida-reglas.js';
 import { TIEMPO_INACTIVIDAD } from './ejercicio.js';
 
 const FEN_INICIAL = 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1';
@@ -29,15 +29,18 @@ export class SesionPartida {
    * @param {(tipo:string)=>void} [o.alError]
    * @param {(cambio:string)=>void} [o.alCambiar]  avisa de cambios de estado (para repintar botones)
    * @param {number} [o.pausaRival]  ms de espera antes de que Capi mueva (se puede acortar al probar)
-   * @param {string} [o.fen]  posición de partida (la normal, salvo en las pruebas)
+   * @param {string} [o.fen]  posición de partida (la normal, salvo en las prácticas de finales y en las pruebas)
+   * @param {'gana'|'tablas'} [o.meta]  práctica con meta: sin lograrla no hay estrellas (tampoco castigo)
+   * @param {number} [o.jugadas]  con meta 'tablas': aguantar tantas jugadas sin perder material ya la cumple
    */
   constructor({
     nivel, id, tablero, avatar, sonido, alTerminar, alError, alCambiar = () => {}, pausaRival = PAUSA_DE_PIPO,
     tiempoInactividad = TIEMPO_INACTIVIDAD, fen = FEN_INICIAL,
-    colorNino = COLOR_NINO, rival = null, alMovimientoNino = null, textos = T,
+    colorNino = COLOR_NINO, rival = null, alMovimientoNino = null, textos = T, meta = null, jugadas = 0,
   }) {
     Object.assign(this, { nivel, id, tablero, avatar, sonido, alTerminar, alError, alCambiar, pausaRival, tiempoInactividad, colorNino, rival, alMovimientoNino, textos });
     this.pos = PosicionAjedrez.desdeFen(fen);
+    Object.assign(this, { meta, jugadas, hechas: 0, balanceInicial: balance(this.pos.piezas, colorNino) });
     this.pistas = 0;
     this.terminada = false;
     this.ocupado = false; // Capi piensa o hay una animación en curso
@@ -123,6 +126,7 @@ export class SesionPartida {
     await this.#aplicar(movNino);
     if (this.destruida) return;
     this.#avisarMovimientoNino(fenAntes, movNino);
+    this.hechas++;
     if (this.#revisarFinal()) return;
     await this.#turnoRival();
   }
@@ -164,8 +168,14 @@ export class SesionPartida {
   /** Si la partida terminó, lo anota y celebra (o consuela). Devuelve true si terminó. */
   #revisarFinal() {
     const fin = final(this.pos, this.colorNino);
-    if (fin) this.#terminar(fin.resultado, fin.motivo);
-    return !!fin;
+    if (fin) { this.#terminar(fin.resultado, fin.motivo); return true; }
+    if (this.#aguanto()) { this.#terminar('tablas', 'aguanto'); return true; }
+    return false;
+  }
+
+  #aguanto() {
+    return this.meta === 'tablas' && this.jugadas > 0 && this.hechas >= this.jugadas
+      && this.pos.turno === this.colorNino && balance(this.pos.piezas, this.colorNino) >= this.balanceInicial;
   }
 
   #terminar(resultado, motivo) {
@@ -177,16 +187,19 @@ export class SesionPartida {
     this.tablero.seleccionar(null);
     this.avatar.quitarAcciones();
     const { id, pistas } = this;
-    const estrellas = estrellasDePartida({ resultado, pistas });
-    this.sonido.reproducir(resultado === 'gana' ? 'acierto' : 'estrella');
-    this.alTerminar({ id, resultado, motivo, pistas, estrellas, ayuda: false, errores: 0 });
+    const cumplida = this.meta ? metaLograda(this.meta, resultado) : null;
+    // una práctica cumplida vale como una victoria; sin cumplir no da estrellas
+    const estrellas = cumplida === null ? estrellasDePartida({ resultado, pistas }) : cumplida ? estrellasDePartida({ resultado: 'gana', pistas }) : 0;
+    this.sonido.reproducir(resultado === 'gana' || cumplida ? 'acierto' : 'estrella');
+    this.alTerminar({ id, resultado, motivo, pistas, estrellas, cumplida, ayuda: false, errores: 0 });
     this.alCambiar('terminada');
     const frase = {
       gana: pistas ? this.textos.ganaConPistas : this.textos.gana,
       pierde: motivo === 'rendida' ? this.textos.rendida : this.textos.pierde,
       tablas: motivo === 'ahogado' ? this.textos.ahogado : this.textos.tablas,
     }[resultado];
-    this.avatar.decir(frase, { estado: resultado === 'gana' ? 'celebrando' : resultado === 'tablas' ? 'contento' : 'animando' });
+    if (cumplida === null) this.avatar.decir(frase, { estado: resultado === 'gana' ? 'celebrando' : resultado === 'tablas' ? 'contento' : 'animando' });
+    else this.avatar.decir(cumplida ? this.textos.metaLograda : this.textos.otraVez, { estado: cumplida ? 'celebrando' : 'animando' });
   }
 
   // ---------- ayudas ----------
