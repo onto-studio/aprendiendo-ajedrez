@@ -98,7 +98,7 @@ export default {
         {
           id: 's11-e6', tipo: 'mueve', modo: 'ajedrez',
           fen: '2rb2k1/r4pp1/p1qp1n2/4pP2/R1N1P2p/2N4P/RPP1Q1PK/8 w - - 14 27',
-          objetivo: 'llega', pieza: 'c4', destino: 'e3', solucion: ['c4e3'],
+          objetivo: 'llega', pieza: 'c4', destino: 'e3', solucion: ['c4e3'], sinEstrella: true,
           enunciado: 'Mejora tu caballo de c4: que vigile d5 desde una casilla segura.',
           explicacion: 'Desde e3 el caballo apunta a d5, el puesto de delante del peón retrasado.',
           pistas: {

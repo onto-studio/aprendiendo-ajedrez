@@ -87,7 +87,7 @@ export default {
         {
           id: 's20-e5', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r4k2/2R5/pn1r2p1/5p2/1P1p1P1p/3B4/P2KR1PP/8 w - - 2 31',
-          objetivo: 'llega', pieza: 'e2', destino: 'e7', solucion: ['e2e7'],
+          objetivo: 'llega', pieza: 'e2', destino: 'e7', solucion: ['e2e7'], sinEstrella: true,
           enunciado: 'Ya tienes una torre en séptima. Lleva la otra con ella.',
           explicacion: 'Dos torres juntas en la fila 7 son muy difíciles de parar.',
           pistas: {
@@ -98,7 +98,7 @@ export default {
         {
           id: 's20-e6', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r4k2/2R1R3/p2r2p1/3n1p2/1P1p1P1p/3B4/P2K2PP/8 w - - 4 32',
-          objetivo: 'llega', pieza: 'e7', destino: 'f7', solucion: ['e7f7'],
+          objetivo: 'llega', pieza: 'e7', destino: 'f7', solucion: ['e7f7'], sinEstrella: true,
           enunciado: 'Da jaque al rey negro con una torre, sin salir de la fila 7.',
           explicacion: 'Rf7+ amenaza al rey y la otra torre guarda a la de f7.',
           pistas: {
@@ -109,7 +109,7 @@ export default {
         {
           id: 's20-e7', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r3k3/2R2R2/p2r2p1/3n1p2/1P1p1P1p/3B4/P2K2PP/8 w - - 6 33',
-          objetivo: 'llega', pieza: 'c7', destino: 'b7', solucion: ['c7b7'],
+          objetivo: 'llega', pieza: 'c7', destino: 'b7', solucion: ['c7b7'], sinEstrella: true,
           enunciado: 'El rey está encerrado. Mueve tu torre de c7 un solo paso hacia la izquierda.',
           explicacion: 'La torre cambia de casilla sin dejar la fila 7. El rey sigue encerrado.',
           pistas: {

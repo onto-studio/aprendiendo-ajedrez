@@ -108,7 +108,7 @@ export default {
         {
           id: 's01-e6', tipo: 'mueve', modo: 'ajedrez',
           fen: 'rnbqr1k1/pp3ppp/5n2/2p5/1bPp4/2NQ1NP1/PP2PPBP/R1B2RK1 w - - 0 10',
-          objetivo: 'llega', pieza: 'c3', destino: 'd5', solucion: ['c3d5'],
+          objetivo: 'llega', pieza: 'c3', destino: 'd5', solucion: ['c3d5'], sinEstrella: true,
           enunciado: 'Colores cambiados: tu caballo de c3 puede plantarse en el centro, en campo rival.',
           explicacion: 'En d5 el caballo está en pleno centro y mira muchas casillas.',
           pistas: { 'pieza-no-corresponde': 'Usa el caballo de c3. Salta en L.', 'no-cumple-objetivo': 'Busca la casilla central a la que llega el caballo.' },
@@ -116,7 +116,7 @@ export default {
         {
           id: 's01-e7', tipo: 'mueve', modo: 'ajedrez',
           fen: 'rnbqrbk1/1p3pp1/7p/p2P4/3Q4/5NP1/1B2PPBP/R4RK1 w - - 2 17',
-          objetivo: 'llega', pieza: 'e2', destino: 'e4', solucion: ['e2e4'],
+          objetivo: 'llega', pieza: 'e2', destino: 'e4', solucion: ['e2e4'], sinEstrella: true,
           enunciado: 'Colores cambiados: tu dama ya está en el centro. Ayúdala con el peón de e2.',
           explicacion: 'Con peón en e4 y dama en d4, el centro es todo tuyo.',
           pistas: { 'no-cumple-objetivo': 'El peón de e2 avanza dos pasos hasta e4.' },

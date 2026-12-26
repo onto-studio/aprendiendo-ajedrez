@@ -98,7 +98,7 @@ export default {
         {
           id: 's26-e6', tipo: 'mueve', modo: 'ajedrez',
           fen: '2rq1rk1/2pnb1pp/p3p3/1p1p4/3P4/1P3N1P/P1QB1PP1/R3R1K1 w - - 0 21',
-          objetivo: 'llega', pieza: 'e1', destino: 'e6', solucion: ['e1e6'],
+          objetivo: 'llega', pieza: 'e1', destino: 'e6', solucion: ['e1e6'], sinEstrella: true,
           enunciado: 'Se abrió la columna e. Entra con tu torre ganando un peón.',
           explicacion: 'La torre en e6 está en la sexta fila, en el campo de las negras.',
           pistas: {

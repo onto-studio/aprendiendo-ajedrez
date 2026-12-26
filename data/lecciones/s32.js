@@ -115,7 +115,7 @@ export default {
         {
           id: 's32-e7', tipo: 'mueve', modo: 'ajedrez',
           fen: '6k1/p3b1pp/2q1pr2/2p5/2Np4/Pr1P2PB/1P2QP1P/4R1K1 w - - 8 24',
-          objetivo: 'llega', pieza: 'c4', destino: 'a5', solucion: ['c4a5'],
+          objetivo: 'llega', pieza: 'c4', destino: 'a5', solucion: ['c4a5'], sinEstrella: true,
           enunciado: 'Colores cambiados: tu caballo puede atacar dos piezas a la vez. ¡Búscalo!',
           explicacion: 'Na5 ataca la dama y la torre a la vez: es un ataque doble.',
           pistas: {

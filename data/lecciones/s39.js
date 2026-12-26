@@ -74,7 +74,7 @@ export default {
       ejercicios: [
         {
           id: 's39-e4', tipo: 'mueve', modo: 'ajedrez', fen: 'r7/r1p2pk1/1p1p1pb1/p3p3/PPP1P1P1/2PBKP2/8/RR6 w - - 0 1',
-          objetivo: 'llega', pieza: 'c4', destino: 'c5', solucion: ['c4c5'],
+          objetivo: 'llega', pieza: 'c4', destino: 'c5', solucion: ['c4c5'], sinEstrella: true,
           enunciado: 'Colores cambiados: juega por el lado de la dama. Empuja el peón de c.',
           explicacion: 'c5 ataca el peón de b6 y abre líneas para tus torres.',
           pistas: {
@@ -84,7 +84,7 @@ export default {
         },
         {
           id: 's39-e5', tipo: 'mueve', modo: 'ajedrez', fen: 'r7/r4pk1/1p1p1pb1/4p3/Pp2P1P1/2PBKP2/8/RR6 w - - 0 1',
-          objetivo: 'llega', pieza: 'b1', destino: 'b4', solucion: ['b1b4'],
+          objetivo: 'llega', pieza: 'b1', destino: 'b4', solucion: ['b1b4'], sinEstrella: true,
           enunciado: 'Colores cambiados: gana un peón con tu torre.',
           explicacion: 'Con la torre ganas el peón y sigues con la iniciativa.',
           pistas: {
@@ -94,7 +94,7 @@ export default {
         },
         {
           id: 's39-e6', tipo: 'mueve', modo: 'ajedrez', fen: 'r7/5pk1/5pb1/2rpp3/PR2P1P1/2PBKP2/8/R7 w - - 0 1',
-          objetivo: 'llega', pieza: 'b4', destino: 'b5', solucion: ['b4b5'],
+          objetivo: 'llega', pieza: 'b4', destino: 'b5', solucion: ['b4b5'], sinEstrella: true,
           enunciado: 'Colores cambiados: ataca la torre rival con tu torre, subiendo a la fila 5.',
           explicacion: 'La torre en b5 ataca la torre rival de c5. Tu ventaja ya es grande.',
           pistas: {
@@ -104,7 +104,7 @@ export default {
         },
         {
           id: 's39-e7', tipo: 'mueve', modo: 'ajedrez', fen: 'r7/5pk1/5pb1/1R1pp3/P3P1P1/2rBKP2/8/R7 w - - 0 1',
-          objetivo: 'llega', pieza: 'b5', destino: 'd5', solucion: ['b5d5'],
+          objetivo: 'llega', pieza: 'b5', destino: 'd5', solucion: ['b5d5'], sinEstrella: true,
           enunciado: 'Colores cambiados: tu torre puede ganar otro peón. ¡Encuéntralo!',
           explicacion: 'La torre gana un peón más. Con tanta ventaja, el rival ya no tiene defensa.',
           pistas: {

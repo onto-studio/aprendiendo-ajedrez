@@ -60,7 +60,7 @@ export default {
         {
           id: 's22-e3', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r1b2rk1/1p1nqppp/p1p1p3/4P3/2P2P2/2bBP3/P2B2PP/R2Q1RK1 w - - 0 14',
-          objetivo: 'llega', pieza: 'd2', destino: 'c3', solucion: ['d2c3'],
+          objetivo: 'llega', pieza: 'd2', destino: 'c3', solucion: ['d2c3'], sinEstrella: true,
           enunciado: 'Las negras cambiaron su alfil por un caballo. Recaptura con el alfil.',
           explicacion: 'Bxc3: sigues con los dos alfiles. Es la mejor jugada.',
           pistas: {
@@ -82,7 +82,7 @@ export default {
         {
           id: 's22-e5', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r1bR1rk1/4q1p1/2p1p2Q/p7/2p2P2/3nP1R1/P1BB2PP/6K1 w - - 1 25',
-          objetivo: 'llega', pieza: 'd2', destino: 'c3', solucion: ['d2c3'],
+          objetivo: 'llega', pieza: 'd2', destino: 'c3', solucion: ['d2c3'], sinEstrella: true,
           enunciado: 'Tu dama y tu torre miran a g7. Suma el alfil por la gran diagonal.',
           explicacion: 'Con Bc3, g7 tiene tres atacantes y solo dos defensores.',
           pistas: {
@@ -93,7 +93,7 @@ export default {
         {
           id: 's22-e6', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r1bR1rk1/4q1p1/2p4Q/p3n3/2p2P2/4P1R1/P1B3PP/6K1 w - - 0 27',
-          objetivo: 'llega', pieza: 'h6', destino: 'h7', solucion: ['h6h7'],
+          objetivo: 'llega', pieza: 'h6', destino: 'h7', solucion: ['h6h7'], sinEstrella: true,
           enunciado: 'Tu dama puede dar un jaque decisivo. Busca uno donde otra pieza la proteja.',
           explicacion: 'El alfil de c2 mira a h7: el rey no puede comer la dama.',
           pistas: {

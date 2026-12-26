@@ -108,7 +108,7 @@ export default {
           modo: 'ajedrez',
           fen: '8/8/8/2k5/p3K3/8/8/8 w - - 0 1',
           objetivo: 'llega',
-          solucion: ['e4d3'],
+          solucion: ['e4d3'], sinEstrella: true,
           enunciado: 'Defiende el rincón a1.',
           explicacion: 'El rey blanco llega a tiempo: tablas.',
           pieza: 'e4',

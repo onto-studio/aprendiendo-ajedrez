@@ -90,7 +90,7 @@ export default {
         {
           id: 's31-e5', tipo: 'mueve', modo: 'ajedrez',
           fen: '2b2rk1/r5p1/pq2p1Qp/1p1ppP2/3N4/7R/PPP3PP/1K1R4 w - - 0 24',
-          objetivo: 'llega', pieza: 'h3', destino: 'h6', solucion: ['h3h6'],
+          objetivo: 'llega', pieza: 'h3', destino: 'h6', solucion: ['h3h6'], sinEstrella: true,
           enunciado: 'Come el peón que está delante del rey negro con tu torre.',
           explicacion: 'Rxh6 come el peón de h6. Tu torre y tu dama ya miran el rey negro.',
           pistas: {
@@ -112,7 +112,7 @@ export default {
         {
           id: 's31-e7', tipo: 'mueve', modo: 'ajedrez',
           fen: '2b1Qr1k/r5p1/pq2p3/1p1ppP2/3N4/8/PPP3PP/1K1R4 w - - 0 27',
-          objetivo: 'llega', pieza: 'e8', destino: 'f8', solucion: ['e8f8'],
+          objetivo: 'llega', pieza: 'e8', destino: 'f8', solucion: ['e8f8'], sinEstrella: true,
           enunciado: 'Ahora tu dama come una torre y da jaque.',
           explicacion: 'Qxf8+ come la torre de f8 con jaque. Entregaste una torre y ganaste otra.',
           pistas: {
@@ -134,7 +134,7 @@ export default {
         {
           id: 's31-e9', tipo: 'mueve', modo: 'ajedrez',
           fen: '2b5/r1q5/p3P1p1/1p1p1QN1/4p1Pk/8/PPP5/1K1R4 w - - 0 34',
-          objetivo: 'llega', pieza: 'd1', destino: 'h1', solucion: ['d1h1'],
+          objetivo: 'llega', pieza: 'd1', destino: 'h1', solucion: ['d1h1'], sinEstrella: true,
           enunciado: 'Da jaque con tu torre por la columna h.',
           explicacion: 'Rh1+ da jaque por la columna h. Ahora el rey negro se queda sin refugio.',
           pistas: {

@@ -110,7 +110,7 @@ export default {
         },
         {
           id: 's08-e7', tipo: 'mueve', modo: 'ajedrez', fen: FEN_46,
-          objetivo: 'llega', pieza: 'c2', destino: 'c8', solucion: ['c2c8'],
+          objetivo: 'llega', pieza: 'c2', destino: 'c8', solucion: ['c2c8'], sinEstrella: true,
           enunciado: 'Las negras están atadas. Entra con tu torre de c2 dando jaque.',
           explicacion: 'La torre llega a la última fila y da jaque al rey.',
           pistas: {

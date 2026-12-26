@@ -80,7 +80,7 @@ export default {
         {
           id: 's04-e5', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r1q1rbk1/5ppp/p1bp1n2/1p2p3/1P2P3/2P4P/P1B2PPN/R2QRNK1 w - - 0 20',
-          objetivo: 'llega', pieza: 'h2', destino: 'g4', solucion: ['h2g4'],
+          objetivo: 'llega', pieza: 'h2', destino: 'g4', solucion: ['h2g4'], sinEstrella: true,
           enunciado: 'Vuelve a atacar al caballo que vigila d5, ahora con un caballo tuyo.',
           explicacion: 'Ng4 ataca el caballo de f6. Si lo cambian, d5 queda menos cuidada.',
           pistas: { 'pieza-no-corresponde': 'Usa el caballo de h2. Salta en L.', 'no-cumple-objetivo': 'Busca la casilla g4, desde donde ves el caballo de f6.' },
@@ -96,7 +96,7 @@ export default {
         {
           id: 's04-e7', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r3rbk1/3b1ppp/p2p4/1p2p3/1P2P1P1/2q1N3/P1B2PP1/R2QR1K1 w - - 0 23',
-          objetivo: 'llega', pieza: 'e3', destino: 'd5', solucion: ['e3d5'],
+          objetivo: 'llega', pieza: 'e3', destino: 'd5', solucion: ['e3d5'], sinEstrella: true,
           enunciado: '¡Instala tu caballo en la casilla débil del centro!',
           explicacion: 'Nd5 ataca la dama y ningún peón negro puede echar al caballo.',
           pistas: { 'pieza-no-corresponde': 'Usa el caballo de e3. Salta en L.', 'no-cumple-objetivo': 'Busca la casilla d5, en el centro.' },

@@ -103,7 +103,7 @@ export default {
         {
           id: 's05-e8', tipo: 'mueve', modo: 'ajedrez',
           fen: '2r2rk1/2q1ppbp/p1n3p1/1pPB4/8/2P2Q2/1P3PPP/R1B1R1K1 w - - 1 22',
-          objetivo: 'llega', pieza: 'c1', destino: 'f4', solucion: ['c1f4'],
+          objetivo: 'llega', pieza: 'c1', destino: 'f4', solucion: ['c1f4'], sinEstrella: true,
           enunciado: 'Saca tu último alfil y ataca la dama negra.',
           explicacion: 'Bf4 activa el último alfil y ataca la dama de c7.',
           pistas: { 'pieza-no-corresponde': 'Usa el alfil de c1. Va en diagonal.', 'no-cumple-objetivo': 'Busca la casilla f4, desde donde ves la dama.' },

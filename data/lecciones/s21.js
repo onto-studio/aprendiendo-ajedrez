@@ -86,7 +86,7 @@ export default {
         {
           id: 's21-e5', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r1b2r1k/ppqn2bp/3p2p1/3Q1p2/8/BP1BR2P/P1PP1PP1/4R1K1 w - - 2 19',
-          objetivo: 'llega', pieza: 'e3', destino: 'e8', solucion: ['e3e8'],
+          objetivo: 'llega', pieza: 'e3', destino: 'e8', solucion: ['e3e8'], sinEstrella: true,
           enunciado: 'Lleva tu torre de e3 a la última fila. ¡La otra torre la protege!',
           explicacion: 'Si la comen en e8, la torre de e1 recaptura con jaque.',
           pistas: {
@@ -97,7 +97,7 @@ export default {
         {
           id: 's21-e6', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r1b1Rr1k/ppq3bp/3p1np1/3Q1p2/8/BP1B3P/P1PP1PP1/4R1K1 w - - 4 20',
-          objetivo: 'llega', pieza: 'e8', destino: 'f8', solucion: ['e8f8'],
+          objetivo: 'llega', pieza: 'e8', destino: 'f8', solucion: ['e8f8'], sinEstrella: true,
           enunciado: 'Cambia las torres dando jaque.',
           explicacion: 'Rxf8+ da jaque y quita una torre al rey negro.',
           pistas: {

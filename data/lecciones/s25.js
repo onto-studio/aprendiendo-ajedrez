@@ -96,7 +96,7 @@ export default {
         {
           id: 's25-e5', tipo: 'mueve', modo: 'ajedrez',
           fen: '1q3rk1/r5b1/p2p1nB1/2pp2BN/p5b1/8/1P2Q1PP/4RR1K w - - 2 27',
-          objetivo: 'llega', pieza: 'h5', destino: 'f6', solucion: ['h5f6'],
+          objetivo: 'llega', pieza: 'h5', destino: 'f6', solucion: ['h5f6'], sinEstrella: true,
           enunciado: 'Cambia la pieza que sostiene la defensa negra, aunque sea dando jaque.',
           explicacion: 'Nxf6+ da jaque y deja sin protección al alfil de g4.',
           pistas: {
@@ -107,7 +107,7 @@ export default {
         {
           id: 's25-e6', tipo: 'mueve', modo: 'ajedrez',
           fen: '1q4k1/r5b1/p2p1rB1/2pp2B1/p5b1/8/1P2Q1PP/4RR1K w - - 0 28',
-          objetivo: 'llega', pieza: 'e2', destino: 'g4', solucion: ['e2g4'],
+          objetivo: 'llega', pieza: 'e2', destino: 'g4', solucion: ['e2g4'], sinEstrella: true,
           enunciado: 'El guardián ya no está. Cobra la pieza que quedó sola.',
           explicacion: 'El alfil estaba sin protección: Qxg4 gana una pieza.',
           pistas: {

@@ -82,7 +82,7 @@ export default {
         {
           id: 's33-e4', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r1bqrnk1/ppp1bpp1/3N3p/2P5/3P4/3Q1N2/PPB1p1PP/R4RK1 w - - 2 16',
-          objetivo: 'llega', pieza: 'd6', destino: 'f7', solucion: ['d6f7'],
+          objetivo: 'llega', pieza: 'd6', destino: 'f7', solucion: ['d6f7'], sinEstrella: true,
           enunciado: 'Come un peón con el caballo y ataca la dama negra a la vez.',
           explicacion: 'Nxf7 come un peón y ataca la dama de d8. Las negras no pueden respirar.',
           pistas: {
@@ -93,7 +93,7 @@ export default {
         {
           id: 's33-e5', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r1bqrnk1/ppp1bNp1/7p/2P5/3P4/3Q1N2/PPB3PP/R4qK1 w - - 0 17',
-          objetivo: 'llega', pieza: 'a1', destino: 'f1', solucion: ['a1f1'],
+          objetivo: 'llega', pieza: 'a1', destino: 'f1', solucion: ['a1f1'], sinEstrella: true,
           enunciado: 'Recupera la dama negra con la torre. Tu caballo sigue atacando.',
           explicacion: 'Rxf1 recupera material y el caballo de f7 sigue atacando la dama de d8.',
           pistas: {
@@ -104,7 +104,7 @@ export default {
         {
           id: 's33-e6', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r3rnk1/ppp1qNp1/7p/2P1b3/3P1Q2/1B6/PP4PP/5RK1 w - - 0 22',
-          objetivo: 'llega', pieza: 'f7', destino: 'e5', solucion: ['f7e5'],
+          objetivo: 'llega', pieza: 'f7', destino: 'e5', solucion: ['f7e5'], sinEstrella: true,
           enunciado: 'Mueve tu caballo comiendo un alfil y destapa el jaque del otro lado.',
           explicacion: 'Al moverse el caballo, el alfil de b3 queda libre y da jaque. Es un jaque descubierto.',
           pistas: {

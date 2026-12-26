@@ -77,7 +77,7 @@ export default {
         {
           id: 's23-e3', tipo: 'mueve', modo: 'ajedrez',
           fen: '3r1rk1/ppq2ppp/5b2/8/2P5/3Q2P1/PP2RPBP/4R1K1 w - - 5 21',
-          objetivo: 'llega', pieza: 'g2', destino: 'd5', solucion: ['g2d5'],
+          objetivo: 'llega', pieza: 'g2', destino: 'd5', solucion: ['g2d5'], sinEstrella: true,
           enunciado: 'Colores cambiados: centraliza tu alfil claro para que apunte a f7.',
           explicacion: 'Desde d5 el alfil claro apunta a f7 y el alfil rival no puede defender allí.',
           pistas: {
@@ -88,7 +88,7 @@ export default {
         {
           id: 's23-e4', tipo: 'mueve', modo: 'ajedrez',
           fen: '3q1r1k/5p1p/1p4p1/p2B2bP/2P5/1P3QP1/P4P2/3R2K1 w - - 4 30',
-          objetivo: 'llega', pieza: 'd5', destino: 'f7', solucion: ['d5f7'],
+          objetivo: 'llega', pieza: 'd5', destino: 'f7', solucion: ['d5f7'], sinEstrella: true,
           enunciado: 'Colores cambiados: hay un peón que su alfil oscuro no puede defender. ¡Gánalo!',
           explicacion: 'Bxf7: es una casilla clara y el alfil rival, de otro color, no la defiende.',
           pistas: {
@@ -99,7 +99,7 @@ export default {
         {
           id: 's23-e5', tipo: 'mueve', modo: 'ajedrez',
           fen: '5r1k/4qB1p/1p4p1/p5bP/2P5/1P3QP1/P4P2/3R2K1 w - - 1 31',
-          objetivo: 'llega', pieza: 'd1', destino: 'd7', solucion: ['d1d7'],
+          objetivo: 'llega', pieza: 'd1', destino: 'd7', solucion: ['d1d7'], sinEstrella: true,
           enunciado: 'Colores cambiados: entra con la torre a la séptima fila. Ataca la dama.',
           explicacion: 'Rd7 ataca la dama de e7. Con el alfil de otro color, el rival no se defiende.',
           pistas: {

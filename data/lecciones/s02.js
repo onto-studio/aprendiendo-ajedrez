@@ -81,7 +81,7 @@ export default {
         {
           id: 's02-e5', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r1b1k2r/ppb1qppp/7n/n1p1P3/3p4/P2Q1N2/BP1N1PPP/R1B2RK1 w kq - 1 14',
-          objetivo: 'llega', pieza: 'd2', destino: 'e4', solucion: ['d2e4'],
+          objetivo: 'llega', pieza: 'd2', destino: 'e4', solucion: ['d2e4'], sinEstrella: true,
           enunciado: 'Saca el caballo de d2 al centro y libera a tu alfil de c1.',
           explicacion: 'Ne4 centraliza el caballo y abre la diagonal del alfil.',
           pistas: { 'pieza-no-corresponde': 'Usa el caballo de d2. Salta en L.', 'no-cumple-objetivo': 'Busca la casilla central e4.' },
@@ -89,7 +89,7 @@ export default {
         {
           id: 's02-e6', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r1b1k2r/ppb1qppp/8/4P3/2QpN1n1/P4N2/1P3PPP/R1B2RK1 w kq - 1 17',
-          objetivo: 'llega', pieza: 'c1', destino: 'g5', solucion: ['c1g5'],
+          objetivo: 'llega', pieza: 'c1', destino: 'g5', solucion: ['c1g5'], sinEstrella: true,
           enunciado: 'Saca tu último alfil y ataca la dama negra.',
           explicacion: 'Bg5 entra al juego y ataca la dama de e7 de una vez.',
           pistas: { 'pieza-no-corresponde': 'Usa el alfil de c1. Va en diagonal.', 'no-cumple-objetivo': 'Busca la casilla g5, desde donde mira a la dama.' },
@@ -97,7 +97,7 @@ export default {
         {
           id: 's02-e7', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r1b1k2r/ppb2ppp/8/4q1B1/2QpN3/P7/1P3PPP/R4RK1 w kq - 0 19',
-          objetivo: 'llega', pieza: 'f2', destino: 'f4', solucion: ['f2f4'],
+          objetivo: 'llega', pieza: 'f2', destino: 'f4', solucion: ['f2f4'], sinEstrella: true,
           enunciado: 'Con todas tus piezas fuera, ataca la dama con un peón.',
           explicacion: 'f4 ataca la dama y ella tiene que dejar el centro.',
           pistas: { 'pieza-no-corresponde': 'Usa un peón. Está en la segunda fila.', 'no-cumple-objetivo': 'El peón de f2 avanza dos pasos y ataca la dama.' },

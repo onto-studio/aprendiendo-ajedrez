@@ -98,7 +98,7 @@ export default {
           modo: 'ajedrez',
           fen: '2q3k1/5ppp/8/3N4/8/7P/5PP1/3R2K1 w - - 0 1',
           objetivo: 'llega',
-          solucion: ['d5e7'],
+          solucion: ['d5e7'], sinEstrella: true,
           enunciado: 'Un salto con jaque que también amenaza algo grande.',
           explicacion: 'Jaque y ataque a la dama: horquilla.',
           pieza: 'd5',

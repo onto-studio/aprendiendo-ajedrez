@@ -70,7 +70,7 @@ export default {
       ejercicios: [
         {
           id: 's07-e4', tipo: 'mueve', modo: 'ajedrez', fen: FEN_10,
-          objetivo: 'llega', pieza: 'c3', destino: 'd5', solucion: ['c3d5'],
+          objetivo: 'llega', pieza: 'c3', destino: 'd5', solucion: ['c3d5'], sinEstrella: true,
           enunciado: 'Las negras no tienen peón en la columna c. Planta un caballo en el centro de su campo.',
           explicacion: 'Desde d5 ningún peón negro lo puede echar.',
           pistas: {

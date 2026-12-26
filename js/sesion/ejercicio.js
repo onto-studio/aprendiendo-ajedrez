@@ -68,7 +68,7 @@ export class SesionEjercicio {
     this.resto = new Set(ej.objetivo === 'recoge' ? ej.estrellas : []);
     t.poner(this.pos.piezas);
     t.limpiar();
-    t.estrellas(ej.estrellas ?? (ej.objetivo === 'llega' ? [ej.destino] : []));
+    t.estrellas(ej.estrellas ?? (ej.objetivo === 'llega' && !ej.sinEstrella ? [ej.destino] : []));
   }
 
   #esPropia(sq) {

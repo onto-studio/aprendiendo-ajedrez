@@ -97,7 +97,7 @@ export default {
         {
           id: 's24-e5', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r2qnrk1/1b3pb1/7p/pBpPp1pP/Pp2P1P1/5P2/1P1NN3/R2QK2R w KQ - 4 20',
-          objetivo: 'llega', pieza: 'b5', destino: 'e8', solucion: ['b5e8'],
+          objetivo: 'llega', pieza: 'b5', destino: 'e8', solucion: ['b5e8'], sinEstrella: true,
           enunciado: 'El caballo negro se escondió en la última fila. Cámbialo con tu alfil.',
           explicacion: 'Bxe8: las negras se quedan sin caballos, y tú sin alfiles.',
           pistas: {
@@ -108,7 +108,7 @@ export default {
         {
           id: 's24-e6', tipo: 'mueve', modo: 'ajedrez',
           fen: '2br1b2/r4p1k/q6p/p1pPp1pP/PpN1P1P1/1Q3PN1/1PR3K1/2R5 w - - 16 29',
-          objetivo: 'llega', pieza: 'c4', destino: 'e5', solucion: ['c4e5'],
+          objetivo: 'llega', pieza: 'c4', destino: 'e5', solucion: ['c4e5'], sinEstrella: true,
           enunciado: 'Un peón negro del centro quedó sin defensa. ¡Cómelo!',
           explicacion: 'Nxe5 gana un peón limpio: ninguna pieza negra puede recapturar.',
           pistas: {

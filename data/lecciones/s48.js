@@ -97,7 +97,7 @@ export default {
           modo: 'ajedrez',
           fen: '1R6/8/8/8/8/4pk2/r7/4K3 w - - 0 1',
           objetivo: 'llega',
-          solucion: ['b8f8'],
+          solucion: ['b8f8'], sinEstrella: true,
           enunciado: 'Da jaque por detrás.',
           explicacion: 'El rey negro tiene que alejarse de su peón.',
           pieza: 'b8',

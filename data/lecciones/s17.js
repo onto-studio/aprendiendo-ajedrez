@@ -98,7 +98,7 @@ export default {
         {
           id: 's17-e6', tipo: 'mueve', modo: 'ajedrez',
           fen: '2rr4/5kpp/3P1p2/p7/1pR5/1P6/1PPR2PP/6K1 w - - 2 28',
-          objetivo: 'llega', pieza: 'c4', destino: 'c7', solucion: ['c4c7'],
+          objetivo: 'llega', pieza: 'c4', destino: 'c7', solucion: ['c4c7'], sinEstrella: true,
           enunciado: 'Sube la torre de c4 hasta la fila 7 dando jaque.',
           explicacion: 'Rc7+: la torre ataca al rey y a los peones, mientras el peón pasado espera.',
           pistas: {

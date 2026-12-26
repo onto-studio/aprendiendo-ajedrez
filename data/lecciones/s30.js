@@ -93,7 +93,7 @@ export default {
         },
         {
           id: 's30-e5', tipo: 'mueve', modo: 'ajedrez', fen: F31,
-          objetivo: 'llega', pieza: 'e4', destino: 'g6', solucion: ['e4g6'],
+          objetivo: 'llega', pieza: 'e4', destino: 'g6', solucion: ['e4g6'], sinEstrella: true,
           enunciado: 'Ya casi no hay escudo. Rómpelo del todo con tu alfil.',
           explicacion: 'Bxg6 apunta al rey y deja a las negras sin defensas.',
           pistas: {
@@ -103,7 +103,7 @@ export default {
         },
         {
           id: 's30-e6', tipo: 'mueve', modo: 'ajedrez', fen: F32,
-          objetivo: 'llega', pieza: 'g3', destino: 'h5', solucion: ['g3h5'],
+          objetivo: 'llega', pieza: 'g3', destino: 'h5', solucion: ['g3h5'], sinEstrella: true,
           enunciado: 'Trae otra pieza al ataque: un caballo que mire a la vez a g7 y a f6.',
           explicacion: 'Nh5 mira a g7 y f6. Ahora la dama y el caballo apuntan al rey.',
           pistas: {
@@ -113,7 +113,7 @@ export default {
         },
         {
           id: 's30-e7', tipo: 'mueve', modo: 'ajedrez', fen: F35,
-          objetivo: 'llega', pieza: 'h5', destino: 'f6', solucion: ['h5f6'],
+          objetivo: 'llega', pieza: 'h5', destino: 'f6', solucion: ['h5f6'], sinEstrella: true,
           enunciado: 'Da jaque con tu caballo y deja el camino listo para la dama.',
           explicacion: 'Nf6+ da jaque y deja a la dama de h6 lista para entrar.',
           pistas: {

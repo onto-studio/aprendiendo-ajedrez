@@ -73,7 +73,7 @@ export default {
         {
           id: 's03-e4', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r1b1kb1r/ppp2ppp/2n5/3q4/3pn3/5N2/PPP2PPP/RNBQR1K1 w kq - 0 8',
-          objetivo: 'llega', pieza: 'b1', destino: 'c3', solucion: ['b1c3'],
+          objetivo: 'llega', pieza: 'b1', destino: 'c3', solucion: ['b1c3'], sinEstrella: true,
           enunciado: 'El caballo negro de e4 está clavado a su rey. Ataca la dama con tu caballo.',
           explicacion: 'Nc3 ataca la dama y el caballo de e4 no puede capturar: está clavado.',
           pistas: { 'pieza-no-corresponde': 'Usa el caballo de b1. Salta en L.', 'no-cumple-objetivo': 'Busca la casilla c3, desde donde el caballo ataca la dama.' },
@@ -81,7 +81,7 @@ export default {
         {
           id: 's03-e5', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r3k2r/ppp2ppp/2n1b3/2b2qB1/3pN3/5N2/PPP2PPP/R2QR1K1 w kq - 5 12',
-          objetivo: 'llega', pieza: 'f3', destino: 'h4', solucion: ['f3h4'],
+          objetivo: 'llega', pieza: 'f3', destino: 'h4', solucion: ['f3h4'], sinEstrella: true,
           enunciado: 'Ataca la dama negra con tu caballo de f3.',
           explicacion: 'Nh4 ataca la dama. El alfil de c5 solo lo defiende ella.',
           pistas: { 'pieza-no-corresponde': 'Usa el caballo de f3. Salta en L.', 'no-cumple-objetivo': 'Busca la casilla h4, desde donde el caballo ve la dama.' },
@@ -89,7 +89,7 @@ export default {
         {
           id: 's03-e6', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r3k2r/ppp2ppp/2n1b3/2bq2B1/3pN2N/8/PPP2PPP/R2QR1K1 w kq - 7 13',
-          objetivo: 'llega', pieza: 'c2', destino: 'c4', solucion: ['c2c4'],
+          objetivo: 'llega', pieza: 'c2', destino: 'c4', solucion: ['c2c4'], sinEstrella: true,
           enunciado: 'Persigue otra vez a la dama negra con un peón.',
           explicacion: 'c4 ataca la dama. Las negras no encuentran casilla tranquila.',
           pistas: { 'pieza-no-corresponde': 'Usa un peón. Está en la segunda fila.', 'no-cumple-objetivo': 'El peón de c2 avanza dos pasos y ataca la dama.' },

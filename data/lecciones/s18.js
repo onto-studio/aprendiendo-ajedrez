@@ -96,7 +96,7 @@ export default {
         {
           id: 's18-e6', tipo: 'mueve', modo: 'ajedrez',
           fen: '3r4/1p3k1p/1p1P4/p3Prp1/P2R4/4K2P/1P6/2R5 w - - 0 37',
-          objetivo: 'llega', pieza: 'c1', destino: 'c7', solucion: ['c1c7'],
+          objetivo: 'llega', pieza: 'c1', destino: 'c7', solucion: ['c1c7'], sinEstrella: true,
           enunciado: 'Colores cambiados. Con tu peón pasado seguro, entra con la torre por la columna c.',
           explicacion: 'Rc7+: jaque desde la fila 7. Tus peones pasados hacen el resto.',
           pistas: {

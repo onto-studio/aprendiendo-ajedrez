@@ -61,7 +61,7 @@ export default {
         {
           id: 's14-e3', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r2r2k1/p4pp1/1pn2q2/3p1N1n/3PP2p/P2Q1P2/6PP/2B1RRK1 w - - 3 20',
-          objetivo: 'llega', pieza: 'e4', destino: 'e5', solucion: ['e4e5'],
+          objetivo: 'llega', pieza: 'e4', destino: 'e5', solucion: ['e4e5'], sinEstrella: true,
           enunciado: 'Partida real. Avanza otra vez el peón de e4 para atacar la dama.',
           explicacion: 'e5 ataca a la dama negra y le quita f6 y d6. Una gran jugada.',
           pistas: {
@@ -72,7 +72,7 @@ export default {
         {
           id: 's14-e4', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r2r2k1/p4pp1/1pn3q1/3pPN1n/3P3p/P2Q1P2/6PP/2B1RRK1 w - - 1 21',
-          objetivo: 'llega', pieza: 'f3', destino: 'f4', solucion: ['f3f4'],
+          objetivo: 'llega', pieza: 'f3', destino: 'f4', solucion: ['f3f4'], sinEstrella: true,
           enunciado: 'Protege el peón de e5 con otro peón.',
           explicacion: 'Con f4, el peón de e5 queda protegido y las blancas siguen con espacio.',
           pistas: {

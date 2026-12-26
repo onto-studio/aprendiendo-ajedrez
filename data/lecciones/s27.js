@@ -63,7 +63,7 @@ export default {
       ejercicios: [
         {
           id: 's27-e3', tipo: 'mueve', modo: 'ajedrez', fen: W6,
-          objetivo: 'llega', pieza: 'c3', destino: 'd5', solucion: ['c3d5'],
+          objetivo: 'llega', pieza: 'c3', destino: 'd5', solucion: ['c3d5'], sinEstrella: true,
           enunciado: 'Pon tu caballo en el centro y ataca a la dama negra de b6.',
           explicacion: 'Nd5 ataca la dama y las piezas negras quedan pasivas.',
           pistas: {
@@ -83,7 +83,7 @@ export default {
         },
         {
           id: 's27-e5', tipo: 'mueve', modo: 'ajedrez', fen: W12,
-          objetivo: 'llega', pieza: 'a2', destino: 'a4', solucion: ['a2a4'],
+          objetivo: 'llega', pieza: 'a2', destino: 'a4', solucion: ['a2a4'], sinEstrella: true,
           enunciado: 'Ataca el peón negro de b5 con tu peón de la columna a.',
           explicacion: 'a4 ataca a b5. Ahora las negras deben cuidar dos lados a la vez.',
           pistas: {
@@ -93,7 +93,7 @@ export default {
         },
         {
           id: 's27-e6', tipo: 'mueve', modo: 'ajedrez', fen: W14,
-          objetivo: 'llega', pieza: 'd5', destino: 'e7', solucion: ['d5e7'],
+          objetivo: 'llega', pieza: 'd5', destino: 'e7', solucion: ['d5e7'], sinEstrella: true,
           enunciado: 'La torre de c6 se quedó sin ayuda. ¡Come el alfil con jaque!',
           explicacion: 'Nxe7+ da jaque y destapa a tu dama, que mira a la torre de c6.',
           pistas: {

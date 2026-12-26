@@ -29,6 +29,7 @@ Mira `u14.js` para ver `explicacion`/`desafio` con tablero y marcas.
 ```
 
 - Objetivos útiles aquí: `mate1`, `captura`, `llega` (con `destino`), `toca` (con `acepta: { lista: [...] }`).
+- En un desafío de `llega`, `sinEstrella: true` oculta la estrella del destino. Úsalo solo si no hay otra jugada igual de buena.
 - `solucion` lista **todas** las jugadas válidas en UCI. El validador falla si hay otra jugada que cumple el objetivo y no la declaraste.
 - **Siempre mueven las blancas** en los ejercicios (test del proyecto). Si tu posición real tiene turno negro, voltea los colores
   del FEN (mirror) o elige otra posición.

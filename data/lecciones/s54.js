@@ -72,7 +72,7 @@ export default {
           modo: 'ajedrez',
           fen: 'r1b1kb1r/pp1nq1p1/2p1pn1p/8/3P4/3B1N2/PPP2PPP/R1BQ1RK1 w kq - 0 10',
           objetivo: 'llega',
-          solucion: ['d3g6'],
+          solucion: ['d3g6'], sinEstrella: true,
           enunciado: 'Las negras comieron en e6. ¿Qué jaque sigue?',
           explicacion: 'El rey negro pierde el enroque y queda en el centro.',
           pieza: 'd3',

@@ -84,7 +84,7 @@ export default {
         {
           id: 's13-e5', tipo: 'mueve', modo: 'ajedrez',
           fen: 'rnbqkb1r/5ppp/p1p2n2/1p1p4/2PPp3/1QN1P2N/PP3PPP/R1B1KB1R w KQkq - 0 7',
-          objetivo: 'llega', pieza: 'c4', destino: 'd5', solucion: ['c4d5'],
+          objetivo: 'llega', pieza: 'c4', destino: 'd5', solucion: ['c4d5'], sinEstrella: true,
           enunciado: 'Colores cambiados: partida real. Con tu peón de c, captura hacia el centro.',
           explicacion: 'Dolmatov tomó en d4. Así empieza a deshacerse la cadena.',
           pistas: {

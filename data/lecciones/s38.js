@@ -76,7 +76,7 @@ export default {
       ejercicios: [
         {
           id: 's38-e4', tipo: 'mueve', modo: 'ajedrez', fen: '5k2/p1p4R/1p6/3p1pP1/P2P1P1K/5r2/8/8 w - - 2 37',
-          objetivo: 'llega', pieza: 'g5', destino: 'g6', solucion: ['g5g6'],
+          objetivo: 'llega', pieza: 'g5', destino: 'g6', solucion: ['g5g6'], sinEstrella: true,
           enunciado: 'Tu peón de g no tiene peones negros delante. ¡Empújalo!',
           explicacion: 'g6 avanza el peón pasado. Aunque cae un peón, el ataque va más rápido.',
           pistas: {
@@ -86,7 +86,7 @@ export default {
         },
         {
           id: 's38-e5', tipo: 'mueve', modo: 'ajedrez', fen: '5k2/p1p4R/1p4P1/3p1p2/P2P1r1K/8/8/8 w - - 0 38',
-          objetivo: 'llega', pieza: 'h4', destino: 'g5', solucion: ['h4g5'],
+          objetivo: 'llega', pieza: 'h4', destino: 'g5', solucion: ['h4g5'], sinEstrella: true,
           enunciado: 'Acerca tu rey para ayudar al peón de g6.',
           explicacion: 'El rey junto al peón se une al ataque: en los finales el rey también es fuerte.',
           pistas: {
@@ -96,7 +96,7 @@ export default {
         },
         {
           id: 's38-e6', tipo: 'mueve', modo: 'ajedrez', fen: '5k2/p1p4R/1p4P1/3p1pK1/P2Pr3/8/8/8 w - - 2 39',
-          objetivo: 'llega', pieza: 'g5', destino: 'f6', solucion: ['g5f6'],
+          objetivo: 'llega', pieza: 'g5', destino: 'f6', solucion: ['g5f6'], sinEstrella: true,
           enunciado: 'Sigue con tu rey: ponlo frente al rey negro para ahogarle el espacio.',
           explicacion: 'El rey en f6, con el peón de g6 y la torre en h7, deja al rey negro sin aire.',
           pistas: {
@@ -113,7 +113,7 @@ export default {
         },
         {
           id: 's38-e8', tipo: 'mueve', modo: 'ajedrez', fen: '7k/p1R5/1p3KP1/3p4/P2P1r2/8/8/8 w - - 3 44',
-          objetivo: 'llega', pieza: 'f6', destino: 'e5', solucion: ['f6e5'],
+          objetivo: 'llega', pieza: 'f6', destino: 'e5', solucion: ['f6e5'], sinEstrella: true,
           enunciado: 'Jaque a tu rey. Sal en diagonal, bajando hacia el centro.',
           explicacion: 'El rey sale del jaque y deja el camino libre al peón de g6.',
           pistas: {

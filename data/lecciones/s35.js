@@ -89,7 +89,7 @@ export default {
         {
           id: 's35-e5', tipo: 'mueve', modo: 'ajedrez',
           fen: '5k2/p1p4R/1p4P1/3p1p2/P2P1r1K/8/8/8 w - - 0 38',
-          objetivo: 'llega', pieza: 'h4', destino: 'g5', solucion: ['h4g5'],
+          objetivo: 'llega', pieza: 'h4', destino: 'g5', solucion: ['h4g5'], sinEstrella: true,
           enunciado: 'Avanza el rey hacia el rey negro, junto a tu peón de g6.',
           explicacion: 'Kg5 acerca el rey al rey negro y a la casilla f6.',
           pistas: {
@@ -100,7 +100,7 @@ export default {
         {
           id: 's35-e6', tipo: 'mueve', modo: 'ajedrez',
           fen: '5k2/p1p4R/1p4P1/3p1pK1/P2Pr3/8/8/8 w - - 2 39',
-          objetivo: 'llega', pieza: 'g5', destino: 'f6', solucion: ['g5f6'],
+          objetivo: 'llega', pieza: 'g5', destino: 'f6', solucion: ['g5f6'], sinEstrella: true,
           enunciado: 'Pon tu rey frente al rey negro, con una sola casilla en medio.',
           explicacion: 'Kf6: tu rey, tu torre y tu peón de g6 ahora amenazan mate y coronar.',
           pistas: {
@@ -111,7 +111,7 @@ export default {
         {
           id: 's35-e7', tipo: 'mueve', modo: 'ajedrez',
           fen: '7k/p1R5/1p3KP1/3p4/P2P1r2/8/8/8 w - - 3 44',
-          objetivo: 'llega', pieza: 'f6', destino: 'e5', solucion: ['f6e5'],
+          objetivo: 'llega', pieza: 'f6', destino: 'e5', solucion: ['f6e5'], sinEstrella: true,
           enunciado: 'Ataca la torre negra con tu rey.',
           explicacion: 'Ke5 ataca la torre de f4 y se acerca al peón de d5. ¡El rey es un atacante!',
           pistas: {
@@ -122,7 +122,7 @@ export default {
         {
           id: 's35-e8', tipo: 'mueve', modo: 'ajedrez',
           fen: '6k1/R5P1/1p6/3pK3/P2P4/8/8/6r1 w - - 1 47',
-          objetivo: 'llega', pieza: 'e5', destino: 'd5', solucion: ['e5d5'],
+          objetivo: 'llega', pieza: 'e5', destino: 'd5', solucion: ['e5d5'], sinEstrella: true,
           enunciado: 'Come el peón negro que queda en el centro con tu rey.',
           explicacion: 'Kxd5: tu rey se come un peón. Ya sumas cuatro peones contra los dos que diste.',
           pistas: {

@@ -102,7 +102,7 @@ export default {
         {
           id: 's34-e6', tipo: 'mueve', modo: 'ajedrez',
           fen: '3r2k1/pp3pb1/5n2/1q2nbpp/2N5/1N2P1P1/P3QPBP/2R1B1K1 w - - 0 21',
-          objetivo: 'llega', pieza: 'b3', destino: 'd4', solucion: ['b3d4'],
+          objetivo: 'llega', pieza: 'b3', destino: 'd4', solucion: ['b3d4'], sinEstrella: true,
           enunciado: 'Ataca con un solo caballo la dama y el alfil negros.',
           explicacion: 'Nd4 ataca la dama de b5 y el alfil de f5 a la vez: es un ataque doble.',
           pistas: {
@@ -113,7 +113,7 @@ export default {
         {
           id: 's34-e7', tipo: 'mueve', modo: 'ajedrez',
           fen: '3r2k1/pp3pb1/q7/4n1pp/2NNn3/3bP1P1/P4PBP/2RQB1K1 w - - 6 24',
-          objetivo: 'llega', pieza: 'c4', destino: 'e5', solucion: ['c4e5'],
+          objetivo: 'llega', pieza: 'c4', destino: 'e5', solucion: ['c4e5'], sinEstrella: true,
           enunciado: 'Cambia tu caballo de c4 por un caballo negro.',
           explicacion: 'Nxe5 quita al caballo negro más activo. El alfil de g7 recapturará.',
           pistas: {
@@ -124,7 +124,7 @@ export default {
         {
           id: 's34-e8', tipo: 'mueve', modo: 'ajedrez',
           fen: '3r2k1/pp3p2/q7/4b1pp/3Nn3/3bP1P1/P4PBP/2RQB1K1 w - - 0 25',
-          objetivo: 'llega', pieza: 'd1', destino: 'h5', solucion: ['d1h5'],
+          objetivo: 'llega', pieza: 'd1', destino: 'h5', solucion: ['d1h5'], sinEstrella: true,
           enunciado: 'Gana un peón que quedó sin protección en el lado del rey.',
           explicacion: 'Qxh5 gana un peón. Esos peones avanzados quedaron débiles.',
           pistas: {

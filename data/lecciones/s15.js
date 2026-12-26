@@ -87,7 +87,7 @@ export default {
         {
           id: 's15-e5', tipo: 'mueve', modo: 'ajedrez',
           fen: '3rr1k1/1p2qpp1/p5p1/1p6/P2Pp3/4P3/2Q2PPP/1RR3K1 w - - 0 21',
-          objetivo: 'llega', pieza: 'a4', destino: 'b5', solucion: ['a4b5'],
+          objetivo: 'llega', pieza: 'a4', destino: 'b5', solucion: ['a4b5'], sinEstrella: true,
           enunciado: 'Las negras tomaron tu peón. Recaptura con tu peón de a.',
           explicacion: 'axb5 recupera el peón y ataca a a6. Así sigue el plan.',
           pistas: {
@@ -117,7 +117,7 @@ export default {
         {
           id: 's15-e8', tipo: 'mueve', modo: 'ajedrez',
           fen: '4r1k1/3r1pp1/p5p1/8/3Pp3/4P3/5PPP/1RR3K1 w - - 0 25',
-          objetivo: 'llega', pieza: 'c1', destino: 'c5', solucion: ['c1c5'],
+          objetivo: 'llega', pieza: 'c1', destino: 'c5', solucion: ['c1c5'], sinEstrella: true,
           enunciado: 'Usa la columna c: adelanta tu torre para que luego pueda ir a a5.',
           explicacion: 'Rc5 prepara Ra5 contra el peón débil. Karpov jugó así.',
           pistas: {

@@ -76,7 +76,7 @@ export default {
       ejercicios: [
         {
           id: 's37-e4', tipo: 'mueve', modo: 'ajedrez', fen: '2r2k2/2P2p1p/6p1/2R5/p7/P5PP/5PK1/8 w - - 0 1',
-          objetivo: 'llega', pieza: 'g2', destino: 'f3', solucion: ['g2f3'],
+          objetivo: 'llega', pieza: 'g2', destino: 'f3', solucion: ['g2f3'], sinEstrella: true,
           enunciado: 'Colores cambiados: tu torre ya está bien. ¡Ahora acerca tu rey al centro!',
           explicacion: 'Con la torre detrás del peón, el rey puede caminar tranquilo hacia el centro.',
           pistas: {

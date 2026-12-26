@@ -87,7 +87,7 @@ export default {
         },
         {
           id: 's40-e5', tipo: 'mueve', modo: 'ajedrez', fen: 'r3r1k1/2p1qppp/p1n2n2/1pbbp1B1/4P3/2P2N2/PPB1QPPP/R4RK1 w - - 0 16',
-          objetivo: 'llega', pieza: 'e4', destino: 'd5', solucion: ['e4d5'],
+          objetivo: 'llega', pieza: 'e4', destino: 'd5', solucion: ['e4d5'], sinEstrella: true,
           enunciado: 'El alfil negro comió tu caballo. ¡Recaptura con el peón!',
           explicacion: 'El peón de d5 gana espacio y ataca al caballo de c6.',
           pistas: {
@@ -114,7 +114,7 @@ export default {
         },
         {
           id: 's40-e8', tipo: 'mueve', modo: 'ajedrez', fen: 'r3rk2/2p2p2/p2b1n2/3PpN1B/P7/8/1P3PPP/R4RK1 w - - 1 27',
-          objetivo: 'llega', pieza: 'h5', destino: 'e2', solucion: ['h5e2'],
+          objetivo: 'llega', pieza: 'h5', destino: 'e2', solucion: ['h5e2'], sinEstrella: true,
           enunciado: 'El caballo negro ataca tu alfil. Retíralo hasta tu segunda fila.',
           explicacion: 'Be2 salva el alfil y mantiene tu ventaja de peones.',
           pistas: {
