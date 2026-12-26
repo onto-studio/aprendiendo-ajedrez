@@ -110,7 +110,7 @@ export default {
           id: 's20-e7', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r3k3/2R2R2/p2r2p1/3n1p2/1P1p1P1p/3B4/P2K2PP/8 w - - 6 33',
           objetivo: 'llega', pieza: 'c7', destino: 'b7', solucion: ['c7b7'],
-          enunciado: 'El rey está encerrado en la última fila. Mueve la torre de c7 a b7.',
+          enunciado: 'El rey está encerrado. Mueve tu torre de c7 un solo paso hacia la izquierda.',
           explicacion: 'La torre cambia de casilla sin dejar la fila 7. El rey sigue encerrado.',
           pistas: {
             'pieza-no-corresponde': 'Mueve la torre de c7, una casilla a la izquierda.',

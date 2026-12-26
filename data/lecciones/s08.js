@@ -94,7 +94,7 @@ export default {
         {
           id: 's08-e5', tipo: 'mueve', modo: 'ajedrez', fen: FEN_45,
           objetivo: 'captura', destino: 'e7', solucion: ['h4e7'],
-          enunciado: 'Cambia tu alfil por el caballo negro de e7.',
+          enunciado: 'Cambia tu alfil por el caballo negro.',
           explicacion: 'Así queda tu caballo contra el alfil negro encerrado.',
           pistas: {
             'pieza-no-corresponde': 'Usa el alfil de h4.',
@@ -111,7 +111,7 @@ export default {
         {
           id: 's08-e7', tipo: 'mueve', modo: 'ajedrez', fen: FEN_46,
           objetivo: 'llega', pieza: 'c2', destino: 'c8', solucion: ['c2c8'],
-          enunciado: 'Las negras están atadas. Entra con tu torre de c2 dando jaque en c8.',
+          enunciado: 'Las negras están atadas. Entra con tu torre de c2 dando jaque.',
           explicacion: 'La torre llega a la última fila y da jaque al rey.',
           pistas: {
             'pieza-no-corresponde': 'Mueve la torre blanca que está en c2.',

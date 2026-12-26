@@ -88,7 +88,7 @@ export default {
           id: 's17-e5', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r2r2k1/5ppp/p2P4/5R2/1p1p4/1P6/1PP3PP/3R2K1 w - - 1 24',
           objetivo: 'captura', destino: 'd4', solucion: ['d1d4'],
-          enunciado: 'Tu peón de d6 es pasado. Pon la torre detrás de él, comiendo en d4.',
+          enunciado: 'Tu peón de d es pasado. Pon la torre detrás de él ganando un peón.',
           explicacion: 'Rxd4: la torre queda detrás del peón pasado y lo empuja desde atrás.',
           pistas: {
             'pieza-no-corresponde': 'Usa la torre que está en la columna d.',

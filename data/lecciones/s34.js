@@ -114,7 +114,7 @@ export default {
           id: 's34-e7', tipo: 'mueve', modo: 'ajedrez',
           fen: '3r2k1/pp3pb1/q7/4n1pp/2NNn3/3bP1P1/P4PBP/2RQB1K1 w - - 6 24',
           objetivo: 'llega', pieza: 'c4', destino: 'e5', solucion: ['c4e5'],
-          enunciado: 'Cambia tu caballo de c4 por el caballo negro de e5.',
+          enunciado: 'Cambia tu caballo de c4 por un caballo negro.',
           explicacion: 'Nxe5 quita al caballo negro más activo. El alfil de g7 recapturará.',
           pistas: {
             'pieza-no-corresponde': 'Mueve el caballo de c4.',
@@ -125,7 +125,7 @@ export default {
           id: 's34-e8', tipo: 'mueve', modo: 'ajedrez',
           fen: '3r2k1/pp3p2/q7/4b1pp/3Nn3/3bP1P1/P4PBP/2RQB1K1 w - - 0 25',
           objetivo: 'llega', pieza: 'd1', destino: 'h5', solucion: ['d1h5'],
-          enunciado: 'Come el peón que quedó sin protección en h5.',
+          enunciado: 'Gana un peón que quedó sin protección en el lado del rey.',
           explicacion: 'Qxh5 gana un peón. Esos peones avanzados quedaron débiles.',
           pistas: {
             'pieza-no-corresponde': 'Mueve la dama, que está en d1.',

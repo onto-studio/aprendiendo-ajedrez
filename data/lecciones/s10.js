@@ -84,7 +84,7 @@ export default {
         {
           id: 's10-e4', tipo: 'mueve', modo: 'ajedrez', fen: FEN_15,
           objetivo: 'llega', pieza: 'f1', destino: 'f3', solucion: ['f1f3'],
-          enunciado: 'Lleva tu torre de f1 a f3, detrás de tu peón, para apuntar a la columna f.',
+          enunciado: 'Sube tu torre de f1 hasta quedar pegada a tu peón, mirando la columna f.',
           explicacion: 'La torre se prepara para cuando se abra la columna f.',
           pistas: {
             'pieza-no-corresponde': 'Mueve la torre blanca que está en f1.',
@@ -94,7 +94,7 @@ export default {
         {
           id: 's10-e5', tipo: 'mueve', modo: 'ajedrez', fen: FEN_18,
           objetivo: 'llega', pieza: 'f4', destino: 'f5', solucion: ['f4f5'],
-          enunciado: 'Avanza tu peón de f4 a f5: ataca el peón negro de e6.',
+          enunciado: 'Usa tu peón de f para atacar al peón negro de e6.',
           explicacion: 'Si se cambian los peones en e6, la columna f se abre.',
           pistas: {
             'pieza-no-corresponde': 'Mueve el peón de la columna f.',
@@ -104,7 +104,7 @@ export default {
         {
           id: 's10-e6', tipo: 'mueve', modo: 'ajedrez', fen: FEN_19,
           objetivo: 'captura', pieza: 'f5', destino: 'e6', solucion: ['f5e6'],
-          enunciado: 'Captura el peón negro de e6 con tu peón de f5.',
+          enunciado: 'Cambia peones para empezar a abrir la columna f.',
           explicacion: 'Si recapturan con el peón de f7, la columna f queda abierta.',
           pistas: {
             'pieza-no-corresponde': 'Usa el peón blanco de f5.',
@@ -114,7 +114,7 @@ export default {
         {
           id: 's10-e7', tipo: 'mueve', modo: 'ajedrez', fen: FEN_20,
           objetivo: 'captura', pieza: 'f3', destino: 'f6', solucion: ['f3f6'],
-          enunciado: 'La columna f está abierta. Captura el peón de f6 con tu torre.',
+          enunciado: 'La columna f está abierta. Gana un peón con tu torre.',
           explicacion: 'Ganas un peón: si el alfil negro la captura, tu dama toma en d6 con jaque.',
           pistas: {
             'pieza-no-corresponde': 'Mueve la torre blanca que está en f3.',

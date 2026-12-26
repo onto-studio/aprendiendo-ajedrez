@@ -2,15 +2,16 @@
 
 Una app web para que niños de 6 a 10 años aprendan ajedrez desde cero, en español, con Capi, un caballito de madera con bufanda roja que los acompaña.
 
-Son ocho zonas en el mapa (cada una con su pestaña):
+Son nueve zonas en el mapa (cada una con su pestaña):
 
-- **Aventura** (15): del tablero a una partida completa.
-- **Superaventura** (40): se abre al terminar la Aventura.
-- **Tácticas** (6): clavadas, horquillas, enfilada y rayos X, descubiertas, mate del pasillo, desviar y atraer.
-- **Aperturas básicas** (12): Italiana, Gambito Escocés, 1...e5 con negras, Gambito de Dama, Londres, Francesa, Caro-Kann, Escandinava, Eslava, Ataque Índico de Rey y Defensa Moderna.
-- **Aperturas medias** (12): Ruy López cerrada, Berlinesa, Petroff, Dragón, Alapin y Rossolimo, India de Rey, Nimzoíndia, Catalana, Francesa (Avance y Tarrasch), Inglesa, Holandesa y Pirc/Alekhine.
-- **Aperturas avanzadas** (10): Marshall, Najdorf, Sveshnikov, Grünfeld, Semieslava, Gambito de Dama a fondo, Benoni, Winawer, Italiana/Evans y Caro-Kann a fondo.
-- **Trampas** (10): las trampas más comunes de cada apertura, con la defensa para no caer.
+- **Aventura** (22): del tablero a la primera partida y el primer torneo, con amenazas, contar defensas, mates básicos y anotación.
+- **Superaventura** (54): se abre al terminar la Aventura. Estrategia, finales (torre, peones, Philidor y Lucena), cálculo y defensa.
+- **Tácticas** (12): clavadas, horquillas, enfilada y rayos X, descubiertas, mate del pasillo, desviar y atraer, jaque doble, quitar al defensor, pieza atrapada, mate de la coz, pieza sobrecargada y camino a la corona.
+- **Súper tácticas** (12): jugada intermedia, interferencia, despeje, el molino, el regalo griego, mates con nombre, ahogado salvador, la caza del rey y la gran combinación.
+- **Aperturas básicas** (16): Italiana, Gambito Escocés, 1...e5 con negras, Gambito de Dama, Londres, Francesa, Caro-Kann, Escandinava, Eslava, Ataque Índico de Rey, Defensa Moderna, Ruy López, Siciliana, Colle y Réti.
+- **Aperturas medias** (18): Ruy López cerrada y abierta, Berlinesa, Petroff, Dragón, Alapin y Rossolimo, Taimanov y Kan, India de Rey, India de Dama, Nimzoíndia, Catalana, Francesa (Avance y Tarrasch), Inglesa, Holandesa, Pirc/Alekhine, Gambito de Rey, Cuatro Caballos y Viena, Trompowsky y Torre.
+- **Aperturas avanzadas** (15): Marshall, Breyer y Chigorin, Najdorf, Sveshnikov, Scheveningen, Grünfeld, Semieslava, Gambito de Dama (a fondo y aceptado), Benoni, Winawer, Italiana/Evans, Caro-Kann, Nimzoíndia e India de Rey a fondo.
+- **Trampas** (12): las trampas más comunes de cada apertura, con la defensa para no caer.
 - **Clásicas** (100): partidas famosas para memorizar y comprender, con Capi explicando las ideas.
 
 Las jugadas de las aperturas y trampas salen de los PGN de la carpeta de ajedrez de su autor; lo que no está allí lo respalda Stockfish y se declara en la cabecera de cada lección (ver `data/lecciones/GUIA.md`).
@@ -62,7 +63,7 @@ Requiere Node 20 o superior. La app misma no necesita Node; solo las herramienta
 npm install              # solo para las pruebas de navegador (playwright-core, usa tu Chrome instalado)
 npm test                 # pruebas unitarias (reglas, diagnóstico de errores, motor, perfiles, partida, PWA...)
 node tools/validar.mjs   # valida TODOS los ejercicios (ver abajo)
-node tools/humo.mjs      # prueba de humo en navegador: recorre las 15 unidades de la aventura en 4 tamaños de pantalla
+node tools/humo.mjs      # prueba de humo en navegador: recorre las 22 unidades de la aventura en 4 tamaños de pantalla
 node tools/humo-islas.mjs  # idem para las islas nuevas y las herramientas (móvil y horizontal)
 node tools/humo-primos.mjs # idem para los Primos de Capi, con Maia-3 y Stockfish de verdad (baja ~58 MB del servidor local)
 node tools/torneo-primos.mjs --partidas=4   # calibración: los primos juegan entre sí y se ajusta su Elo observado
@@ -102,7 +103,7 @@ js/
   avatar/              Capi (pixel art en assets/pipo/) y sus accesorios (assets/accesorios/); el arte se regenera con tools/pipo-arte.mjs
   ui/apilado.js        sprite stacking: Capi y las medallas giran en 3D falso (assets/apilados/, se regeneran con
                        python tools/arte/apilados.py; necesita Python con Pillow y NumPy)
-  motor/               el rival de la unidad 15: minimax con poda alfa-beta, 3 niveles (y los estilos de los primos)
+  motor/               el rival de «La gran partida» y de las prácticas de finales: minimax con poda alfa-beta, 3 niveles (y los estilos de los primos)
   primos/              los Primos de Capi: Maia-3 y Stockfish en workers, juez, comentarista, desbloqueo, Elo, descarga
   gamificacion/        estrellas, medallas, mapa, repaso, accesorios
   estado/              perfiles y progreso (localStorage), exportar e importar

@@ -87,7 +87,7 @@ export default {
           id: 's19-e5', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r4rk1/1p1nnp2/2p3p1/p6p/P1P1P2P/2b1B1P1/3RNPK1/5R2 w - - 0 20',
           objetivo: 'captura', destino: 'd7', solucion: ['d2d7'],
-          enunciado: 'Tu torre entra por la columna d. ¡Come el caballo de d7!',
+          enunciado: 'Tu torre entra por la columna d. ¡Come el caballo!',
           explicacion: 'Rxd7: la torre llega a la fila 7 y ataca peones y piezas.',
           pistas: {
             'pieza-no-corresponde': 'Usa la torre de la columna d.',

@@ -99,7 +99,7 @@ export default {
           id: 's11-e6', tipo: 'mueve', modo: 'ajedrez',
           fen: '2rb2k1/r4pp1/p1qp1n2/4pP2/R1N1P2p/2N4P/RPP1Q1PK/8 w - - 14 27',
           objetivo: 'llega', pieza: 'c4', destino: 'e3', solucion: ['c4e3'],
-          enunciado: 'Lleva el caballo de c4 a e3: desde ahí vigila d5.',
+          enunciado: 'Mejora tu caballo de c4: que vigile d5 desde una casilla segura.',
           explicacion: 'Desde e3 el caballo apunta a d5, el puesto de delante del peón retrasado.',
           pistas: {
             'pieza-no-corresponde': 'Mueve el caballo de c4.',
@@ -110,7 +110,7 @@ export default {
           id: 's11-e7', tipo: 'mueve', modo: 'ajedrez',
           fen: '2q3k1/r4pp1/1b1p1n2/p3pP2/4P2p/1PN1N2P/R1P1Q1PK/8 w - - 0 31',
           objetivo: 'llega', pieza: 'e3', destino: 'd5', solucion: ['e3d5'],
-          enunciado: 'Instala el caballo de e3 en el puesto de d5.',
+          enunciado: 'Instala el caballo de e3 delante del peón retrasado de las negras.',
           explicacion: 'Si lo cambian, tu otro caballo se sienta en d5.',
           pistas: {
             'pieza-no-corresponde': 'Mueve el caballo de e3.',

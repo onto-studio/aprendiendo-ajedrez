@@ -77,7 +77,7 @@ export default {
           id: 's15-e4', tipo: 'mueve', modo: 'ajedrez',
           fen: '3rr1k1/1p2qpp1/p1p3p1/8/PP1Pp3/4P3/2Q2PPP/1RR3K1 w - - 0 20',
           objetivo: 'llega', pieza: 'b4', destino: 'b5', solucion: ['b4b5'],
-          enunciado: 'Partida real. ¡Es el momento! Avanza b5 para cambiar peones.',
+          enunciado: 'Partida real. ¡Es el momento! Avanza tu peón de b para cambiar peones.',
           explicacion: 'b5 ataca a c6 y a a6. Karpov abrió así la columna c.',
           pistas: {
             'pieza-no-corresponde': 'Usa el peón de b4.',
@@ -88,7 +88,7 @@ export default {
           id: 's15-e5', tipo: 'mueve', modo: 'ajedrez',
           fen: '3rr1k1/1p2qpp1/p5p1/1p6/P2Pp3/4P3/2Q2PPP/1RR3K1 w - - 0 21',
           objetivo: 'llega', pieza: 'a4', destino: 'b5', solucion: ['a4b5'],
-          enunciado: 'Las negras tomaron en b5. Recaptura con el peón de a4.',
+          enunciado: 'Las negras tomaron tu peón. Recaptura con tu peón de a.',
           explicacion: 'axb5 recupera el peón y ataca a a6. Así sigue el plan.',
           pistas: {
             'pieza-no-corresponde': 'Usa el peón de a4.',
@@ -99,7 +99,7 @@ export default {
           id: 's15-e6', tipo: 'mueve', modo: 'ajedrez',
           fen: '4r1k1/1p2qpp1/p2r2p1/1P6/3Pp3/4P3/2Q2PPP/1RR3K1 w - - 1 22',
           objetivo: 'llega', pieza: 'b5', destino: 'a6', solucion: ['b5a6'],
-          enunciado: 'Cambia peones: captura en a6 con el peón de b5.',
+          enunciado: 'Cambia peones para dejarle a las negras un peón solo en la orilla.',
           explicacion: 'Después de bxa6 bxa6, el peón negro de a6 queda aislado y débil.',
           pistas: {
             'pieza-no-corresponde': 'Usa el peón de b5.',
@@ -118,7 +118,7 @@ export default {
           id: 's15-e8', tipo: 'mueve', modo: 'ajedrez',
           fen: '4r1k1/3r1pp1/p5p1/8/3Pp3/4P3/5PPP/1RR3K1 w - - 0 25',
           objetivo: 'llega', pieza: 'c1', destino: 'c5', solucion: ['c1c5'],
-          enunciado: 'Usa la columna c abierta: sube la torre de c1 a c5.',
+          enunciado: 'Usa la columna c: adelanta tu torre para que luego pueda ir a a5.',
           explicacion: 'Rc5 prepara Ra5 contra el peón débil. Karpov jugó así.',
           pistas: {
             'pieza-no-corresponde': 'Mueve la torre de c1.',

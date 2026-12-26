@@ -78,7 +78,7 @@ export default {
         {
           id: 's40-e4', tipo: 'mueve', modo: 'ajedrez', fen: POS_15,
           objetivo: 'llega', pieza: 'e3', destino: 'd5', solucion: ['e3d5'],
-          enunciado: 'La casilla d5 es débil. Pon tu caballo de e3 allí.',
+          enunciado: 'Las negras tienen una casilla débil en el centro. Pon allí tu caballo de e3.',
           explicacion: 'El caballo en d5 es muy fuerte: ningún peón negro puede echarlo.',
           pistas: {
             'pieza-no-corresponde': 'Mueve el caballo de e3, el que mira hacia d5.',
@@ -105,7 +105,7 @@ export default {
         {
           id: 's40-e7', tipo: 'mueve', modo: 'ajedrez', fen: 'rn2rk2/2p2p2/p2b3p/3Pp3/P6N/8/1PB2PPP/R4RK1 w - - 0 24',
           objetivo: 'llega', pieza: 'h4', destino: 'f5', solucion: ['h4f5'],
-          enunciado: 'Lleva tu caballo a una casilla fuerte: f5.',
+          enunciado: 'Mejora tu caballo del borde: que ataque a la vez a h6 y a d6.',
           explicacion: 'Desde f5 el caballo ataca el peón de h6 y el alfil de d6.',
           pistas: {
             'pieza-no-corresponde': 'Mueve el caballo de h4.',
@@ -115,7 +115,7 @@ export default {
         {
           id: 's40-e8', tipo: 'mueve', modo: 'ajedrez', fen: 'r3rk2/2p2p2/p2b1n2/3PpN1B/P7/8/1P3PPP/R4RK1 w - - 1 27',
           objetivo: 'llega', pieza: 'h5', destino: 'e2', solucion: ['h5e2'],
-          enunciado: 'El caballo negro ataca tu alfil de h5. ¡Ponlo a salvo en e2!',
+          enunciado: 'El caballo negro ataca tu alfil. Retíralo hasta tu segunda fila.',
           explicacion: 'Be2 salva el alfil y mantiene tu ventaja de peones.',
           pistas: {
             'pieza-no-corresponde': 'Salva el alfil de h5.',

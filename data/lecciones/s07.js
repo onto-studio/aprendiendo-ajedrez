@@ -71,7 +71,7 @@ export default {
         {
           id: 's07-e4', tipo: 'mueve', modo: 'ajedrez', fen: FEN_10,
           objetivo: 'llega', pieza: 'c3', destino: 'd5', solucion: ['c3d5'],
-          enunciado: 'Las negras no tienen peón en la columna c. Lleva tu caballo de c3 a d5.',
+          enunciado: 'Las negras no tienen peón en la columna c. Planta un caballo en el centro de su campo.',
           explicacion: 'Desde d5 ningún peón negro lo puede echar.',
           pistas: {
             'pieza-no-corresponde': 'Mueve el caballo que está en c3.',
@@ -91,7 +91,7 @@ export default {
         {
           id: 's07-e6', tipo: 'mueve', modo: 'ajedrez', fen: FEN_12,
           objetivo: 'llega', pieza: 'a3', destino: 'c2', solucion: ['a3c2'],
-          enunciado: 'Tu caballo de a3 está atacado. Sálvalo llevándolo a c2.',
+          enunciado: 'Tu caballo del borde está atacado. Sálvalo y que ataque al peón que lo amenazó.',
           explicacion: 'En c2 está a salvo y vigila b4 y d4.',
           pistas: {
             'pieza-no-corresponde': 'Mueve el caballo que está en a3.',

@@ -105,7 +105,7 @@ export default {
           id: 's33-e6', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r3rnk1/ppp1qNp1/7p/2P1b3/3P1Q2/1B6/PP4PP/5RK1 w - - 0 22',
           objetivo: 'llega', pieza: 'f7', destino: 'e5', solucion: ['f7e5'],
-          enunciado: 'Come el alfil de e5 con el caballo. ¡Tu alfil de b3 da jaque!',
+          enunciado: 'Mueve tu caballo comiendo un alfil y destapa el jaque del otro lado.',
           explicacion: 'Al moverse el caballo, el alfil de b3 queda libre y da jaque. Es un jaque descubierto.',
           pistas: {
             'pieza-no-corresponde': 'Mueve el caballo de f7.',

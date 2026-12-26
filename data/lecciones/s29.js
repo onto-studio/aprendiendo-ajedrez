@@ -78,7 +78,7 @@ export default {
         {
           id: 's29-e4', tipo: 'mueve', modo: 'ajedrez', fen: P10,
           objetivo: 'llega', pieza: 'f1', destino: 'e3', solucion: ['f1e3'],
-          enunciado: 'Saca el caballo de f1 a e3: desde ahí vigila f5 y g4.',
+          enunciado: 'Mejora tu caballo de f1: que vigile f5 y g4.',
           explicacion: 'Ne3 vigila f5 y g4, casillas por donde el rival querría pasar.',
           pistas: {
             'pieza-no-corresponde': 'Usa el caballo de la primera fila, al lado del rey.',
@@ -88,7 +88,7 @@ export default {
         {
           id: 's29-e5', tipo: 'mueve', modo: 'ajedrez', fen: P14,
           objetivo: 'llega', pieza: 'g3', destino: 'f5', solucion: ['g3f5'],
-          enunciado: 'Pon el caballo de g3 en f5: ningún peón negro podrá echarlo de ahí.',
+          enunciado: 'Planta tu caballo de g3 en la quinta fila, lejos de la orilla.',
           explicacion: 'Las negras no tienen peón en e6 ni g6: el caballo de f5 está seguro.',
           pistas: {
             'pieza-no-corresponde': 'Usa el caballo de g3.',

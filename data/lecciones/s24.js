@@ -87,7 +87,7 @@ export default {
           id: 's24-e4', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r1bq1rk1/5pb1/3p1n1p/p1nPp1pP/Pp2P1P1/4BP2/1P1NB3/R2QK1NR w KQ - 2 17',
           objetivo: 'llega', pieza: 'e3', destino: 'c5', solucion: ['e3c5'],
-          enunciado: 'Cambia el caballo activo de c5 con tu alfil de e3.',
+          enunciado: 'Cambia el caballo activo de las negras con tu alfil de e3.',
           explicacion: 'Bxc5 quita una de las mejores piezas negras. El peón de d6 recaptura.',
           pistas: {
             'pieza-no-corresponde': 'Usa el alfil de e3, en diagonal.',
@@ -98,7 +98,7 @@ export default {
           id: 's24-e5', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r2qnrk1/1b3pb1/7p/pBpPp1pP/Pp2P1P1/5P2/1P1NN3/R2QK2R w KQ - 4 20',
           objetivo: 'llega', pieza: 'b5', destino: 'e8', solucion: ['b5e8'],
-          enunciado: 'El caballo negro se escondió en e8. Cámbialo con tu alfil.',
+          enunciado: 'El caballo negro se escondió en la última fila. Cámbialo con tu alfil.',
           explicacion: 'Bxe8: las negras se quedan sin caballos, y tú sin alfiles.',
           pistas: {
             'pieza-no-corresponde': 'Usa el alfil de b5.',
@@ -109,7 +109,7 @@ export default {
           id: 's24-e6', tipo: 'mueve', modo: 'ajedrez',
           fen: '2br1b2/r4p1k/q6p/p1pPp1pP/PpN1P1P1/1Q3PN1/1PR3K1/2R5 w - - 16 29',
           objetivo: 'llega', pieza: 'c4', destino: 'e5', solucion: ['c4e5'],
-          enunciado: 'El peón negro de e5 quedó sin defensa. ¡Cómelo con el caballo!',
+          enunciado: 'Un peón negro del centro quedó sin defensa. ¡Cómelo!',
           explicacion: 'Nxe5 gana un peón limpio: ninguna pieza negra puede recapturar.',
           pistas: {
             'pieza-no-corresponde': 'Usa el caballo de c4.',

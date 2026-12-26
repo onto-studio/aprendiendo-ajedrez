@@ -97,7 +97,7 @@ export default {
         {
           id: 's38-e6', tipo: 'mueve', modo: 'ajedrez', fen: '5k2/p1p4R/1p4P1/3p1pK1/P2Pr3/8/8/8 w - - 2 39',
           objetivo: 'llega', pieza: 'g5', destino: 'f6', solucion: ['g5f6'],
-          enunciado: 'Sigue con tu rey: llévalo a f6, delante del rey negro.',
+          enunciado: 'Sigue con tu rey: ponlo frente al rey negro para ahogarle el espacio.',
           explicacion: 'El rey en f6, con el peón de g6 y la torre en h7, deja al rey negro sin aire.',
           pistas: {
             'pieza-no-corresponde': 'Mueve el rey.',
@@ -107,14 +107,14 @@ export default {
         {
           id: 's38-e7', tipo: 'mueve', modo: 'ajedrez', fen: '7k/p1p3R1/1p3KP1/3p1p2/P2Pr3/8/8/8 w - - 6 41',
           objetivo: 'captura', destino: 'c7', solucion: ['g7c7'],
-          enunciado: 'Tu torre activa está en la fila 7. ¡Cómete el peón de c7!',
+          enunciado: 'Tu torre activa está en la fila 7. ¡Gana un peón!',
           explicacion: 'La torre activa gana un peón. Para eso sirve estar dentro del campo rival.',
           pistas: { 'no-cumple-objetivo': 'Tu torre de g7 puede ir por la fila 7 hasta un peón negro.' },
         },
         {
           id: 's38-e8', tipo: 'mueve', modo: 'ajedrez', fen: '7k/p1R5/1p3KP1/3p4/P2P1r2/8/8/8 w - - 3 44',
           objetivo: 'llega', pieza: 'f6', destino: 'e5', solucion: ['f6e5'],
-          enunciado: 'Tu rey recibe jaque de la torre. Sal del jaque yendo al centro: e5.',
+          enunciado: 'Jaque a tu rey. Sal en diagonal, bajando hacia el centro.',
           explicacion: 'El rey sale del jaque y deja el camino libre al peón de g6.',
           pistas: {
             'pieza-no-corresponde': 'Mueve el rey: está en jaque.',

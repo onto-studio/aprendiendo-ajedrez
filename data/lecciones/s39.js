@@ -85,7 +85,7 @@ export default {
         {
           id: 's39-e5', tipo: 'mueve', modo: 'ajedrez', fen: 'r7/r4pk1/1p1p1pb1/4p3/Pp2P1P1/2PBKP2/8/RR6 w - - 0 1',
           objetivo: 'llega', pieza: 'b1', destino: 'b4', solucion: ['b1b4'],
-          enunciado: 'Colores cambiados: hay un peón negro en b4. Gana ese peón con tu torre.',
+          enunciado: 'Colores cambiados: gana un peón con tu torre.',
           explicacion: 'Con la torre ganas el peón y sigues con la iniciativa.',
           pistas: {
             'pieza-no-corresponde': 'Usa la torre de b1.',
@@ -105,7 +105,7 @@ export default {
         {
           id: 's39-e7', tipo: 'mueve', modo: 'ajedrez', fen: 'r7/5pk1/5pb1/1R1pp3/P3P1P1/2rBKP2/8/R7 w - - 0 1',
           objetivo: 'llega', pieza: 'b5', destino: 'd5', solucion: ['b5d5'],
-          enunciado: 'Colores cambiados: ¡come el peón negro de d5 con tu torre!',
+          enunciado: 'Colores cambiados: tu torre puede ganar otro peón. ¡Encuéntralo!',
           explicacion: 'La torre gana un peón más. Con tanta ventaja, el rival ya no tiene defensa.',
           pistas: {
             'pieza-no-corresponde': 'Usa la torre de b5.',

@@ -85,7 +85,7 @@ export default {
           id: 's13-e5', tipo: 'mueve', modo: 'ajedrez',
           fen: 'rnbqkb1r/5ppp/p1p2n2/1p1p4/2PPp3/1QN1P2N/PP3PPP/R1B1KB1R w KQkq - 0 7',
           objetivo: 'llega', pieza: 'c4', destino: 'd5', solucion: ['c4d5'],
-          enunciado: 'Colores cambiados: partida real. Toma con tu peón de c4 la base rival de d5.',
+          enunciado: 'Colores cambiados: partida real. Con tu peón de c, captura hacia el centro.',
           explicacion: 'Dolmatov tomó en d4. Así empieza a deshacerse la cadena.',
           pistas: {
             'pieza-no-corresponde': 'Usa el peón de c4.',
@@ -96,7 +96,7 @@ export default {
           id: 's13-e6', tipo: 'mueve', modo: 'ajedrez',
           fen: 'rnbqkb1r/5ppp/p4n2/1p1p4/3Pp3/1QN1P2N/PP3PPP/R1B1KB1R w KQkq - 0 8',
           objetivo: 'llega', pieza: 'h3', destino: 'f4', solucion: ['h3f4'],
-          enunciado: 'Colores cambiados: lleva el caballo de h3 a f4, atacando la base de d5.',
+          enunciado: 'Colores cambiados: trae tu caballo del borde para atacar la base en d5.',
           explicacion: 'Desde f4 el caballo ataca d5, la base. Dolmatov jugó esta idea.',
           pistas: {
             'pieza-no-corresponde': 'Mueve el caballo de h3.',
@@ -107,7 +107,7 @@ export default {
           id: 's13-e7', tipo: 'mueve', modo: 'ajedrez',
           fen: '3qk1r1/rb1n1p2/pNnb4/P2p2pp/Qp1Pp3/4P2N/1P1BBPPP/R3K2R w KQ - 10 17',
           objetivo: 'llega', pieza: 'b6', destino: 'd5', solucion: ['b6d5'],
-          enunciado: 'Colores cambiados: captura la base rival, el peón de d5, con tu caballo.',
+          enunciado: 'Colores cambiados: captura con un caballo la base de la cadena rival.',
           explicacion: 'Dolmatov capturó la base y la cadena se rompió.',
           pistas: {
             'pieza-no-corresponde': 'Usa el caballo de b6.',

@@ -92,7 +92,7 @@ export default {
         {
           id: 's06-e6', tipo: 'mueve', modo: 'ajedrez', fen: FEN_38,
           objetivo: 'llega', pieza: 'f3', destino: 'd4', solucion: ['f3d4'],
-          enunciado: 'Lleva tu caballo a d4: ningún peón negro lo puede echar de allí.',
+          enunciado: 'Mejora tu caballo: llévalo al centro, donde ningún peón negro pueda echarlo.',
           explicacion: 'Los peones negros de c6 y e6 no pueden atacar d4.',
           pistas: {
             'pieza-no-corresponde': 'Mueve el caballo de f3.',

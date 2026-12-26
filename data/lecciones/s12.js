@@ -108,7 +108,7 @@ export default {
           id: 's12-e7', tipo: 'mueve', modo: 'ajedrez',
           fen: '3r2k1/p1r1qppp/4p3/2Pn4/3N4/1Q6/P4PPP/2RR2K1 w - - 2 22',
           objetivo: 'llega', pieza: 'c5', destino: 'c6', solucion: ['c5c6'],
-          enunciado: 'Colores cambiados: tu peón de c5 ya no tiene rivales delante. ¡Empújalo a c6!',
+          enunciado: 'Colores cambiados: tu peón de c ya no tiene rivales delante. ¡Empújalo!',
           explicacion: 'Un peón pasado avanza y molesta mucho. Tu caballo de d4 lo cuida de cerca.',
           pistas: {
             'pieza-no-corresponde': 'Mueve el peón de c5.',

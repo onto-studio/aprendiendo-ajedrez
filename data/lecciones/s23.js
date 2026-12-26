@@ -78,7 +78,7 @@ export default {
           id: 's23-e3', tipo: 'mueve', modo: 'ajedrez',
           fen: '3r1rk1/ppq2ppp/5b2/8/2P5/3Q2P1/PP2RPBP/4R1K1 w - - 5 21',
           objetivo: 'llega', pieza: 'g2', destino: 'd5', solucion: ['g2d5'],
-          enunciado: 'Colores cambiados: tu alfil claro es de otro color que el rival. ¡Ponlo en d5!',
+          enunciado: 'Colores cambiados: centraliza tu alfil claro para que apunte a f7.',
           explicacion: 'Desde d5 el alfil claro apunta a f7 y el alfil rival no puede defender allí.',
           pistas: {
             'pieza-no-corresponde': 'Mueve el alfil de g2, en diagonal.',
@@ -89,7 +89,7 @@ export default {
           id: 's23-e4', tipo: 'mueve', modo: 'ajedrez',
           fen: '3q1r1k/5p1p/1p4p1/p2B2bP/2P5/1P3QP1/P4P2/3R2K1 w - - 4 30',
           objetivo: 'llega', pieza: 'd5', destino: 'f7', solucion: ['d5f7'],
-          enunciado: 'Colores cambiados: ¡come el peón de f7! Su alfil oscuro no lo protege.',
+          enunciado: 'Colores cambiados: hay un peón que su alfil oscuro no puede defender. ¡Gánalo!',
           explicacion: 'Bxf7: es una casilla clara y el alfil rival, de otro color, no la defiende.',
           pistas: {
             'pieza-no-corresponde': 'Usa tu alfil de d5.',

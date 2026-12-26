@@ -93,7 +93,7 @@ export default {
         {
           id: 's09-e6', tipo: 'mueve', modo: 'ajedrez', fen: FEN_21,
           objetivo: 'captura', pieza: 'f3', destino: 'b7', solucion: ['f3b7'],
-          enunciado: 'El peón aislado negro se lanzó a d4 y ataca tu caballo. Cambia alfiles en b7.',
+          enunciado: 'El peón negro ataca tu caballo. Antes de recuperarlo, cambia alfiles.',
           explicacion: 'Cambias el alfil negro antes de recuperar el peón con exd4.',
           pistas: {
             'pieza-no-corresponde': 'Usa el alfil blanco que está en f3.',

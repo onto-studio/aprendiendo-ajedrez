@@ -101,7 +101,7 @@ export default {
           id: 's35-e6', tipo: 'mueve', modo: 'ajedrez',
           fen: '5k2/p1p4R/1p4P1/3p1pK1/P2Pr3/8/8/8 w - - 2 39',
           objetivo: 'llega', pieza: 'g5', destino: 'f6', solucion: ['g5f6'],
-          enunciado: 'Pon el rey en f6, la casilla desde donde amenaza mate y coronar.',
+          enunciado: 'Pon tu rey frente al rey negro, con una sola casilla en medio.',
           explicacion: 'Kf6: tu rey, tu torre y tu peón de g6 ahora amenazan mate y coronar.',
           pistas: {
             'pieza-no-corresponde': 'Mueve el rey de g5.',

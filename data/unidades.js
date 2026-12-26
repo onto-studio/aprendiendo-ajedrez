@@ -83,7 +83,7 @@ const SUPERAVENTURA = [
   { id: 's22', titulo: 'La pareja de alfiles', icono: 'wb' },
   { id: 's23', titulo: 'Alfiles de otro color', icono: 'wb' },
   { id: 's24', titulo: 'Cuándo cambiar piezas', icono: 'voltear' },
-  { id: 's25', titulo: 'Quita al defensor', icono: 'mate' },
+  { id: 's25', titulo: 'Cambiar al defensor', icono: 'mate' },
   { id: 's26', titulo: 'Ventaja de espacio', icono: 'tablero' },
   { id: 's27', titulo: 'Dos debilidades', icono: 'alerta' },
   { id: 's28', titulo: 'Cambia de flanco', icono: 'flecha-der' },

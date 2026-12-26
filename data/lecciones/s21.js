@@ -65,7 +65,7 @@ export default {
           id: 's21-e3', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r1bqnrk1/pppp1pbp/6p1/8/8/1PNBRQ2/P1PP1PPP/R1B3K1 w - - 1 13',
           objetivo: 'llega', pieza: 'c1', destino: 'a3', solucion: ['c1a3'],
-          enunciado: 'Saca el alfil de c1 a a3 para liberar la torre de a1.',
+          enunciado: 'Libera tu torre de a1: saca el alfil de c1 hacia el borde.',
           explicacion: 'Con el alfil fuera, la torre de a1 ya ve toda la primera fila.',
           pistas: {
             'pieza-no-corresponde': 'Mueve el alfil de c1, en diagonal.',
@@ -87,7 +87,7 @@ export default {
           id: 's21-e5', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r1b2r1k/ppqn2bp/3p2p1/3Q1p2/8/BP1BR2P/P1PP1PP1/4R1K1 w - - 2 19',
           objetivo: 'llega', pieza: 'e3', destino: 'e8', solucion: ['e3e8'],
-          enunciado: 'Lleva la torre de e3 a e8. ¡La otra torre la protege!',
+          enunciado: 'Lleva tu torre de e3 a la última fila. ¡La otra torre la protege!',
           explicacion: 'Si la comen en e8, la torre de e1 recaptura con jaque.',
           pistas: {
             'pieza-no-corresponde': 'Usa la torre que está delante, en e3.',
@@ -98,7 +98,7 @@ export default {
           id: 's21-e6', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r1b1Rr1k/ppq3bp/3p1np1/3Q1p2/8/BP1B3P/P1PP1PP1/4R1K1 w - - 4 20',
           objetivo: 'llega', pieza: 'e8', destino: 'f8', solucion: ['e8f8'],
-          enunciado: 'Cambia las torres: come la torre de f8 con jaque.',
+          enunciado: 'Cambia las torres dando jaque.',
           explicacion: 'Rxf8+ da jaque y quita una torre al rey negro.',
           pistas: {
             'pieza-no-corresponde': 'Usa la torre que está en e8.',

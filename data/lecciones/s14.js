@@ -84,7 +84,7 @@ export default {
           id: 's14-e5', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r2r2k1/p4pp1/1pn5/3pPN1n/3P1Pqp/P2Q4/6PP/2B1RRK1 w - - 1 22',
           objetivo: 'llega', pieza: 'f1', destino: 'f3', solucion: ['f1f3'],
-          enunciado: 'Sube la torre de f1 a f3 para unirte al ataque.',
+          enunciado: 'Suma tu torre de f1 al ataque: súbela dos casillas.',
           explicacion: 'Con las columnas abiertas, las torres entran al ataque. Botvinnik jugó Rf3.',
           pistas: {
             'pieza-no-corresponde': 'Mueve la torre de f1.',

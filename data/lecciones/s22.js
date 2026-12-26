@@ -72,7 +72,7 @@ export default {
           id: 's22-e4', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r1b2rk1/1p2qppp/p1p1p3/2n1P3/2P2P2/2BBP3/P5PP/R2Q1RK1 w - - 1 15',
           objetivo: 'llega', pieza: 'd3', destino: 'c2', solucion: ['d3c2'],
-          enunciado: 'El caballo ataca tu alfil de d3. ¡No lo cambies! Retíralo a c2.',
+          enunciado: 'El caballo ataca tu alfil de d3. No lo cambies: da un paso atrás hacia la izquierda.',
           explicacion: 'Bc2 evita el cambio y el alfil sigue en la diagonal hacia h7.',
           pistas: {
             'pieza-no-corresponde': 'Mueve el alfil que está atacado, el de d3.',
@@ -94,7 +94,7 @@ export default {
           id: 's22-e6', tipo: 'mueve', modo: 'ajedrez',
           fen: 'r1bR1rk1/4q1p1/2p4Q/p3n3/2p2P2/4P1R1/P1B3PP/6K1 w - - 0 27',
           objetivo: 'llega', pieza: 'h6', destino: 'h7', solucion: ['h6h7'],
-          enunciado: 'La dama puede dar jaque en h7. ¿Quién la protege allí?',
+          enunciado: 'Tu dama puede dar un jaque decisivo. Busca uno donde otra pieza la proteja.',
           explicacion: 'El alfil de c2 mira a h7: el rey no puede comer la dama.',
           pistas: {
             'pieza-no-corresponde': 'Usa la dama, la de h6.',

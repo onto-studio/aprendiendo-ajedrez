@@ -74,7 +74,7 @@ export default {
           id: 's02-e4', tipo: 'mueve', modo: 'ajedrez',
           fen: 'rnbqk1nr/ppp2ppp/8/8/1bBpP3/5N2/PP3PPP/RNBQK2R w KQkq - 1 6',
           objetivo: 'llega', pieza: 'b1', destino: 'd2', solucion: ['b1d2'],
-          enunciado: 'Te dan jaque. Tapa con el caballo de b1: ¡a d2!',
+          enunciado: 'Te dan jaque. Tapa con un caballo que aún no salió, donde ningún peón lo coma.',
           explicacion: 'Tapas el jaque y sacas una pieza nueva al mismo tiempo.',
           pistas: { 'pieza-no-corresponde': 'Usa el caballo de b1. Salta en L.', 'no-cumple-objetivo': 'El caballo tapa el jaque desde la casilla d2.' },
         },

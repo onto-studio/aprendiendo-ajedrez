@@ -84,7 +84,7 @@ export default {
         {
           id: 's30-e4', tipo: 'mueve', modo: 'ajedrez', fen: F29,
           objetivo: 'llega', pieza: 'g5', destino: 'h7', solucion: ['g5h7'],
-          enunciado: '¡El sacrificio! Come el peón de h7 con tu caballo.',
+          enunciado: '¡El sacrificio! Rompe el escudo del rey con un caballo.',
           explicacion: 'Nxh7 rompe el escudo del rey. Después hxg6 abre más caminos.',
           pistas: {
             'pieza-no-corresponde': 'Usa el caballo de g5.',
@@ -94,7 +94,7 @@ export default {
         {
           id: 's30-e5', tipo: 'mueve', modo: 'ajedrez', fen: F31,
           objetivo: 'llega', pieza: 'e4', destino: 'g6', solucion: ['e4g6'],
-          enunciado: 'Ya no queda escudo. Lleva tu alfil de e4 a comer en g6.',
+          enunciado: 'Ya casi no hay escudo. Rómpelo del todo con tu alfil.',
           explicacion: 'Bxg6 apunta al rey y deja a las negras sin defensas.',
           pistas: {
             'pieza-no-corresponde': 'Usa el alfil que está en e4.',
@@ -104,7 +104,7 @@ export default {
         {
           id: 's30-e6', tipo: 'mueve', modo: 'ajedrez', fen: F32,
           objetivo: 'llega', pieza: 'g3', destino: 'h5', solucion: ['g3h5'],
-          enunciado: 'Trae otra pieza al ataque: el caballo de g3 salta a h5.',
+          enunciado: 'Trae otra pieza al ataque: un caballo que mire a la vez a g7 y a f6.',
           explicacion: 'Nh5 mira a g7 y f6. Ahora la dama y el caballo apuntan al rey.',
           pistas: {
             'pieza-no-corresponde': 'Usa el caballo de g3.',
@@ -114,7 +114,7 @@ export default {
         {
           id: 's30-e7', tipo: 'mueve', modo: 'ajedrez', fen: F35,
           objetivo: 'llega', pieza: 'h5', destino: 'f6', solucion: ['h5f6'],
-          enunciado: 'Da jaque con tu caballo: de h5 a f6.',
+          enunciado: 'Da jaque con tu caballo y deja el camino listo para la dama.',
           explicacion: 'Nf6+ da jaque y deja a la dama de h6 lista para entrar.',
           pistas: {
             'pieza-no-corresponde': 'Usa el caballo de h5.',

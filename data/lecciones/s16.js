@@ -90,7 +90,7 @@ export default {
           id: 's16-e5', tipo: 'mueve', modo: 'ajedrez',
           fen: '8/p5rp/4p3/1pk1K1PP/2p5/1P4R1/P4P2/8 w - - 3 37',
           objetivo: 'llega', pieza: 'g5', destino: 'g6', solucion: ['g5g6'],
-          enunciado: 'Colores cambiados. Empuja g6: ataca el peón de h7 y fuerza el cambio.',
+          enunciado: 'Colores cambiados: empuja el peón que ataca a h7 y obliga a cambiar.',
           explicacion: 'g6 fuerza el cambio de peones. Es el golpe de la mayoría.',
           pistas: {
             'pieza-no-corresponde': 'Mueve el peón de g5, un paso adelante.',
@@ -101,7 +101,7 @@ export default {
           id: 's16-e6', tipo: 'mueve', modo: 'ajedrez',
           fen: '8/p5r1/4p1p1/1pk1K2P/2p5/1P4R1/P4P2/8 w - - 0 38',
           objetivo: 'llega', pieza: 'h5', destino: 'g6', solucion: ['h5g6'],
-          enunciado: 'Colores cambiados. El peón negro comió en g6. ¡Recupera con tu peón!',
+          enunciado: 'Colores cambiados: el peón negro comió el tuyo. ¡Recupera con otro peón!',
           explicacion: 'hxg6: ya no hay peones negros que paren a tu peón de g6. ¡Pasado!',
           pistas: {
             'pieza-no-corresponde': 'Un peón come en diagonal. Usa el peón de h5.',

@@ -68,7 +68,7 @@ export default {
         {
           id: 's28-e3', tipo: 'mueve', modo: 'ajedrez', fen: F32,
           objetivo: 'llega', pieza: 'b1', destino: 'c2', solucion: ['b1c2'],
-          enunciado: 'Empieza el viaje: saca el alfil de b1 a c2.',
+          enunciado: 'Empieza el viaje: saca tu alfil de b1 un solo paso, camino al lado del rey.',
           explicacion: 'Desde c2 el alfil puede seguir hacia d1 y el lado del rey.',
           pistas: {
             'pieza-no-corresponde': 'El alfil de b1 se mueve en diagonal.',
@@ -78,7 +78,7 @@ export default {
         {
           id: 's28-e4', tipo: 'mueve', modo: 'ajedrez', fen: F34,
           objetivo: 'llega', pieza: 'c2', destino: 'd1', solucion: ['c2d1'],
-          enunciado: 'Sigue el viaje: lleva el alfil de c2 a d1.',
+          enunciado: 'Sigue el viaje: un paso más para que el alfil mire por la diagonal hacia h5.',
           explicacion: 'Desde d1 el alfil mira la diagonal que llega hasta h5.',
           pistas: {
             'pieza-no-corresponde': 'Usa el alfil que está en c2.',
@@ -88,7 +88,7 @@ export default {
         {
           id: 's28-e5', tipo: 'mueve', modo: 'ajedrez', fen: F35,
           objetivo: 'llega', pieza: 'd1', destino: 'h5', solucion: ['d1h5'],
-          enunciado: '¡Cruza el tablero! Lleva el alfil de d1 hasta h5.',
+          enunciado: 'El alfil ya está en su diagonal. ¡Llévalo hasta el otro extremo!',
           explicacion: 'Desde h5 el alfil mira al alfil negro de f7, al lado del rey.',
           pistas: {
             'pieza-no-corresponde': 'El alfil de d1 corre por una diagonal larga.',
@@ -98,7 +98,7 @@ export default {
         {
           id: 's28-e6', tipo: 'mueve', modo: 'ajedrez', fen: F41,
           objetivo: 'llega', pieza: 'h5', destino: 'f7', solucion: ['h5f7'],
-          enunciado: 'Tu alfil ya llegó. ¡Cambia con el alfil negro de f7, dando jaque!',
+          enunciado: 'Tu alfil llegó. ¡Cámbialo por el alfil que cuida al rey negro!',
           explicacion: 'Bxf7+ cambia el alfil que defendía al rey negro.',
           pistas: {
             'pieza-no-corresponde': 'Usa el alfil de h5.',

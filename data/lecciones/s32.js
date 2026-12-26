@@ -83,7 +83,7 @@ export default {
           id: 's32-e4', tipo: 'mueve', modo: 'ajedrez',
           fen: '3q1rk1/p3bppp/4b3/1rp5/3p4/P2P2P1/1PQN1PBP/R3R1K1 w - - 2 19',
           objetivo: 'llega', pieza: 'e1', destino: 'e6', solucion: ['e1e6'],
-          enunciado: 'Colores cambiados: ¡da la calidad! Cambia tu torre por el alfil de e6.',
+          enunciado: 'Colores cambiados: ¡da la calidad! Entrega tu torre por el alfil.',
           explicacion: 'Rxe6 pierde 2 puntos, pero deja un peón débil y casillas fuertes para ti.',
           pistas: {
             'pieza-no-corresponde': 'Usa la torre de la columna e.',
