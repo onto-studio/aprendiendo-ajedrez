@@ -6,7 +6,7 @@
 import { mkdir } from 'node:fs/promises';
 import { abrir } from './navegador.mjs';
 import { cargarLeccion, ejerciciosDe, idsDePartida } from '../js/lecciones.js';
-import { UNIDADES } from '../data/unidades.js';
+import { UNIDADES, unidadPorId } from '../data/unidades.js';
 import { comprobarRachaYRepaso, comprobarTesoros } from './humo-tesoros.mjs';
 import { comprobarPerfiles, comprobarAdultos } from './humo-adultos.mjs';
 
@@ -210,6 +210,7 @@ class Humo {
 
   /** La gran partida: elegir nivel, no poder avanzar, jugar dos jugadas, pedir pista y terminar. */
   async partida(d) {
+    if (d.fen) return this.practicaJugando(d);
     await this.comprobarPuerta('Primero juega una partida');
     await this.pulsar(`${VISIBLE} .nivel-boton[data-nivel="facil"]`);
     await this.pagina.waitForSelector(`${VISIBLE} g.pieza[data-sq="e2"]`);
@@ -243,8 +244,28 @@ class Humo {
     await this.avanzar();
   }
 
+  /** Práctica de finales: empieza sola desde su posición; dejarla sin lograr la meta no castiga y deja seguir. */
+  async practicaJugando(d) {
+    await this.comprobarPuerta('Primero juega una partida');
+    await this.pagina.waitForSelector(`${VISIBLE} g.pieza`);
+    await this.comprobarTactil('la práctica');
+    await this.foto(`${d.id}-inicio`);
+    await this.pulsar('button:has-text("Terminar")');
+    await this.pulsar('.globo-acciones button.boton-principal');
+    await this.pagina.waitForSelector('.nav .boton-principal.listo', { timeout: 4000 });
+    this.verificar(!/\b(mal|incorrecto|perdiste)\b/i.test(await this.globo()), 'Capi usó una palabra de castigo al terminar');
+    await this.avanzar();
+  }
+
   async premio(idUnidad) {
     // Cada unidad es nueva para este perfil: el premio trae un accesorio que se puede probar en Capi.
+    if (!unidadPorId(idUnidad).accesorio) { // no todas las islas regalan algo a Capi
+      await this.pagina.waitForTimeout(900);
+      await this.comprobarTactil(`el premio de ${idUnidad}`);
+      this.verificar((await this.contar(`${VISIBLE} .premio-estrella.ganada`)) >= 1, 'el premio no muestra ninguna estrella ganada');
+      await this.foto(`premio-${idUnidad}`);
+      return this.avanzar();
+    }
     await this.pagina.waitForSelector(`${VISIBLE} .premio-accesorio`, { timeout: 5000 });
     await this.pagina.waitForTimeout(900); // que termine la transición: medir en pleno movimiento da choques falsos
     await this.comprobarTactil(`el premio de ${idUnidad}`);
@@ -324,7 +345,7 @@ async function recorrer(tam) {
           esperadas += quiere;
           c.verificar(perfil.ejercicios[ej.id]?.estrellas === quiere, `${ej.id}: guardó ${perfil.ejercicios[ej.id]?.estrellas} estrellas y se esperaban ${quiere}`);
         }
-        if (d.tipo === 'partida') { // la partida se dejó con "Terminar" en el nivel fácil: 1 estrella
+        if (d.tipo === 'partida' && !d.fen) { // la partida se dejó con "Terminar" en el nivel fácil: 1 estrella
           const id = `${d.id}-facil`;
           esperadas += 1;
           c.verificar(idsDePartida(d).includes(id) && perfil.ejercicios[id]?.estrellas === 1, `${id}: guardó ${perfil.ejercicios[id]?.estrellas} estrellas y se esperaba 1`);
