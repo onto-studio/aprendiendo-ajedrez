@@ -51,6 +51,9 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
+/* Sin barras de desplazamiento en ninguna parte: se sigue pudiendo bajar con el dedo, la rueda o las flechas. */
+* { scrollbar-width: none; }
+*::-webkit-scrollbar { display: none; }
 
 html, body {
   height: 100%;
