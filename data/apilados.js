@@ -11,6 +11,11 @@ export const APILADOS = {
     "alto": 10,
     "capas": 32
   },
+  "medalla-cumbre": {
+    "ancho": 26,
+    "alto": 10,
+    "capas": 32
+  },
   "medalla-domador-caballo": {
     "ancho": 26,
     "alto": 10,

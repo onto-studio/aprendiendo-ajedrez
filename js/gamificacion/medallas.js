@@ -32,6 +32,7 @@ export const MEDALLAS = [
   { id: 'racha-10', nombre: '10 días seguidos', descripcion: 'Jugaste diez días seguidos.', icono: 'fuego', cumple: (c) => c.racha.mejor >= 10 },
   { id: 'repaso', nombre: 'Repaso valiente', descripcion: 'Terminaste un repaso con Capi.', icono: 'repetir', cumple: (c) => c.perfil.repasos >= 1 },
   { id: 'rey-del-tablero', nombre: 'Rey del tablero', descripcion: 'Terminaste la gran partida.', icono: 'trofeo', cumple: completa('u15') },
+  { id: 'cumbre', nombre: 'La cumbre', descripcion: 'Terminaste toda la Superaventura.', icono: 'trofeo', cumple: zonaCompleta('superaventura') },
   { id: 'aperturista', nombre: 'Aperturista', descripcion: 'Terminaste todas las aperturas básicas.', icono: 'libro', cumple: zonaCompleta('aperturas') },
   { id: 'estratega', nombre: 'Estratega', descripcion: 'Terminaste todas las aperturas medias.', icono: 'libro', cumple: zonaCompleta('intermedias') },
   { id: 'teorico', nombre: 'Teórico', descripcion: 'Terminaste todas las aperturas avanzadas.', icono: 'libro', cumple: zonaCompleta('avanzadas') },

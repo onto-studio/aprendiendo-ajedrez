@@ -16,7 +16,7 @@ LISTON, LISTON_OSC = color('#e2415a'), color('#b02a42')
 # Emblemas de 12x12 con sus colores propios (se leen bien sobre cualquier fondo oscuro).
 PALETA_EMBLEMA = {k: color(v) for k, v in {
     'W': '#fff6e0', 'R': '#e2415a', 'B': '#4a7bd8', 'Y': '#ffd84a',
-    'O': '#ff8a2a', 'G': '#52e0a0', 'S': '#f4c98c', 'D': '#4a2f1a',
+    'O': '#ff8a2a', 'G': '#52e0a0', 'S': '#f4c98c', 'D': '#4a2f1a', 'M': '#8b96b0',
 }.items()}
 
 EMBLEMAS = {
@@ -38,6 +38,8 @@ EMBLEMAS = {
                '..YYYDDYYY..', '.YYYYYYYYYY.', '.YYYYDDYYYY.', 'YYYYYDDYYYYY', 'YYYYYYYYYYYY', 'YYYYYYYYYYYY'],
     'trofeo': ['.YYYYYYYYYY.', 'YY.YYYYYY.YY', 'Y..YYYYYY..Y', 'YY.YYYYYY.YY', '.YYYYYYYYYY.', '..YYYYYYYY..',
                '....YYYY....', '.....YY.....', '.....YY.....', '....YYYY....', '...YYYYYY...', '...YYYYYY...'],
+    'cumbre': ['.....WRRR...', '.....WRRRR..', '.....WRR....', '.....W......', '....WWW.....', '...WWWWW....',
+               '...WMMWMW...', '..MMMMMMMM..', '..MMMMMMMMM.', '.MMMMMMMMMM.', '.GGGGMMMGGG.', 'GGGGGGGGGGGG'],
 }
 
 # id de la medalla (js/gamificacion/medallas.js) -> (emblema, color del fondo)
@@ -55,6 +57,7 @@ MEDALLAS = {
     'estratega': ('libro', '#9a4b12'),
     'teorico': ('libro', '#1d5f7a'),
     'cazatrampas': ('alerta', '#8f1f2b'),
+    'cumbre': ('cumbre', '#1b2a6b'),
 }
 
 
