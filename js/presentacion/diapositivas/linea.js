@@ -1,18 +1,22 @@
 // Línea: una apertura o una partida clásica, comentada por Capi. Dos modos:
 //   Mira      → "Siguiente" avanza un paso (varias jugadas) y Capi explica; las otras ideas salen como botones en su globo.
 //   De memoria → el jugador lleva un color y repite las jugadas; el rival contesta solo (js/sesion/linea.js).
+// En las partidas modelo, un paso con `reto` es una táctica: "Siguiente" no la muestra, la tiene que jugar el jugador.
 import { h, esperar } from '../../ui/dom.js';
 import { icono } from '../../ui/iconos.js';
 import { botonAccion } from '../../ui/botones.js';
 import { leerFen } from '../../reglas/casillas.js';
 import { expandir } from '../../reglas/selectores.js';
 import { compilarLinea, ladoDe, textoNotacion } from '../../reglas/linea.js';
+import { PosicionAjedrez } from '../../reglas/posicion.js';
 import { SesionLinea } from '../../sesion/linea.js';
 import { MAX_ESTRELLAS } from '../../gamificacion/estrellas.js';
 import { TEXTOS_LINEA as T } from '../../textos/linea.js';
 import { crearCajaTablero } from '../cajaTablero.js';
 
 const INTRO = -1; // el "paso" antes de la primera jugada
+const PAUSA_ENTRE_JUGADAS = 180; // ms
+const PAUSA_EN_MODELO = 800; // ms: en la partida modelo se tiene que ver cada jugada
 
 export function crearLinea(slide, ctx) {
   const linea = compilarLinea(slide);
@@ -23,7 +27,7 @@ export function crearLinea(slide, ctx) {
   const cabecera = slide.cabecera ? h('p', { class: 'linea-cabecera' }, slide.cabecera) : null;
   const notacion = h('p', { class: 'linea-notacion', 'aria-label': T.notacionAria, 'aria-live': 'off' });
   const barra = h('div', { class: 'linea-barra' });
-  const el = h('div', { class: 'linea' }, cabecera, caja, notacion, barra);
+  const el = h('div', { class: slide.modelo ? 'linea modelo' : 'linea' }, cabecera, caja, notacion, barra);
 
   let modo = 'ver'; // 'ver' | 'jugar'
   let paso = INTRO;
@@ -31,6 +35,8 @@ export function crearLinea(slide, ctx) {
   let generacion = 0; // al cambiar de paso, lo que quedó a medias se cancela solo
   let sesion = null;
   let terminada = null; // resultado de la práctica de esta visita
+  let reto = null; // táctica esperando la jugada: { k, tropiezos }
+  const superados = new Set(); // tácticas ya jugadas en esta visita
 
   // ---------- el tablero ----------
   const fenDelPaso = (k) => (k === INTRO ? linea.fenInicial : linea.jugadas[linea.pasos[k].hasta - 1].fenDespues);
@@ -58,7 +64,7 @@ export function crearLinea(slide, ctx) {
       if (mia !== generacion) return false;
       ctx.sonido.reproducir(j.desc.captured ? 'capturar' : 'mover');
       await tablero.aplicar(j.desc);
-      if (ctx.animar && mia === generacion) await esperar(180);
+      if (ctx.animar && mia === generacion) await esperar(slide.modelo ? PAUSA_EN_MODELO : PAUSA_ENTRE_JUGADAS);
     }
     return mia === generacion;
   }
@@ -75,8 +81,10 @@ export function crearLinea(slide, ctx) {
 
   /** Va al paso `k`. Si avanza un solo paso, anima sus jugadas; si no, coloca la posición de golpe. */
   async function irA(k, { animado = false } = {}) {
-    const mia = ++generacion;
     const anterior = paso;
+    soltarReto();
+    if (animado && k === anterior + 1 && linea.pasos[k]?.reto && !superados.has(k)) { plantearReto(k); return; }
+    const mia = ++generacion;
     variante = null;
     paso = k;
     ponerNotacion(jugadasHasta(k));
@@ -91,6 +99,91 @@ export function crearLinea(slide, ctx) {
       tablero.poner(leerFen(fenDelPaso(k)).piezas);
     }
     decorar(jugadasHasta(k), linea.pasos[k]?.hacer);
+    ctx.refrescar();
+  }
+
+  // ---------- las tácticas de la partida modelo ----------
+  const jugadaDelReto = () => linea.jugadas[linea.pasos[reto.k].desde];
+
+  function plantearReto(k) {
+    generacion++;
+    reto = { k, tropiezos: 0 };
+    const jugada = linea.jugadas[linea.pasos[k].desde];
+    const pos = PosicionAjedrez.desdeFen(jugada.fenAntes);
+    tablero.poner(leerFen(jugada.fenAntes).piezas);
+    decorar(jugadasHasta(k - 1));
+    ponerNotacion(jugadasHasta(k - 1));
+    tablero.modoToque = false;
+    tablero.habilitado = true;
+    tablero.puedeSeleccionar = (sq) => !!reto && pos.piezas.get(sq)?.c === lado;
+    tablero.onSeleccion = (sq) => tablero.seleccionar(sq, pos.movimientosDe(sq));
+    tablero.onIntento = (from, to) => intentarReto(pos, from, to);
+    tablero.onToque = () => {};
+    ctx.avatar.onAyuda = decirReto;
+    decirReto();
+    pintarBarra();
+    ctx.refrescar();
+  }
+
+  // los botones "Pista" y "Muéstrame" van solo debajo del tablero: en el globo no caben en un celular
+  const decirReto = () => ctx.avatar.decir(T.reto(lado), { estado: 'pensando' });
+
+  function marcarReto(conFlecha) {
+    const { from, to } = jugadaDelReto().desc;
+    tablero.quitarMarcas('pista');
+    tablero.quitarFlechas();
+    tablero.marcar(from, 'pista');
+    if (conFlecha) { tablero.marcar(to, 'pista'); tablero.flecha(from, to); }
+  }
+
+  function pistaDelReto() {
+    if (!reto) return;
+    reto.tropiezos++;
+    marcarReto(reto.tropiezos >= 2);
+    ctx.avatar.decir(reto.tropiezos >= 2 ? T.pistaFlecha : T.pistaPieza, { estado: 'pensando' });
+  }
+
+  function intentarReto(pos, from, to) {
+    if (!reto) return false;
+    const { desc } = jugadaDelReto();
+    if (from === desc.from && to === desc.to) { resolverReto(); return true; }
+    const legal = pos.movimientos().some((m) => m.from === from && m.to === to);
+    ctx.sonido.reproducir('error');
+    tablero.sacudir(from);
+    if (!legal) { ctx.avatar.decir(T.ilegal, { estado: 'atento' }); return false; }
+    reto.tropiezos++;
+    ctx.avatar.decir(T.retoFallo[(reto.tropiezos - 1) % T.retoFallo.length], { estado: 'animando' });
+    if (reto.tropiezos >= 2) marcarReto(reto.tropiezos >= 3);
+    return false;
+  }
+
+  function soltarReto() {
+    if (!reto) return;
+    reto = null;
+    tablero.puedeSeleccionar = () => false;
+    tablero.onIntento = () => false;
+    tablero.onSeleccion = () => {};
+    tablero.seleccionar(null);
+    tablero.quitarMarcas('pista');
+    tablero.quitarFlechas();
+    ctx.avatar.onAyuda = ctx.ayudaPorDefecto;
+  }
+
+  /** Juega la táctica (la encontró el jugador o pidió verla) y sigue con el resto del paso. */
+  async function resolverReto() {
+    if (!reto) return;
+    const { k } = reto;
+    soltarReto();
+    superados.add(k);
+    const mia = ++generacion;
+    paso = k;
+    ponerNotacion(jugadasHasta(k));
+    decirPaso(k);
+    pintarBarra();
+    ctx.refrescar();
+    const completo = await jugarAnimado(linea.jugadas.slice(linea.pasos[k].desde, linea.pasos[k].hasta), mia);
+    if (!completo) return;
+    decorar(jugadasHasta(k), linea.pasos[k].hacer);
     ctx.refrescar();
   }
 
@@ -165,7 +258,7 @@ export function crearLinea(slide, ctx) {
 
   function voltear() {
     tablero.orientar(!tablero.voltea);
-    if (variante) return;
+    if (variante || reto) return;
     decorar(jugadasHasta(paso), linea.pasos[paso]?.hacer);
   }
 
@@ -177,6 +270,11 @@ export function crearLinea(slide, ctx) {
         boton(T.muestrame, 'muestrame', () => sesion.mostrar(), { habilitado: enCurso() && !sesion.ocupado }),
         terminada ? estrellas(terminada.estrellas) : null,
         boton(T.volverAVer, 'salir', salirDeMemoria)].filter(Boolean)); // replaceChildren escribiria "null" como texto
+    } else if (reto) {
+      barra.replaceChildren(
+        boton(T.pista, 'pista', pistaDelReto),
+        boton(T.muestrame, 'muestrame', () => resolverReto(), { principal: true }),
+        boton(T.voltear, 'voltear', voltear));
     } else {
       barra.replaceChildren(...[
         slide.modelo ? null : boton(T.deMemoria, 'memoria', empezarMemoria, { principal: true }),
@@ -188,7 +286,7 @@ export function crearLinea(slide, ctx) {
   return {
     el,
     tablero,
-    get interactiva() { return modo === 'jugar'; },
+    get interactiva() { return modo === 'jugar' || !!reto; },
     coordenadasFijas: false,
     activar() {
       ctx.avatar.temaFrases = [slide.intro ?? slide.titulo, ...linea.pasos.map((p) => p.di)];
@@ -196,6 +294,7 @@ export function crearLinea(slide, ctx) {
     },
     avanzar() {
       if (modo === 'jugar') return false;
+      if (reto) { decirReto(); return true; } // la táctica se juega (o se pide ver) antes de seguir
       if (variante) { irA(paso); return true; } // salir de la variante primero
       if (paso >= linea.pasos.length - 1) return false;
       irA(paso + 1, { animado: true });
@@ -203,7 +302,7 @@ export function crearLinea(slide, ctx) {
     },
     retroceder() {
       if (modo === 'jugar') return false;
-      if (variante) { irA(paso); return true; }
+      if (reto || variante) { irA(paso); return true; }
       if (paso <= INTRO) return false;
       irA(paso - 1);
       return true;

@@ -65,7 +65,10 @@ async function recorrer(id, tam) {
     for (const d of leccion.diapositivas) {
       if (d.tipo === 'linea') {
         // de la intro al último paso hay tantas flechas como pasos; la siguiente cambiaría de diapositiva
-        for (let i = 0; i < d.pasos.length; i++) { await pagina.keyboard.press('ArrowRight'); await pagina.waitForTimeout(150); }
+        for (let i = 0; i < d.pasos.length; i++) {
+          await pagina.keyboard.press('ArrowRight'); await pagina.waitForTimeout(150);
+          if (d.pasos[i].reto) { await pagina.locator('.linea-barra [data-rol="muestrame"]').click(); await pagina.waitForTimeout(150); }
+        }
         if (d.modelo) { await pagina.keyboard.press('ArrowRight'); await pagina.waitForTimeout(250); continue; } // la partida modelo solo se mira
         await jugarLinea(pagina, d);
         if (CAPTURAR) { await mkdir('capturas', { recursive: true }); await pagina.screenshot({ path: `capturas/islas-${id}-${tam.nombre}.png` }); }

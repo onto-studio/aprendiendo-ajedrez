@@ -19,6 +19,12 @@ export const TEXTOS_LINEA = {
     'Casi. Esa no es la jugada que buscamos.',
     'Buena idea, pero la línea sigue otro camino.',
   ],
+  reto: (lado) => `¡Táctica! Te toca: encuentra la jugada de las ${lado === 'w' ? 'blancas' : 'negras'}.`,
+  retoFallo: [
+    'Esa jugada se puede, pero hay una más fuerte. Mira jaques, capturas y amenazas.',
+    'Todavía no. ¿Qué pieza del rival está sin defensa?',
+    'Casi. Te marco la pieza que tiene la jugada.',
+  ],
   pistaPieza: 'Mira esta pieza. Ella tiene la jugada.',
   pistaFlecha: 'Esta flecha muestra la jugada. Repítela tú.',
   terminada: (estrellas) => (estrellas === 3

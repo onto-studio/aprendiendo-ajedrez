@@ -59,6 +59,8 @@ Mira `u14.js` para ver `explicacion`/`desafio` con tablero y marcas.
 
 Con `modelo: true` la línea es una **partida modelo**: solo se mira (sin "De memoria" ni estrellas). Cada apertura lleva una al final,
 con id `<id>-modelo`, y enseña en el tablero uno de los planes del medio juego.
+En una partida modelo cada paso lleva una jugada de cada bando. Un paso con `reto: true` es una táctica: la primera jugada del paso (del bando de `lado`)
+la tiene que hacer el jugador en el tablero. Cada tramo de la partida cierra con un paso sin jugadas (`san: ''`, `resumen: true`).
 
 Límites que el validador exige: `di` ≤ 260 caracteres; nombre de variante ≤ 40; al menos 2 pasos y 4 jugadas en total;
 las variantes parten de la posición **al final** del paso (son alternativas a la jugada que viene después en la línea principal) y no pueden empezar igual que esa jugada;

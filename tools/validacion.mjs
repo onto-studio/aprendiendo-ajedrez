@@ -150,7 +150,8 @@ export function validarLinea(d, idx) {
   if (d.final !== undefined && !FINALES.includes(d.final)) mal(`"final" debe ser uno de ${FINALES.join(', ')}`);
 
   d.pasos.forEach((p, i) => {
-    if (!sanesDe(p.san).length) mal(`paso ${i + 1}: sin jugadas`);
+    if (!sanesDe(p.san).length && !(d.modelo && p.resumen)) mal(`paso ${i + 1}: sin jugadas`);
+    if (p.reto && !d.modelo) mal(`paso ${i + 1}: "reto" solo va en una partida modelo`);
     if (!p.di) mal(`paso ${i + 1}: Capi no dice nada ("di")`);
     else if (p.di.length > MAX_TEXTO_LINEA) mal(`paso ${i + 1}: "di" de ${p.di.length} letras (máximo ${MAX_TEXTO_LINEA})`);
     for (const a of p.hacer ?? []) {
@@ -173,6 +174,7 @@ export function validarLinea(d, idx) {
   let compilada;
   try { compilada = compilarLinea(d); } catch (e) { return [`diapositiva ${idx + 1}: ${e.message}`]; }
   const todas = [...compilada.jugadas, ...compilada.pasos.flatMap((p) => p.variantes.flatMap((v) => v.jugadas))];
+  for (const p of compilada.pasos) if (p.reto && compilada.jugadas[p.desde]?.color !== (d.lado ?? 'w')) mal(`el reto en ${p.san} no es jugada del bando que aprende`);
   for (const j of todas) if (j.desc.promotion && j.desc.promotion !== 'q') mal(`${j.san}: solo se admite coronar en dama`);
   if (compilada.jugadas.length < 4) mal('la línea es muy corta (mínimo 4 jugadas)');
   const ultima = compilada.jugadas.at(-1);

@@ -33,6 +33,7 @@
   .linea-cabecera { display: flex; align-items: center; justify-content: center; min-height: 2.4em; font-size: 0.95rem; line-height: 1.2; }
   .linea { overflow-y: auto; overscroll-behavior: contain; justify-content: flex-start; } /* solo si la pantalla es de verdad muy baja */
   .linea > .caja-tablero { flex: none; container-type: normal; padding: 2px 0 4px; }
+  .linea.modelo .linea-notacion { display: none; } /* en la partida modelo Capi ya dice cada jugada, y sin esto los botones no caben */
   .linea .tablero { width: min(100%, 600px, max(var(--minimo-tablero, 300px), calc(100dvh - var(--resto-linea) - var(--guia-linea)))); }
 }
 /* Celular vertical bajito (como 360x640): 300 px de tablero no caben con todo lo demás. Se quita el título de la partida, la notación
