@@ -38,17 +38,10 @@ test('calificación de la unidad y desbloqueo en orden', () => {
   assert.equal(unidadAbierta(false, 0, true), true, 'el modo profesor abre todo');
 });
 
-test('"Ya sé jugar": abre la primera isla de la superaventura, solo en ese perfil, y las demás siguen pidiendo su estrella', () => {
-  const m = memoria();
-  const a = new Almacen(m);
-  assert.equal(estadoUnidades(a).get('s01').estado, 'cerrada', 'sin avisar, hay que pasar por la aventura');
-  a.marcarYaSabeJugar();
-  const estado = estadoUnidades(a);
+test('la primera isla de la superaventura está abierta sin estrellas en la aventura; las demás siguen pidiendo su estrella', () => {
+  const estado = estadoUnidades(new Almacen(memoria()));
   assert.equal(estado.get('s01').estado, 'abierta');
   assert.equal(estado.get('s02').estado, 'cerrada', 'la segunda isla sigue pidiendo estrella en la primera');
-  assert.equal(estadoUnidades(new Almacen(m)).get('s01').estado, 'abierta', 'sobrevive a recargar la página');
-  assert.ok(a.crearPerfil('Hermana', 'wp'));
-  assert.equal(estadoUnidades(a).get('s01').estado, 'cerrada', 'un perfil nuevo no hereda el aviso');
 });
 
 test('almacén: guarda la mejor puntuación, no la última', () => {

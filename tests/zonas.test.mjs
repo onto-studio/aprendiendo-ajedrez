@@ -29,9 +29,8 @@ test('las islas nuevas son libres; la aventura y la superaventura mantienen su o
   for (const z of ZONAS) assert.equal(z.libre, !['aventura', 'superaventura'].includes(z.id), z.id);
 });
 
-test('la superaventura se abre con la última unidad de la aventura', () => {
-  const { requiere } = zonaPorId('superaventura');
-  assert.equal(requiere, unidadesDeZona('aventura').at(-1).id);
+test('la superaventura no pide nada de la aventura', () => {
+  assert.equal(zonaPorId('superaventura').requiere, undefined);
 });
 
 test('unidadPorId encuentra y no inventa', () => {

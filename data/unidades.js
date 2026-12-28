@@ -9,7 +9,7 @@
 export const ZONAS = [
   { id: 'aventura', nombre: 'Aventura', icono: 'cohete', libre: false, rangoEjercicios: [8, 15], etiqueta: (n) => `Unidad ${n}` },
   {
-    id: 'superaventura', nombre: 'Superaventura', icono: 'estrella', libre: false, requiere: 'u15', rangoEjercicios: [5, 12], etiqueta: (n) => `Superaventura ${n}`,
+    id: 'superaventura', nombre: 'Superaventura', icono: 'estrella', libre: false, rangoEjercicios: [5, 12], etiqueta: (n) => `Superaventura ${n}`,
     saludo: 'Aquí ya no basta con mover piezas: hay que hacer planes. ¡Vamos, que tú puedes!',
   },
   { id: 'tacticas', nombre: 'Tácticas', icono: 'rayo', libre: true, etiqueta: (n) => `Táctica ${n}`, saludo: 'Aquí se afilan los ojos: cada isla es un truco. Elige la que quieras.' },

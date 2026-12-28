@@ -1,8 +1,8 @@
 // Estado de cada unidad del mapa: 'abierta', 'cerrada' (falta una estrella antes) o 'pronto' (aún sin lección).
 // Lo usan el mapa (para pintar) y la lección (para no dejar entrar por la dirección a una isla cerrada).
 // Cada zona se abre por separado: en la aventura cada isla pide una estrella en la anterior; las zonas "libres" están abiertas.
-// Una zona con `requiere` (la superaventura) pide además una estrella en esa unidad (la última de la aventura) para abrir su primera isla;
-// quien pulsó "Ya sé jugar" en la portada (`perfil.yaSabeJugar`) se salta ese requisito. Las demás islas siguen pidiendo su estrella.
+// La superaventura no pide nada de la aventura: su primera isla está abierta desde el principio. Una zona con `requiere` pediría además
+// una estrella en esa unidad para abrir la primera (hoy ninguna lo usa). Las demás islas siguen pidiendo su estrella.
 import { UNIDADES, ZONAS } from '../../data/unidades.js';
 import { INDICE } from '../../data/indice.js';
 import { calificacionUnidad, unidadAbierta } from './estrellas.js';
