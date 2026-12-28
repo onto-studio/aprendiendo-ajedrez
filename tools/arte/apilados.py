@@ -1,6 +1,6 @@
-"""Genera todos los sprites apilados de la app (medallas y Pipo) y escribe data/apilados.js con sus medidas.
+"""Genera todos los sprites apilados de la app (medallas) y escribe data/apilados.js con sus medidas.
 
-Uso:  python tools/arte/apilados.py [medallas|pipo]     (sin argumento: todo)
+Uso:  python tools/arte/apilados.py [medallas]     (sin argumento: todo)
 Necesita Python 3 con Pillow y NumPy, y la skill sprite-stacking en ~/.claude/skills.
 """
 import json
@@ -17,11 +17,6 @@ GENERADORES = {}
 def registrar():
     import medallas
     GENERADORES['medallas'] = medallas.generar
-    try:
-        import pipo_apilado
-        GENERADORES['pipo'] = pipo_apilado.generar
-    except ImportError:
-        pass
 
 
 def leer_existentes():

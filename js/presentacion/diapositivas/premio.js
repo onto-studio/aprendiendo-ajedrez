@@ -3,7 +3,7 @@
 import { h } from '../../ui/dom.js';
 import { icono } from '../../ui/iconos.js';
 import { miniPipo } from '../../avatar/vestuario.js';
-import { apilado, pipoGiratorio } from '../../ui/apilado.js';
+import { apilado } from '../../ui/apilado.js';
 import { idsDeEjercicios } from '../../lecciones.js';
 import { calificacionUnidad, MAX_ESTRELLAS } from '../../gamificacion/estrellas.js';
 import { TEXTOS } from '../../textos/interfaz.js';
@@ -49,10 +49,20 @@ export function crearPremio(slide, ctx) {
     h('h1', { class: 'premio-titulo' }, TEXTOS.premioTitulo),
     h('div', { class: 'premio-estrellas', role: 'img', 'aria-label': TEXTOS.estrellasGanadas(nota) }, estrellas),
     h('div', { class: 'premio-vitrina' },
-      h('div', { class: 'medalla' }, icono('medalla', 150), h('span', { class: 'medalla-icono' }, icono(ctx.meta.icono, 56))),
-      h('div', { class: 'pipo-gira' }, pipoGiratorio(ctx.animar))),
+      h('div', { class: 'medalla' }, icono('medalla', 150), h('span', { class: 'medalla-icono' }, icono(ctx.meta.icono, 56)))),
     h('p', { class: 'premio-total' }, TEXTOS.estrellasGanadas(suma), ` de ${ids.length * MAX_ESTRELLAS}`),
     extras);
+
+  // En pantallas bajas el premio se aprieta por pasos hasta caber entero: así no aparece una barra para bajar.
+  const PASOS = ['apretado', 'muy-apretado', 'minimo'];
+  const ajustar = () => {
+    el.classList.remove(...PASOS);
+    for (const paso of PASOS) {
+      if (el.scrollHeight <= el.clientHeight + 1) break;
+      el.classList.add(paso);
+    }
+  };
+  const observador = new ResizeObserver(ajustar);
 
   return {
     el,
@@ -65,11 +75,13 @@ export function crearPremio(slide, ctx) {
         ...(medallas.length ? [h('div', { class: 'premio-medallas' }, medallas.map((m) => chipMedalla(m, ctx)))] : []),
         ...(accesorio ? [tarjetaAccesorio(accesorio, ctx)] : []));
       el.classList.toggle('con-extras', extras.childElementCount > 0);
+      ajustar();
+      observador.observe(el);
 
       const novedades = [medallas.length ? TEXTOS.medallaNueva : '', accesorio ? TEXTOS.regaloNuevo : ''].filter(Boolean);
       ctx.avatar.temaFrases = [slide.texto];
       ctx.avatar.decir(`${slide.texto} Ganaste ${TEXTOS.estrellasGanadas(suma)}. ${novedades.join(' ')}`.trim(), { estado: 'celebrando' });
     },
-    destruir() {},
+    destruir() { observador.disconnect(); },
   };
 }

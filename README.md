@@ -101,7 +101,7 @@ js/
   reglas/              posiciones (chess.js y validador propio de piezas sueltas), objetivos, diagnóstico de errores
   sesion/              ejercicios, pistas que escalan, partida contra Capi
   avatar/              Capi (pixel art en assets/pipo/) y sus accesorios (assets/accesorios/); el arte se regenera con tools/pipo-arte.mjs
-  ui/apilado.js        sprite stacking: Capi y las medallas giran en 3D falso (assets/apilados/, se regeneran con
+  ui/apilado.js        sprite stacking: las medallas giran en 3D falso (assets/apilados/, se regeneran con
                        python tools/arte/apilados.py; necesita Python con Pillow y NumPy)
   motor/               el rival de «La gran partida» y de las prácticas de finales: minimax con poda alfa-beta, 3 niveles (y los estilos de los primos)
   primos/              los Primos de Capi: Maia-3 y Stockfish en workers, juez, comentarista, desbloqueo, Elo, descarga

@@ -70,10 +70,5 @@ export const APILADOS = {
     "ancho": 26,
     "alto": 10,
     "capas": 32
-  },
-  "pipo": {
-    "ancho": 37,
-    "alto": 26,
-    "capas": 46
   }
 };

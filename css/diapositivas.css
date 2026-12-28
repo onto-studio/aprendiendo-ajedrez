@@ -56,7 +56,7 @@
 /* ---------- premio ---------- */
 .premio { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; text-align: center; overflow: hidden; }
 .premio > * { position: relative; z-index: 1; }
-.premio .confeti-caja { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
+.premio .confeti-caja { position: absolute; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
 .premio-titulo { margin: 0; font-size: clamp(2rem, 8vw, 3.2rem); font-weight: 900; color: var(--tinta); text-shadow: var(--sombra-titulo); }
 .premio-estrellas { display: flex; gap: 6px; }
 .premio-estrella { color: var(--vacio); display: grid; }

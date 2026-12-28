@@ -31,7 +31,6 @@ export const TEXTOS = {
   tesorosAria: 'Mis tesoros: accesorios y medallas',
   accesoriosTitulo: 'Para Capi',
   medallasTitulo: 'Medallas',
-  pipoGira: 'Capi dando una vuelta',
   sinAccesorio: 'Sin nada',
   saludoTesoros: '¡Mira todo lo que has ganado! Tócalo para ponerme algo.',
   accesorioCerrado: (n) => `Termina la isla ${n} y será tuyo.`,

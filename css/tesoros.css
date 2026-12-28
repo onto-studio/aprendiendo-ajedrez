@@ -26,7 +26,6 @@
 /* sprites apilados (js/ui/apilado.js): pixel art a tamaño entero, sin suavizar */
 .apilado { image-rendering: pixelated; max-width: 100%; }
 .apilado.sin-imagen { visibility: hidden; }
-.pipo-gira { display: flex; justify-content: center; filter: drop-shadow(0 5px 0 rgba(0, 0, 0, 0.35)); }
 .medalla-3d { position: relative; display: grid; place-items: center; }
 .medalla-3d .apilado { filter: drop-shadow(0 3px 0 rgba(0, 0, 0, 0.35)); }
 .medalla-tarjeta.cerrada .apilado { filter: brightness(0.3) saturate(0.4); }
@@ -36,7 +35,8 @@
 .pipo.mini, .pipo.mini * { animation: none !important; }
 
 /* ---------- premio: medallas nuevas y accesorio ---------- */
-.premio { overflow-x: hidden; overflow-y: auto; justify-content: safe center; }
+.premio { overflow-x: hidden; overflow-y: auto; justify-content: safe center; scrollbar-width: none; }
+.premio::-webkit-scrollbar { display: none; }
 .premio-extras { display: flex; flex-direction: column; align-items: center; gap: 6px; max-width: 100%; }
 .premio-extras:empty { display: none; }
 .premio-medallas { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
@@ -50,3 +50,15 @@
 .premio.con-extras .premio-titulo { font-size: clamp(1.6rem, 6vw, 2.4rem); }
 .premio-vitrina { display: flex; align-items: flex-end; justify-content: center; gap: 12px; }
 .chip-medalla .apilado { margin: -14px 0; } /* la medalla chiquita sobresale del chip */
+
+/* premio en pantallas bajas (ver premio.js): primero sale lo repetido, luego se achica el resto */
+.premio.apretado .premio-vitrina, .premio.apretado .premio-total { display: none; }
+.premio.muy-apretado { gap: 4px; }
+.premio.muy-apretado .premio-titulo { font-size: 1.4rem; }
+.premio.muy-apretado .premio-estrella svg { width: 32px; }
+.premio.muy-apretado .premio-medallas { gap: 4px; }
+.premio.muy-apretado .chip-medalla { padding: 1px 8px 1px 4px; font-size: 0.8rem; }
+.premio.muy-apretado .chip-medalla .apilado { zoom: 0.7; }
+.premio.muy-apretado .premio-accesorio { padding: 2px 10px 2px 8px; }
+.premio.muy-apretado .premio-accesorio .pipo.mini { width: 40px; }
+.premio.minimo .premio-titulo, .premio.minimo .premio-medallas .apilado { display: none; }

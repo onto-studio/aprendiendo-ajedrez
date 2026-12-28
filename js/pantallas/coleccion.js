@@ -3,7 +3,7 @@
 import { h } from '../ui/dom.js';
 import { icono } from '../ui/iconos.js';
 import { miniPipo } from '../avatar/vestuario.js';
-import { apilado, pipoGiratorio } from '../ui/apilado.js';
+import { apilado } from '../ui/apilado.js';
 import { ACCESORIOS, accesoriosDesbloqueados } from '../gamificacion/coleccion.js';
 import { MEDALLAS } from '../gamificacion/medallas.js';
 import { TEXTOS } from '../textos/interfaz.js';
@@ -68,7 +68,6 @@ export async function mostrarColeccion(app) {
   }
 
   const el = h('div', { class: 'tesoros' },
-    h('div', { class: 'pipo-gira' }, pipoGiratorio(app.animar())),
     h('h2', { class: 'tesoros-titulo' }, TEXTOS.accesoriosTitulo),
     h('div', { class: 'rejilla-tesoros' }, [null, ...ACCESORIOS].map(tarjetaAccesorio)),
     h('h2', { class: 'tesoros-titulo' }, TEXTOS.medallasTitulo),
