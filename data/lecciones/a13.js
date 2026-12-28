@@ -136,6 +136,35 @@ export default {
         },
       },
     },
+    {
+      tipo: 'explicacion',
+      fen: 'r2qr1k1/1bp1bppp/p1np1n2/1p2p3/3PP3/1BP2N1P/PP3PP1/RNBQR1K1 w - - 1 11',
+      modo: 'suelta',
+      pasos: [
+        { di: 'Ya salió la apertura. ¿Y ahora qué? Estos son los planes del medio juego.', hacer: [] },
+        { di: 'Sostén el centro con d4 y decide si avanzas d5 para ganar espacio.', hacer: [{ limpiar: true }, { flecha: ['d4', 'd5'] }] },
+        { di: 'Lleva el caballo de b1 por d2 y f1 hacia g3 o e3, cerca del rey negro.', hacer: [{ limpiar: true }, { flecha: ['b1', 'd2'] }, { marcar: ['g3'], tipo: 'zona' }] },
+        { di: 'Si el centro queda cerrado, la torre puede subir a la tercera fila y atacar.', hacer: [{ limpiar: true }, { marcar: ['a3'], tipo: 'zona' }, { marcar: ['g3'], tipo: 'zona' }] },
+        { di: 'Las negras buscan c5 y presionar e4 con alfil y torre. Cuida ese peón.', hacer: [{ limpiar: true }, { flecha: ['c7', 'c5'] }, { marcar: ['e4'], tipo: 'zona' }] },
+      ],
+    },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'a13-modelo',
+      titulo: 'Partida modelo: el caballo de rey va al ataque',
+      cabecera: 'Anand – Adams, 2005 · Blancas',
+      lado: 'w',
+      intro: 'Anand con las blancas. Verás el plan de la Ruy López: ganar centro con d4 y d5, y llevar las piezas al flanco del rey.',
+      pasos: [
+        { san: 'e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 d6 c3 O-O h3 Bb7 d4 Re8 Nbd2 Bf8 a4 h6 Bc2 exd4 cxd4 Nb4', di: 'Las blancas preparan a4 y Bc2. Las negras cambian en d4 y saltan con el caballo a b4.' },
+        { san: 'Bb1 c5 d5 Nd7 Ra3 c4 axb5 axb5', di: 'd5 gana espacio y axb5 abre la columna a. La torre sube por a3.' },
+        { san: 'Nd4 Qb6 Nf5 Ne5 Rg3 g6 Nf3', di: 'El caballo entra en f5 y la torre pasa a g3. La torre de a3 ahora ataca al rey.' },
+        { san: 'Ned3 Qd2 Bxd5 Nxh6+ Bxh6 Qxh6 Qxf2+ Kh2 Nxe1', di: 'Las blancas sacrifican en h6 y la dama entra hasta el rey negro.' },
+        { san: 'Nh4 Ned3 Nxg6 Qxg3+ Kxg3 fxg6 Qxg6+ Kf8 Qf6+ Kg8 Bh6', di: 'Caen los peones de g y f. Con el alfil en h6 y la dama cerca, las negras no se salvan.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces la Ruy López! Presiona al caballo, enroca y arma tu centro con calma.' },
   ],
 };

@@ -290,6 +290,23 @@ export default {
         },
       ],
     },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'i01-modelo',
+      titulo: 'Partida modelo: las blancas lo juntan todo en el flanco del rey',
+      cabecera: 'Kasparov – Karpov, 1990 · Blancas',
+      lado: 'w',
+      intro: 'Kasparov y Karpov, campeonato del mundo de 1990. Las blancas presionan el centro y luego mudan las piezas al rey negro.',
+      pasos: [
+        { san: 'e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 d6 c3 O-O h3 Bb7 d4 Re8 Nbd2 Bf8 a4 h6 Bc2 exd4 cxd4 Nb4 Bb1 bxa4 Rxa4 a5 Ra3', di: 'Las blancas ponen a4 y Bc2. El caballo negro salta a b4 y la torre blanca sube por a3.' },
+        { san: 'Ra6 Nh2 g6 f3 Qd7 Nc4 Qb5 Rc3 Bc8 Be3 Kh7 Qc1 c6', di: 'Nh2, f3 y Nc4 reorganizan las piezas. La torre pasa a c3 y el alfil sale a e3.' },
+        { san: 'Ng4 Ng8 Bxh6 Bxh6 Nxh6 Nxh6 Nxd6 Qb6 Nxe8', di: 'Ng4 y Bxh6: las blancas sacrifican para abrir el rey negro y recuperan material en d6 y e8.' },
+        { san: 'Qxd4+ Kh1 Qd8 Rd1 Qxe8 Qg5 Ra7 Rd8 Qe6 f4 Ba6 f5 Qe7 Qd2 Qe5 Qf2 Qe7 Qd4 Ng8 e5 Nd5', di: 'La torre entra en d8 y los peones f y e avanzan. Las negras están atadas.' },
+        { san: 'fxg6+ fxg6 Rxc6 Qxd8 Qxa7+ Nde7 Rxa6 Qd1+ Qg1 Qd2 Qf1', di: 'Se rompen los peones negros y la dama y la torre comen lo que queda. Las blancas ganan.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces la Ruy López cerrada! Centro firme, caballos viajeros y mucha paciencia.' },
   ],
 };

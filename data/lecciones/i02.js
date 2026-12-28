@@ -247,6 +247,23 @@ export default {
         },
       ],
     },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'i02-modelo',
+      titulo: 'Partida modelo: el final de la Berlinesa a favor de las negras',
+      cabecera: 'Polgar – Carlsen, 2010 · Negras',
+      lado: 'b',
+      intro: 'Carlsen con las negras ante Judit Polgar. Sin damas, la pareja de alfiles y un rey tranquilo hacen el trabajo.',
+      pasos: [
+        { san: 'e4 e5 Nf3 Nc6 Bb5 Nf6 O-O Nxe4 d4 Nd6 Bxc6 dxc6 dxe5 Nf5 Qxd8+ Kxd8 Nc3 Ke8 h3 b6 Rd1 Bb7', di: 'Se cambian las damas y el rey negro va a e8. El alfil a b7: piezas en calma.' },
+        { san: 'Bf4 Rc8 a4 Ne7 a5 c5 Nb5', di: 'Ne7 y c5 ganan espacio y usan la diagonal. Las blancas saltan al flanco de dama.' },
+        { san: 'a6 Nd6+ cxd6 exd6 Nd5 c4 Nxf4 d7+ Kd8 Ne5 Be7 axb6 Ne2+ Kf1 Nd4 dxc8=Q+ Kxc8', di: 'El caballo entra en d6 y las negras lo comen. El peón avanza hasta c8 y se cambia por una torre.' },
+        { san: 'b4 f6 Nd3 cxb4 c5 Nc6 Rac1 Rd8', di: 'Quedan dos alfiles negros contra torre y peón: las piezas negras mandan en el tablero.' },
+        { san: 'Ke1 Rd5 Rc4 a5 Re4 Ne5 Ke2 Rxd3 Rxe5 Rxd1 Rxe7 Rd7 Re8+ Rd8 Re7 b3', di: 'El rey negro está a salvo y el peón b avanza hasta b3. Ese peón pasado decide.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya dominas la Berlinesa! Damas fuera, rey seguro y dos alfiles al ataque.' },
   ],
 };

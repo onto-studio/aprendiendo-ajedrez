@@ -334,6 +334,23 @@ export default {
         pistas: { 'no-cumple-objetivo': 'Un paso del peón de e golpea el centro del rival.' },
       },
     },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'v12-modelo',
+      titulo: 'Partida modelo: contra los peones doblados',
+      cabecera: 'Geller – Spassky, 1955 · Negras',
+      lado: 'b',
+      intro: 'Spassky con las negras ante Geller, 1955. Peones doblados, alfil en a6 contra c4 y enroque largo.',
+      pasos: [
+        { san: 'd4 Nf6 c4 e6 Nc3 Bb4 a3 Bxc3+ bxc3 c5 e3 Nc6 Bd3 d6 Ne2', di: 'Las negras cambian en c3 y dejan peones en c3 y c4.' },
+        { san: 'b6 O-O Qd7 e4 Ba6 Bg5 O-O-O Ng3 h6 Bxf6 gxf6', di: 'El alfil sale a a6 y el rey se va a la izquierda. Las negras atacan c4 y el centro.' },
+        { san: 'Nh5 cxd4 cxd4 Nxd4 Nxf6 Qe7 Qa4 Bb7 Nh5 Rhg8 Qd1 f5', di: 'Se abren columnas en el flanco del rey. Las torres negras van a g8.' },
+        { san: 'Re1 Qh4 f4 e5 Rc1 exf4 Bf1 Qxe1', di: 'f5 y e5 rompen el centro. La dama come en e1 y un caballo en f3 la recupera con un doble ataque.' },
+        { san: 'Qxe1 Nf3+ Kf2 Nxe1 Rxe1 f3 gxf3 fxe4 fxe4 Rdf8+ Ke3 Bxe4 Bh3+ Bf5 Bxf5+ Rxf5', di: 'Las torres y los alfiles negros dominan. Las blancas pierden material.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces la Nimzoíndia a fondo! Sabes atacar peones doblados en la Sämisch, frenar el centro en la Rubinstein y plantarte con d5 en la Clásica.' },
   ],
 };

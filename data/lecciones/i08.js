@@ -248,6 +248,23 @@ export default {
         },
       ],
     },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'i08-modelo',
+      titulo: 'Partida modelo: el alfil de g2 y la ruptura e4',
+      cabecera: 'Gelfand – Lutz, 2002 · Blancas',
+      lado: 'w',
+      intro: 'Gelfand con las blancas. La Catalana presiona por la diagonal larga y gana con un final más cómodo.',
+      pasos: [
+        { san: 'd4 Nf6 c4 e6 g3 d5 Bg2 Be7 Nf3 O-O O-O dxc4 Qc2 a6 Qxc4 b5 Qc2', di: 'Las negras toman en c4 y las blancas recuperan el peón con la dama. El alfil de g2 mira lejos.' },
+        { san: 'Bb7 Bd2 Be4 Qc1 Nbd7 Ba5 Rc8 Nbd2 Ba8 Qc2 Qe8 b4 Nd5 a3 f5', di: 'Las piezas se colocan: Ba5 presiona c7 y b4 gana espacio.' },
+        { san: 'Rae1 Qg6 e4 fxe4 Qxe4 Rf6 Qxg6 Rxg6', di: 'e4 abre el centro. Las damas se cambian en g6.' },
+        { san: 'Ne4 Rf8 h4 Bd6 h5 Rh6 Nc5 N5b6 Ng5 Bxg2 Kxg2 Rxh5 Ngxe6 Rc8 Nxd7 Nxd7', di: 'h4, h5 y los caballos entran en c5, g5 y e6. Caen piezas y las blancas quedan mejor.' },
+        { san: 'Rc1 c6 Rfe1 Rd5 Nd8 Rxd4 Red1 Be5 Rxd4 Bxd4 Rd1 c5 bxc5 Nxc5 Rxd4 Nb3 Re4', di: 'La torre y el alfil negros no bastan: las blancas ganan material en el centro.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces la Catalana! Sabes cuándo recuperar el peón con paciencia y cuándo romper con e4 en la línea cerrada.' },
   ],
 };

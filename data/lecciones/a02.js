@@ -147,6 +147,35 @@ export default {
         pistas: { 'no-cumple-objetivo': 'Mueve tu alfil de b5 hasta c6, donde está el caballo negro.' },
       },
     },
+    {
+      tipo: 'explicacion',
+      fen: 'r2qk2r/p1pb1ppp/2p5/2bpP3/3NnP2/4B3/PPP3PP/RN1Q1RK1 b kq - 2 12',
+      modo: 'suelta',
+      pasos: [
+        { di: 'Ya salió la apertura. ¿Y ahora qué? Estos son los planes del medio juego.', hacer: [] },
+        { di: 'Tu peón de e5 aprieta: quita la casilla f6 al caballo negro. Cuídalo y apóyalo con f4.', hacer: [{ limpiar: true }, { marcar: ['f6'], tipo: 'zona' }, { flecha: ['f4', 'f5'] }] },
+        { di: 'Después de f4, el plan es f5: ganar espacio y abrir líneas hacia el rey.', hacer: [{ limpiar: true }, { flecha: ['f4', 'f5'] }] },
+        { di: 'Las negras tienen peones doblados en c: vigila la casilla c5, ideal para un caballo.', hacer: [{ limpiar: true }, { marcar: ['c5'], tipo: 'zona' }] },
+        { di: 'Su plan es cambiar tu caballo de d4 y empujar c5 para abrir juego a sus alfiles.', hacer: [{ limpiar: true }, { flecha: ['c6', 'c5'] }] },
+      ],
+    },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'a02-modelo',
+      titulo: 'Partida modelo: piezas rápidas contra el rey',
+      cabecera: 'Anderssen – Dufresne, 1851 · Blancas',
+      lado: 'w',
+      intro: 'Anderssen lleva las blancas. Aquí verás la idea de los gambitos abiertos: la torre en e1 y todas las piezas hacia el rey.',
+      pasos: [
+        { san: 'e4 e5 Nf3 Nc6 d4 exd4 Bc4 Nf6 O-O Nxe4 Re1 d5 Bxd5 Qxd5 Nc3 Qd8 Nxe4 Be7', di: 'Las blancas enrocan y ponen la torre en e1 contra el caballo de e4. Con Bxd5 y Nc3 recuperan la pieza mientras las negras pierden tiempo.' },
+        { san: 'Bg5 Be6 Bxe7 Qxe7 Nxd4 Nxd4 Qxd4 O-O Re3 Rfd8 Qc3 Kh8', di: 'Cambian piezas menores y quedan con las torres listas. La dama y la torre miran a la columna e.' },
+        { san: 'Rae1 c6 Nc5 Rd6 f4 b6 Ne4 Rd5 Ng5', di: 'Rae1 dobla las torres y los caballos entran en c5, e4 y g5. Las negras tienen que defenderse todo el tiempo.' },
+        { san: 'Qd7 Nxe6 fxe6 Rxe6 Rd1 Rxd1 Qxe6 Re1 Qd7 Qe5 h6 f5 Rf8 Rf1 Rf6 g4', di: 'El caballo se cambia en e6 y quedan peones atacando. f5 y g4 empujan en el flanco del rey.' },
+        { san: 'c5 h4 Qa4 Rf4 Qxc2 g5 Qd1+ Kg2 hxg5 hxg5 Qd2+ Kg3 Qd3+ Rf3 Qd6 Re3 Qxe5+ Rxe5 Rf8 g6 Kg8 Kf4 Rd8 Re7 a5 Rb7 a4 Rxb6 c4 Rb4 a3 Rxc4', di: 'Las blancas avanzan los peones de g y h, pasan al final y la torre come los peones sueltos. Con un peón en g6 y el rey activo, ganan.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces el Gambito Escocés! Valentía, piezas activas y centro.' },
   ],
 };

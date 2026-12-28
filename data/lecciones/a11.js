@@ -120,6 +120,35 @@ export default {
         },
       },
     },
+    {
+      tipo: 'explicacion',
+      fen: 'r1bq1rk1/3nbppp/2n1p3/ppppP3/8/3P1NP1/PPP2PBP/R1BQRNK1 w - - 0 11',
+      modo: 'suelta',
+      pasos: [
+        { di: 'Ya salió la apertura. ¿Y ahora qué? Estos son los planes del medio juego.', hacer: [] },
+        { di: 'Tu peón de e5 quita f6 a las negras: con menos defensores, su rey sufre.', hacer: [{ limpiar: true }, { marcar: ['f6'], tipo: 'zona' }] },
+        { di: 'Maniobra típica: Nf1, h4, Bf4 y el otro caballo por h2 a g4.', hacer: [{ limpiar: true }, { flecha: ['f1', 'h2'] }, { flecha: ['h2', 'g4'] }] },
+        { di: 'Las negras avanzan b4 y a4 para atacar tu flanco de dama. No pierdas tiempo.', hacer: [{ limpiar: true }, { flecha: ['b5', 'b4'] }] },
+        { di: 'Cuando convenga, c3 o d4 frenan sus peones.', hacer: [{ limpiar: true }, { flecha: ['c2', 'c3'] }] },
+      ],
+    },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'a11-modelo',
+      titulo: 'Partida modelo: el peón en e5 y el ataque al rey',
+      cabecera: 'Korchnoi – Rigo, 1985 · Blancas',
+      lado: 'w',
+      intro: 'Korchnoi con las blancas. El plan del Ataque Índico: peón en e5, caballos hacia h2 y peón h adelante.',
+      pasos: [
+        { san: 'Nf3 d5 g3 Nf6 Bg2 e6 O-O Be7 d3 O-O Nbd2 c5 e4 Nc6 Re1 Qc7 e5 Nd7', di: 'Las blancas avanzan e5 y echan al caballo de f6 lejos del rey negro.' },
+        { san: 'Qe2 b5 h4 a5 Nf1 b4 Bf4 Nb6 N1h2 Na4', di: 'h4, Nf1, Bf4 y N1h2: todo va al flanco del rey. Las negras avanzan en el flanco de dama.' },
+        { san: 'Rab1 Ba6 Qd1 c4 d4 Qa7 c3 Bb5 Qc2 bxc3 bxc3 Nxc3 Qxc3 Bb4', di: 'Las blancas aguantan en el centro con d4 y c3. El caballo negro se lanza y se come c3.' },
+        { san: 'Qe3 Bxe1 Qxe1 Ba4 Qc3 Rab8 Ra1 Qb6 Bc1 Nb4 Ne1 Rfc8 Ba3 Nc6 Nhf3 Na7 Bc5 Nb5 Qe3 Qd8 Rc1 Rxc5', di: 'Las negras ganan una torre por un alfil, pero las blancas mandan con sus piezas y el peón de e5.' },
+        { san: 'dxc5 d4 Qf4 Nc3 Bf1 Nxa2 Rxc4 Bb3 Rxd4 Bd5 Bc4 Nb4 Qd2 Qc7 Bxd5 Nxd5 Qc2 Qc6 Ng5', di: 'El peón pasado y las piezas blancas dominan: caen los peones negros y el caballo entra en g5.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces el Ataque Índico de Rey! Alfil en g2, peones en d3 y e4, y mucho plan.' },
   ],
 };

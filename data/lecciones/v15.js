@@ -338,6 +338,23 @@ export default {
         pistas: { 'no-cumple-objetivo': 'Tu alfil de f1 corre por la diagonal hasta la casilla del peón.' },
       },
     },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'v15-modelo',
+      titulo: 'Partida modelo: el centro y la dama que entra',
+      cabecera: 'Aronian – Shirov, 2007 · Blancas',
+      lado: 'w',
+      intro: 'Aronian con las blancas ante Shirov. Las blancas toman el centro con e4 y ganan un peón.',
+      pasos: [
+        { san: 'd4 d5 c4 dxc4 e4 e5 Nf3 exd4 Bxc4 Nc6 O-O Be6 Bxe6 fxe6 Qb3 Qd7 Qxb7', di: 'e4 y Bxc4 dan un centro fuerte. La dama entra en b3 y come b7.' },
+        { san: 'Rb8 Qa6 Nf6 Nbd2 Bd6 b3 O-O Bb2 Bf4 g3 Bh6 Ba3 Nxe4 Bxf8 Nxd2', di: 'Las blancas resisten la presión, cambian y ganan la calidad en f8.' },
+        { san: 'Nxd2 Bxd2 Ba3 Qd5 Qc4 Qxc4 bxc4 Ne5 Rab1 Rd8', di: 'Se cambian las damas. La calidad de más pesa en el final.' },
+        { san: 'c5 Nc4 Bc1 d3 Rb7 c6 Bxd2 Nxd2', di: 'La torre blanca entra en b7. Las negras buscan su peón d.' },
+        { san: 'Rd1 Ne4 f3 Nc3 Rd2 Nxa2 Rb3 Nc1 Rb1 Ne2+ Kf2 e5 Ra1 Rd5 Rxa7 Rxc5 Rxd3 Nd4 Rd2 h6 f4 Nb5 Ra8+ Kh7 f5 Nd4 g4 Rc3 Rb2 h5 Rbb8', di: 'Las dos torres blancas dominan la séptima y octava fila. Las blancas ganan.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces el Gambito de Dama Aceptado! Sabes devolver el peón con c5, jugar contra el peón aislado, entrar en un final sin damas y jugar el centro con 3.e4.' },
   ],
 };

@@ -136,6 +136,35 @@ export default {
         },
       },
     },
+    {
+      tipo: 'explicacion',
+      fen: 'r2q1rk1/pb3ppp/1pnbpn2/2p5/3PN3/2PB1N2/PP2QPPP/R1B2RK1 w - - 1 11',
+      modo: 'suelta',
+      pasos: [
+        { di: 'Ya salió la apertura. ¿Y ahora qué? Estos son los planes del medio juego.', hacer: [] },
+        { di: 'Tu caballo de e4 está en el centro: llévalo a g3 o cambia en f6 cuando convenga.', hacer: [{ limpiar: true }, { flecha: ['e4', 'g3'] }] },
+        { di: 'Tu alfil de d3 apunta a h7: junta dama y caballo cerca del rey negro.', hacer: [{ limpiar: true }, { flecha: ['d3', 'h7'] }] },
+        { di: 'El peón de d4 es tu ancla. Apóyalo si las negras lo presionan con c5.', hacer: [{ limpiar: true }, { flecha: ['c5', 'd4'] }] },
+        { di: 'Las negras miran a e4 y g2 con su alfil de b7. No dejes piezas sueltas.', hacer: [{ limpiar: true }, { flecha: ['b7', 'e4'] }] },
+      ],
+    },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'a15-modelo',
+      titulo: 'Partida modelo: peones colgantes y caballo en e5',
+      cabecera: 'Zukertort – Blackburne, 1883 · Blancas',
+      lado: 'w',
+      intro: 'Zukertort gana a Blackburne en una partida de 1883. Mira el plan: caballo en e5, peones centrales y el peón que se vuelve pasado.',
+      pasos: [
+        { san: 'd4 d5 Nf3 Nf6 e3 e6 Bd3 c5 b3 Be7 O-O O-O Bb2 Nc6 Nbd2 cxd4 exd4 b6 c4 Ba6', di: 'Las blancas ponen b3 y Bb2 y las negras cambian en d4. El alfil de b2 mira a la diagonal larga.' },
+        { san: 'Re1 Rc8 Rc1 Na5 Ne5 Bb4 c5 Bxd3 Nxd3 Bxd2 Qxd2 Ne4', di: 'c4 y Ne5 ganan espacio. Con c5 las blancas plantan un peón que molesta a las negras.' },
+        { san: 'Qe3 Re8 f3 Nf6 Rc2 Nd7 Rec1 bxc5 dxc5 Nb8 Ne5 f6 c6', di: 'Las torres van a la columna c, f3 echa al caballo y c6 avanza hasta el fondo.' },
+        { san: 'Rc7 Qd2 fxe5 Qxa5 Qc8 Bxe5 Rf7 Bxb8 Qxb8 c7 Qc8', di: 'El caballo se entrega en e5 y las blancas recuperan material: el alfil llega a b8 y el peón a c7.' },
+        { san: 'Qxa7 e5 Rc5 e4 Rb5 Rff8 Rb8 Qd7 Rxe8 Rxe8 Qa4 Qxa4 bxa4 Rc8 fxe4 dxe4 Kf2 Kf7 Ke3 Ke6 Kxe4 g6 Rc6+ Kd7 Kd5', di: 'El peón c ata a las negras. En el final las blancas tienen torres activas y el rey entra: ganan.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces el Sistema Colle! Peones en d4, e3 y c3, alfil en d3, caballos en f3 y d2, y cuando todo esté listo, e4.' },
   ],
 };

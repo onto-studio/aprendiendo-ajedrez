@@ -267,6 +267,23 @@ export default {
         },
       ],
     },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'i15-modelo',
+      titulo: 'Partida modelo: el peón d avanzado',
+      cabecera: 'Karpov – Kortschnoj, 1981 · Negras',
+      lado: 'b',
+      intro: 'Korchnoi con las negras ante Karpov, 1981. En la Ruy López abierta las negras juegan con piezas activas y un peón en d4 y d3.',
+      pasos: [
+        { san: 'e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Nxe4 d4 b5 Bb3 d5 dxe5 Be6 c3 Bc5 Nbd2 O-O Bc2 Bf5 Nb3', di: 'El centro se abre: peón en d5, caballo fuera y alfil a c5.' },
+        { san: 'Bg6 Nfd4 Bxd4 cxd4 a5 Be3 a4 Nc1 a3 b3 f6 exf6 Qxf6', di: 'a4-a3 traba el flanco de dama. f6 cambia el peón de e5 y abre la columna f.' },
+        { san: 'Ne2 Nb4 Bb1 Qe7 Qe1 Rfe8 Nf4 Bf7 Qc1 c5 dxc5 Qf6', di: 'Nb4 y c5: las negras luchan por las casillas centrales.' },
+        { san: 'Bxe4 Rxe4 Ne2 d4 Ng3 Ree8 Qd2 Nc6 Bg5 Qe5 Rac1 d3 Rfd1 Bg6', di: 'El peón avanza a d4 y luego a d3. Ese peón parte en dos las piezas blancas.' },
+        { san: 'Be3 Re6 Bf4 Qf6 Re1 Rae8 Rxe6 Rxe6 Rb1 h5 h3 h4 Bg5 Qd4 Be3 Qd5 Nf1 Be4 Bf4 Bxg2', di: 'La dama se centraliza y el alfil captura en g2: el rey blanco cae.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces la Ruy López abierta! Toma e4, apoya con d5 y mantén tus piezas activas.' },
   ],
 };

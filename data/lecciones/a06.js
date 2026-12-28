@@ -124,6 +124,35 @@ export default {
         },
       },
     },
+    {
+      tipo: 'explicacion',
+      fen: 'r1b2rk1/pp1q1ppp/2nbp3/2pp4/3P4/2PBP1B1/PP1N1PPP/R2QK2R w KQ - 0 11',
+      modo: 'suelta',
+      pasos: [
+        { di: 'Ya salió la apertura. ¿Y ahora qué? Estos son los planes del medio juego.', hacer: [] },
+        { di: 'Lleva tu caballo de d2 a f3: desde ahí puede saltar a e5, la casilla clave del Londres.', hacer: [{ limpiar: true }, { flecha: ['d2', 'f3'] }, { flecha: ['f3', 'e5'] }] },
+        { di: 'Tu alfil de d3 apunta a h7. Con caballo y dama, el rey negro puede sufrir.', hacer: [{ limpiar: true }, { flecha: ['d3', 'h7'] }] },
+        { di: 'Si no hay ataque, prepara e4 para abrir el centro.', hacer: [{ limpiar: true }, { flecha: ['e3', 'e4'] }] },
+        { di: 'Las negras usan su peón de c5 y la dama contra d4 y b2. No olvides esos dos puntos.', hacer: [{ limpiar: true }, { flecha: ['c5', 'd4'] }] },
+      ],
+    },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'a06-modelo',
+      titulo: 'Partida modelo: el caballo en e5 y el ataque',
+      cabecera: 'Short – Susilodinata, 2019 · Blancas',
+      lado: 'w',
+      intro: 'Short con las blancas. Es la idea favorita del Londres: caballo en e5, dama a h3 y peones de g y h contra el rey negro.',
+      pasos: [
+        { san: 'd4 d5 Bf4 Nf6 e3 e6 Nf3 c5 Nbd2 Be7 c3 O-O Bd3 b6 Ne5 Bb7 Qf3', di: 'El alfil sale antes de e3, el caballo salta a e5 y la dama a f3. Las piezas miran al flanco del rey.' },
+        { san: 'Nfd7 Qh3 g6 Ndf3 Nxe5 dxe5 Ba6', di: 'La dama pasa a h3. Las negras cambian en e5 y queda un peón blanco en e5 que quita la casilla f6 a sus caballos.' },
+        { san: 'Bc2 Nc6 Qh6 f5 g4 Rf7 gxf5 exf5 Rg1', di: 'La dama entra en h6 y g4 abre líneas. La torre va a la columna g, justo frente al rey.' },
+        { san: 'Qd7 h4 Bf8 Qg5 Re8 h5 Rg7 hxg6 Rxg6 Bxf5 Re6 Qh5 Rxg1+ Nxg1', di: 'h4 y h5 siguen abriendo. El alfil come en f5 y la torre negra cae en g1.' },
+        { san: 'Nd8 O-O-O Kh8 Nh3 Qb7 Bg5', di: 'El rey blanco ya está a salvo en el otro lado y el alfil llega a g5. El ataque es imparable.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces el Sistema Londres! Alfil a f4, peones e3 y c3, y a sacar los caballos.' },
   ],
 };

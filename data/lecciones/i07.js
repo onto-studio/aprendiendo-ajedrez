@@ -347,6 +347,23 @@ export default {
         },
       ],
     },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'i07-modelo',
+      titulo: 'Partida modelo: peones doblados como blanco',
+      cabecera: 'Spassky – Fischer, 1972 · Negras',
+      lado: 'b',
+      intro: 'Fischer con las negras ante Spassky, 1972. La idea de la Nimzoíndia: cambiar en c3 y frenar el centro blanco.',
+      pasos: [
+        { san: 'd4 Nf6 c4 e6 Nc3 Bb4 Nf3 c5 e3 Nc6 Bd3 Bxc3+ bxc3 d6 e4 e5', di: 'Las negras cambian alfil por caballo y juegan d6 y e5. Los peones de c3 y c4 quedan doblados.' },
+        { san: 'd5 Ne7 Nh4 h6 f4 Ng6 Nxg6 fxg6', di: 'd5 cierra el centro. El caballo negro va a g6 y se cambian los caballos: el alfil blanco de d3 queda corto.' },
+        { san: 'fxe5 dxe5 Be3 b6 O-O O-O a4 a5 Rb1 Bd7 Rb2 Rb8 Rbf2 Qe7', di: 'Las negras bloquean con b6 y a5 y esperan. La posición es firme.' },
+        { san: 'Bc2 g5 Bd2 Qe8 Be1 Qg6 Qd3 Nh5', di: 'La dama va a g6 y el caballo a h5: empieza el juego en el flanco del rey.' },
+        { san: 'Rxf8+ Rxf8 Rxf8+ Kxf8 Bd1 Nf4 Qc2 Bxa4', di: 'Tras los cambios, el alfil negro se come el peón de a4. Las blancas no pueden recuperar la pieza sin perder.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces la Nimzoíndia! Clavas el caballo, lo cambias cuando haga falta y peleas por el centro con peones.' },
   ],
 };

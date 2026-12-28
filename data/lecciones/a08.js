@@ -118,6 +118,35 @@ export default {
         pistas: { 'no-cumple-objetivo': 'Tu alfil de g3 retrocede una casilla en diagonal.' },
       },
     },
+    {
+      tipo: 'explicacion',
+      fen: 'r2qkbnr/pp1n1pp1/2p1p2p/7P/3P4/3Q1NN1/PPP2PP1/R1B1K2R w KQkq - 0 11',
+      modo: 'suelta',
+      pasos: [
+        { di: 'Ya salió la apertura. ¿Y ahora qué? Estos son los planes del medio juego.', hacer: [] },
+        { di: 'Después de e6 completa el desarrollo con Ngf6 y Qc7, y piensa en enrocar.', hacer: [{ limpiar: true }, { flecha: ['g8', 'f6'] }] },
+        { di: 'Golpea el centro con c5 cuando tus piezas estén listas.', hacer: [{ limpiar: true }, { flecha: ['c6', 'c5'] }] },
+        { di: 'El peón blanco de h5 gana espacio, pero en el final puede quedar débil.', hacer: [{ limpiar: true }, { marcar: ['h5'], tipo: 'zona' }] },
+        { di: 'Las blancas quieren un caballo en e5 y atacar. Cambiarlo baja la presión.', hacer: [{ limpiar: true }, { marcar: ['e5'], tipo: 'zona' }] },
+      ],
+    },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'a08-modelo',
+      titulo: 'Partida modelo: sólido primero, activo después',
+      cabecera: 'Lanka – Kasparov, 1977 · Negras',
+      lado: 'b',
+      intro: 'Kasparov lleva las negras. La Caro-Kann da una posición sin debilidades; cuando las piezas blancas se aflojan, llega el contraataque.',
+      pasos: [
+        { san: 'e4 c6 d4 d5 Nc3 dxe4 Nxe4 Bf5 Ng3 Bg6 h4 h6 Nf3 Nd7 h5 Bh7 Bd3 Bxd3 Qxd3 e6 Bd2 Ngf6', di: 'Las negras sacan su alfil, lo cambian y juegan e6. Todo queda firme y sin problemas de desarrollo.' },
+        { san: 'Qe2 Qc7 c4 Bd6 Nf5 O-O Nxd6 Qxd6 Rh4 b5 Kf1', di: 'Alfil a d6, enroque y b5: las negras cambian piezas y ganan espacio en el flanco de dama.' },
+        { san: 'bxc4 Qxc4 Qd5 Qe2 Qb5 b3 a5 Ne5 a4 Rh3 Rfd8', di: 'La dama va a b5 y el peón a sube hasta a4. Las negras presionan el lado donde el rey blanco quedó.' },
+        { san: 'Qxb5 cxb5 Nc6 Re8 bxa4 bxa4 Rc1 Nb6 Ne5', di: 'Se cambian las damas y la torre entra en el juego. Las negras tienen mejores casillas para sus caballos.' },
+        { san: 'Rec8 Rb1 Nc4 Be1 Nd5 Rb7 Nd6 Rb2 Rab8 Rxb8 Rxb8 Nd7 Rb1 Ra3 Nc4 Rd3 Ra1 g3 Rxa2 Nc5 a3', di: 'El alfil blanco queda atado, la torre entra por b1 y a2, y el peón a avanza a a3. Ese peón pasado gana.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces la Caro-Kann! Alfil fuera primero, cadena de peones después.' },
   ],
 };

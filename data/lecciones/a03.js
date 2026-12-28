@@ -326,6 +326,35 @@ export default {
         pistas: { 'no-cumple-objetivo': 'Tu dama de d5 está atacada. Úsala para comer un peón con jaque.' },
       },
     },
+    {
+      tipo: 'explicacion',
+      fen: 'r1bq1rk1/bpp2ppp/p1np1n2/4p3/4P3/1BPP1N2/PP3PPP/RNBQR1K1 w - - 2 9',
+      modo: 'suelta',
+      pasos: [
+        { di: 'Ya salió la apertura. ¿Y ahora qué? Estos son los planes del medio juego.', hacer: [] },
+        { di: 'En la Italiana lenta, el plan negro es poner el alfil en a7 y la torre en e8, detrás de e5.', hacer: [{ limpiar: true }, { flecha: ['a7', 'f2'] }] },
+        { di: 'Cuando las blancas preparen d4, mantén el peón de e5 defendido con d6 y el caballo de c6.', hacer: [{ limpiar: true }, { marcar: ['e5'], tipo: 'zona' }] },
+        { di: 'El contragolpe es d5: hazlo cuando tus piezas ya estén listas.', hacer: [{ limpiar: true }, { flecha: ['d6', 'd5'] }] },
+        { di: 'Las blancas llevan el caballo por d2 y f1 a g3 hacia tu rey. Vigila la casilla f4.', hacer: [{ limpiar: true }, { flecha: ['b1', 'd2'] }, { marcar: ['f4'], tipo: 'zona' }] },
+      ],
+    },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'a03-modelo',
+      titulo: 'Partida modelo: actividad contra peones',
+      cabecera: 'Shirov – Kramnik, 2011 · Negras',
+      lado: 'b',
+      intro: 'Shirov y Kramnik, con las negras ganando. Es una Escocesa: mira cómo las piezas activas y el rey seguro valen más que la estructura bonita.',
+      pasos: [
+        { san: 'e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Nf6 Nxc6 bxc6 e5 Qe7 Qe2 Nd5', di: 'La dama negra va a e7 para presionar el peón de e5. Las negras aceptan peones doblados a cambio de piezas libres.' },
+        { san: 'c4 Nb6 Nc3 Bb7 Bd2 g6 Ne4 O-O-O a4 Ba6', di: 'Las negras enrocan largo y ponen el alfil en a6 contra c4. Atacan el punto débil de las blancas.' },
+        { san: 'Qe3 Qxe5 Bc3 Bb4 Bxb4 Rhe8 f3 d5 a5 Nxc4', di: 'La torre va a e8 y d5 rompe el centro. Todas las piezas negras juegan, el rey blanco sigue en el centro.' },
+        { san: 'Qxa7 Qxb2 Qxa6+ Kd7 Rd1 Qxb4+ Kf2 Rxe4 fxe4 Qc5+ Ke1 Qb4+ Kf2 Qc5+ Ke1 Nb2', di: 'La dama come en b2 y se sacrifica una torre en e4. El caballo entra en b2 y el rey blanco no encuentra refugio.' },
+        { san: 'exd5 Qc3+ Rd2 Qc1+ Ke2 Re8+ Kf3 Qxd2 Qxc6+ Kd8 Qf6+ Re7 Kg4 Nd1', di: 'Las negras ganan una torre en d2 y siguen persiguiendo al rey. Antes de atacar peones, pon tu rey a salvo.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya sabes responder a 1.e4 con 1…e5 contra la Italiana, la Escocesa y la Ruy López!' },
   ],
 };

@@ -368,6 +368,24 @@ export default {
         },
       ],
     },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'i17-modelo',
+      titulo: 'Partida modelo: abrir la columna f y dar mate',
+      cabecera: 'Capablanca – Steiner, 1933 · Blancas',
+      lado: 'w',
+      intro: 'Capablanca con las blancas. En los Cuatro Caballos, la clavada en g5 y el golpe f4 bastan si el rival se descuida.',
+      pasos: [
+        { san: 'e4 e5 Nf3 Nc6 Nc3 Nf6 Bb5 Bb4 O-O O-O d3 d6 Bg5 Bxc3 bxc3 Ne7 Nh4 c6', di: 'Las blancas clavan con Bg5, aceptan peones doblados y llevan el caballo a h4.' },
+        { san: 'Bc4 Be6 Bxf6 gxf6 Bxe6 fxe6 Qg4+', di: 'Se cambia en f6 y e6. La dama da jaque desde g4.' },
+        { san: 'Kf7 f4 Rg8 Qh5+ Kg7 fxe5 dxe5 Rxf6', di: 'f4 abre la columna f y la torre se entrega en f6 para sacar al rey.' },
+        { san: 'Kxf6 Rf1+ Nf5 Nxf5 exf5 Rxf5+ Ke7 Qf7+ Kd6 Rf6+', di: 'La otra torre y la dama persiguen al rey negro por el centro.' },
+        { san: 'Kc5 Qxb7 Qb6 Rxc6+ Qxc6 Qb4#', di: 'El rey llega a c5 y cae el mate con la dama en b4. ¡Precioso!' },
+      ],
+      final: 'mate',
+    },
     { tipo: 'premio', texto: '¡Ya conoces los Cuatro Caballos y la Viena! Sabes elegir entre calma, centro abierto y ataque con f4.' },
   ],
 };

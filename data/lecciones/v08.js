@@ -286,6 +286,23 @@ export default {
         },
       ],
     },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'v08-modelo',
+      titulo: 'Partida modelo: el final de la Winawer',
+      cabecera: 'Short – Korchnoi, 1986 · Negras',
+      lado: 'b',
+      intro: 'Korchnoi con las negras ante Short. Los peones doblados c2 y c3 se vuelven un blanco y el final es de las negras.',
+      pasos: [
+        { san: 'e4 e6 d4 d5 Nc3 Bb4 e5 c5 a3 Bxc3+ bxc3 Ne7 Nf3 Qa5 Bd2 Nbc6 Be2 cxd4 cxd4 Qa4 Be3 b6', di: 'Las negras cambian en d4 y ponen la dama en a4.' },
+        { san: 'Qd3 Nb4 Qb5+ Qxb5 Bxb5+ Nbc6 Bd2 Bd7 Ba6 f6', di: 'Se cambian las damas. Con menos piezas, el centro blanco es más frágil.' },
+        { san: 'exf6 gxf6 Bc3 h5 Nh4 Kf7 O-O Rag8 f4 Rg4', di: 'f6 rompe el peón de e5 y abre la columna g.' },
+        { san: 'g3 Rxh4 gxh4 Nf5 Kf2 Ncxd4 Bxd4 Nxd4 c4 Nb3 Rad1 Nc5 Bb5 Bxb5 cxb5 Kg6 Rg1+ Kf5', di: 'Las torres negras toman la iniciativa: entregan calidad en h4 y comen en d4.' },
+        { san: 'Ke3 Rc8 Rg7 Nb3 Rd3 d4+ Kf3 Rc3 Rxc3 dxc3 Rc7 c2', di: 'El rey negro llega a f5 y el peón avanza hasta c2. No se puede detener.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces la Winawer! Sabes cuándo cambiar el alfil, cómo atacar la cadena con c5 y cómo jugar con dos peones de menos a cambio de desarrollo y presión.' },
   ],
 };

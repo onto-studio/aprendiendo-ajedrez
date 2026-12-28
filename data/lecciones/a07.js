@@ -123,6 +123,35 @@ export default {
         pistas: { 'no-cumple-objetivo': 'Tu caballo de b1 salta a c3, desde donde mira al peón de d5.' },
       },
     },
+    {
+      tipo: 'explicacion',
+      fen: 'r1b2rk1/pp2qppp/2n1p3/2npP3/5P2/2N2N2/PPPQ2PP/R3KB1R w KQ - 0 11',
+      modo: 'suelta',
+      pasos: [
+        { di: 'Ya salió la apertura. ¿Y ahora qué? Estos son los planes del medio juego.', hacer: [] },
+        { di: 'La columna c quedó medio abierta: pon ahí una torre y aprieta el peón de c2.', hacer: [{ limpiar: true }, { flecha: ['f8', 'c8'] }, { marcar: ['c2'], tipo: 'zona' }] },
+        { di: 'El golpe contra el centro es f6: ataca el peón de e5 y abre tu torre.', hacer: [{ limpiar: true }, { flecha: ['f7', 'f6'] }] },
+        { di: 'Si las blancas enrocan largo, avanza b5 y b4 para echar su caballo y llegar al rey.', hacer: [{ limpiar: true }, { flecha: ['b7', 'b5'] }] },
+        { di: 'Las blancas quieren avanzar f5 y atacar tu rey. Vigila f5 y g7.', hacer: [{ limpiar: true }, { flecha: ['f4', 'f5'] }] },
+      ],
+    },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'a07-modelo',
+      titulo: 'Partida modelo: ganar el flanco de dama',
+      cabecera: 'Shirov – Morozevich, 2000 · Negras',
+      lado: 'b',
+      intro: 'Morozevich lleva las negras. La idea de la Francesa: c5 para golpear el centro, c4 para ganar espacio y atacar al rey que enroca largo.',
+      pasos: [
+        { san: 'e4 e6 d4 d5 Nc3 Nf6 Bg5 Be7 e5 Nfd7 Bxe7 Qxe7 f4 a6 Nf3 c5 Qd2 Nc6 O-O-O c4 f5', di: 'Las negras empujan c5 y Nc6, y luego c4. El centro queda cerrado y cada bando ataca por un lado.' },
+        { san: 'Nb6 fxe6 fxe6 h4 Bd7 h5 O-O-O h6 gxh6 Rxh6 Rdg8 Qf4 Be8', di: 'Las blancas abren con f5 y h6. Las negras sacan el alfil por d7 y e8, y llevan la torre a g8 para defenderse.' },
+        { san: 'Qf6 Bg6 g4 Qe8 Bg2 Rf8 Qh4 Nb4 Rd2 Na4 a3 Nxc3', di: 'Na4 y Nb4 se lanzan sobre el rey blanco. El caballo entra en c3 y rompe su escudo de peones.' },
+        { san: 'bxc3 Qa4 cxb4 Qxa3+', di: 'La dama llega a a4 y a3. El rey blanco queda sin peones que lo protejan.' },
+        { san: 'Kd1 Rxf3 Qe7 Re3 Qxe6+ Kb8 Qd6+ Ka8 Re2 Qa1+ Kd2 Qc3+', di: 'Las negras siguen dando jaques con dama y torre. Su ataque llegó primero.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces la Francesa! Cadena de peones, enroque y ruptura con ...c5.' },
   ],
 };

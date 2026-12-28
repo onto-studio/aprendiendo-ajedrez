@@ -353,6 +353,23 @@ export default {
         },
       ],
     },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'v02-modelo',
+      titulo: 'Partida modelo: el peón envenenado',
+      cabecera: 'Short – Kasparov, 1993 · Negras',
+      lado: 'b',
+      intro: 'Kasparov con las negras ante Short, 1993. La dama se come b2 y luego las negras cuidan bien su rey.',
+      pasos: [
+        { san: 'e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Bg5 e6 f4 Qb6 Qd2 Qxb2 Nb3', di: 'La dama negra va a b6 y se come el peón de b2.' },
+        { san: 'Qa3 Bxf6 gxf6 Be2 Nc6 O-O Bd7 Kh1 h5 Nd1 Rc8 Ne3 Qb4 c3 Qxe4', di: 'Las blancas sacrifican peones para atacar y la dama negra come también e4.' },
+        { san: 'Bd3 Qa4 Nc4 Rc7 Nb6 Qa3 Rae1 Ne7 Nc4 Rxc4 Bxc4 h4 Bd3 f5 Be2 Bg7 c4 h3', di: 'Las negras entregan una torre por un alfil fuerte y avanzan h3 contra el rey.' },
+        { san: 'g3 d5 Bf3 dxc4 Re3 c3 Rxc3 Bxc3 Qxc3 O-O', di: 'El centro se abre con d5 y c3. Las negras enrocan tarde, con su rey ya a salvo.' },
+        { san: 'Rg1 Rc8 Qf6 Bc6 Bxc6 Rxc6 g4 Ng6 gxf5 exf5 Qxf5 Qxa2 Qxh3 Qc2 f5 Rc3 Qg4 Rxb3 fxg6 Qc6+', di: 'Qxa2 y las torres negras deciden: la dama entra en c6 con jaque.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Conoces los planes de la Najdorf! ...a6, ...e5 y a contraatacar.' },
   ],
 };

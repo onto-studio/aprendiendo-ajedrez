@@ -226,6 +226,23 @@ export default {
         },
       ],
     },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'i10-modelo',
+      titulo: 'Partida modelo: la diagonal larga y la torre en la séptima',
+      cabecera: 'Giri – Karjakin, 2011 · Blancas',
+      lado: 'w',
+      intro: 'Giri con las blancas en una Inglesa. Flanco de dama, alfiles largos y una torre que entra en b7.',
+      pasos: [
+        { san: 'c4 e5 Nc3 Nf6 Nf3 Nc6 g3 d5 cxd5 Nxd5 Bg2 Nb6 O-O Be7 a3 O-O b4 Be6 d3 a5 b5 Nd4', di: 'b4 y b5 ganan espacio. El caballo negro salta a d4.' },
+        { san: 'Bb2 f6 Nxd4 exd4 Nb1 Bd5 Nd2 c5 bxc6', di: 'El caballo negro queda cambiado y las blancas abren con bxc6.' },
+        { san: 'Bxg2 Kxg2 bxc6 Qb3+ Kh8 Rab1 Re8 Rfc1 a4 Qa2 c5 Ba1 Bf8 Nf3 Nd5 Rb7 Qd6', di: 'Las torres van a b1 y c1 y el alfil a a1. Todo presiona los peones negros.' },
+        { san: 'Rc2 g5 e4 dxe3 Nxg5', di: 'La torre entra en b7. Las negras avanzan g5, las blancas responden con e4 y el caballo come en g5.' },
+        { san: 'Kg8 Ne4 Qe6 Rd7 Rad8 Rxd5 Qxd5 Qxd5+ Rxd5 Nxf6+ Kf7 Nxd5 e2 Bc3 e1=Q Bxe1 Rxe1 Nc3', di: 'El caballo y la torre rompen en f6 y d5. Las blancas quedan con peones de más.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces la Apertura Inglesa! Sabes jugar con el alfil en g2 y con peones por el flanco de dama, contra e5 y contra c5.' },
   ],
 };

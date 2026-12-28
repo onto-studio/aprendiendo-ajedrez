@@ -230,6 +230,23 @@ export default {
         },
       ],
     },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'i03-modelo',
+      titulo: 'Partida modelo: el caballo de e4 y el ataque en el centro',
+      cabecera: 'Lasker – Pillsbury, 1895 · Negras',
+      lado: 'b',
+      intro: 'Pillsbury con las negras ante Lasker. La Petroff bien jugada da piezas activas: clava, sostiene e4 y golpea d4.',
+      pasos: [
+        { san: 'e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 d4 d5 Bd3 Be7 O-O Nc6 Re1 Bg4 c3 f5', di: 'El caballo en e4 se apoya con d5 y f5. El alfil clava el caballo de f3.' },
+        { san: 'Qb3 O-O Bf4 Bxf3 gxf3', di: 'Las negras cambian en f3 y los peones blancos del rey quedan doblados.' },
+        { san: 'Ng5 Kg2 Qd7 Qc2 Ne6 Bc1 Bd6 Nd2 Rae8', di: 'El caballo va a e6 y el alfil a d6. Todas las piezas negras miran a d4 y al rey.' },
+        { san: 'Nf1 Nexd4 Qd1 Rxe1 Qxe1 Nxf3 Kxf3', di: 'Nexd4: las negras ganan el peón y sacrifican para abrir al rey blanco.' },
+        { san: 'f4 Qd1 Ne5+ Ke2 Qg4+ Kd2 Qxd1+ Kxd1 Nxd3 Ke2 Ne5 f3 Re8 b3 Ng4+ Kd2 Ne3 Bb2 Ng2 h3 Bc5 Nh2 Bf2 c4 dxc4 bxc4 h5', di: 'En el final las negras tienen peones de más y mejores piezas. Ganan sin apuro.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces la Petroff! Contraataque, d6 antes de comer y mucho cuidado con las trampas.' },
   ],
 };

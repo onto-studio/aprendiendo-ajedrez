@@ -303,6 +303,23 @@ export default {
         },
       ],
     },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'v04-modelo',
+      titulo: 'Partida modelo: el peón pasado de la Grünfeld',
+      cabecera: 'Shirov – Vachier-Lagrave, 2011 · Negras',
+      lado: 'b',
+      intro: 'Vachier-Lagrave con las negras ante Shirov. La Grünfeld: atacar d4 con c5 y convertir el peón en un peón pasado.',
+      pasos: [
+        { san: 'd4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 e4 Nxc3 bxc3 Bg7 Bc4 c5 Ne2 Nc6 Be3 O-O O-O Na5', di: 'Las negras presionan d4 con c5, Nc6 y Na5.' },
+        { san: 'Bd3 b6 Qd2 e5 Bh6 cxd4 cxd4 exd4 Rac1', di: 'b6, e5 y cxd4: cae el centro blanco.' },
+        { san: 'Bb7 Bxg7 Kxg7 f4 Rc8 f5 Rxc1 Qxc1 Nc6 f6+ Kh8 Qg5 Qd6', di: 'Las blancas atacan con f4-f6. La dama va a d6 y protege al rey.' },
+        { san: 'Ng3 Rg8 Bc4 Ne5 Bb3 d3 h3 Ba6 Rf4 d2', di: 'El peón negro avanza a d3 y d2. El alfil en a6 y el caballo en e5 dominan.' },
+        { san: 'Kh2 Qc5 h4 Nd3 e5 Nxf4 Ne4 Ne6 Bxe6 Qc6 Bxf7 d1=Q', di: 'El peón corona en d1. Las negras ganan.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces la Grünfeld! Dejas que las blancas armen su centro y lo atacas con el alfil de g7 y el peón de c5.' },
   ],
 };

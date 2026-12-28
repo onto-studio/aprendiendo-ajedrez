@@ -252,6 +252,23 @@ export default {
         },
       ],
     },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'i13-modelo',
+      titulo: 'Partida modelo: golpear el centro blanco',
+      cabecera: 'Euwe – Keres, 1939 · Negras',
+      lado: 'b',
+      intro: 'Keres con las negras ante Euwe. La India de Dama: controlar e4, luego f5 y atacar el peón avanzado.',
+      pasos: [
+        { san: 'd4 Nf6 c4 e6 Nf3 b6 g3 Bb7 Bg2 Be7 O-O O-O Nc3 Ne4 Qc2 Nxc3 Qxc3 d6 Qc2 f5', di: 'Las negras cambian en c3 y juegan f5 para detener e4.' },
+        { san: 'Ne1 Qc8 e4 Nd7 d5 fxe4 Qxe4 Nc5 Qe2 Bf6', di: 'Las blancas avanzan e4 y d5. El caballo negro salta a c5 y el alfil a f6.' },
+        { san: 'Bh3 Re8 Be3 Qd8 Bxc5 exd5 Be6+ Kh8 Rd1 dxc5', di: 'Las negras comen en d5 y en c5: quedan con un peón más y la columna e abierta.' },
+        { san: 'Ng2 d4 f4 d3 Rxd3 Qxd3 Qxd3 Bd4+ Rf2 Rxe6 Kf1 Rae8', di: 'El peón d llega a d3. Las negras cambian la dama por torre y alfil, y sus piezas dominan.' },
+        { san: 'f5 Re5 f6 gxf6 Rd2 Bc8 Nf4 Re3 Qb1 Rf3+ Kg2 Rxf4 gxf4 Rg8+ Kf3 Bg4+', di: 'Las torres negras entran con jaques en el flanco del rey. El alfil remata desde g4.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces la India de Dama! Alfil en b7, ojo en e4 y paciencia para atacar el centro en el momento justo.' },
   ],
 };

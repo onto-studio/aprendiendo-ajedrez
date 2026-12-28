@@ -125,6 +125,35 @@ export default {
         pistas: { 'no-cumple-objetivo': 'Tu dama de d4 se desliza por la fila hasta la casilla a4.' },
       },
     },
+    {
+      tipo: 'explicacion',
+      fen: 'r3k2r/pp1n1ppp/2p1p3/q4b2/1bBP4/2N5/PPPBQPPP/R3K2R w KQkq - 0 11',
+      modo: 'suelta',
+      pasos: [
+        { di: 'Ya salió la apertura. ¿Y ahora qué? Estos son los planes del medio juego.', hacer: [] },
+        { di: 'Tu plan: c6 y e6, alfil fuera de la cadena, y luego c5 contra d4.', hacer: [{ limpiar: true }, { flecha: ['c6', 'c5'] }] },
+        { di: 'Lleva una torre a d8: ahí presiona el peón blanco.', hacer: [{ limpiar: true }, { marcar: ['d8'], tipo: 'zona' }, { flecha: ['d8', 'd4'] }] },
+        { di: 'La dama desde a5 puede volver a c7 o b6 según convenga.', hacer: [{ limpiar: true }, { flecha: ['a5', 'c7'] }] },
+        { di: 'Las blancas quieren un caballo en e5 y enroque largo o corto para atacar. Cambia ese caballo.', hacer: [{ limpiar: true }, { marcar: ['e5'], tipo: 'zona' }] },
+      ],
+    },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'a09-modelo',
+      titulo: 'Partida modelo: presionar el peón de d4',
+      cabecera: 'Dominguez Perez – Ivanchuk, 2012 · Negras',
+      lado: 'b',
+      intro: 'Ivanchuk lleva las negras. En la Escandinava, el objetivo es el peón blanco de d4: se le presiona con torres, caballo y el golpe c5.',
+      pasos: [
+        { san: 'e4 d5 exd5 Qxd5 Nc3 Qa5 d4 Nf6 Bd2 c6 Bd3 Bg4 f3 Bh5 Nge2 Nbd7 Nf4 Bg6 Nxg6 hxg6 Qe2 e6 Ne4 Bb4', di: 'Las negras cambian en g6 y la columna h queda medio abierta. El alfil sale a b4 con ganas de cambiarse.' },
+        { san: 'c3 Be7 g3 Nxe4 fxe4 Bg5 O-O Bxd2 Qxd2 c5 Qf2 O-O', di: 'El centro se mueve: c5 ataca d4 y las negras enrocan cuando ya no hay peligro.' },
+        { san: 'e5 Rad8 Be4 cxd4 cxd4 Nb8 Rad1 Nc6 Rd3 Qb6 Rfd1 Rd7', di: 'La torre va a d8, el caballo vuelve por b8 a c6. Tres piezas miran a d4.' },
+        { san: 'Rb3 Qa6 Ra3 Qb5 Bxc6 bxc6 Rf1 f5 b3', di: 'Las blancas cambian en c6 y las negras contestan con f5, que ataca el centro.' },
+        { san: 'Rfd8 Ra4 c5 dxc5 Rd2 Qf3 Qxc5+ Kh1 Qc2 Rc4 Qxa2 Rh4 g5 Rh5 g4 Qc6 Qxb3 Rg5 Rd1', di: 'La torre entra en d2 y la dama come los peones sueltos del flanco de dama. Con peones de más, ganan.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces la Escandinava! Dama pronto fuera, pero siempre a salvo.' },
   ],
 };

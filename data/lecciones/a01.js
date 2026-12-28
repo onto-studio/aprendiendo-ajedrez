@@ -138,6 +138,35 @@ export default {
         pistas: { 'no-cumple-objetivo': 'Tu caballo de g5 puede saltar a comer en f7.' },
       },
     },
+    {
+      tipo: 'explicacion',
+      fen: 'r1bq1rk1/ppp1nppp/8/3n4/2BP4/1Q3N2/PP1N1PPP/R4RK1 w - - 4 12',
+      modo: 'suelta',
+      pasos: [
+        { di: 'Ya salió la apertura. ¿Y ahora qué? Estos son los planes del medio juego.', hacer: [] },
+        { di: 'Abierto el centro, las piezas salen rápido: busca la columna e y la diagonal hacia f7.', hacer: [{ limpiar: true }, { marcar: ['e1'], tipo: 'zona' }, { marcar: ['f7'], tipo: 'zona' }] },
+        { di: 'Si las negras no han enrocado, no cambies todo: ataca mientras su rey está en el centro.', hacer: [{ limpiar: true }, { marcar: ['e8'], tipo: 'zona' }] },
+        { di: 'Con un peón solo en d4, cuídalo con piezas y avánzalo cuando abra líneas.', hacer: [{ limpiar: true }, { flecha: ['d4', 'd5'] }] },
+        { di: 'Las negras quieren un caballo firme en d5 y cambiar piezas. Quítales esa casilla si puedes.', hacer: [{ limpiar: true }, { marcar: ['d5'], tipo: 'zona' }] },
+      ],
+    },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'a01-modelo',
+      titulo: 'Partida modelo: atacar al rey en el centro',
+      cabecera: 'Steinitz – Bardeleben, 1895 · Blancas',
+      lado: 'w',
+      intro: 'Steinitz lleva las blancas. Mira la gran idea de la Italiana: centro abierto, torre en la columna e y el rey negro sin poder enrocar.',
+      pasos: [
+        { san: 'e4 e5 Nf3 Nc6 Bc4 Bc5 c3 Nf6 d4 exd4 cxd4 Bb4+ Nc3 d5 exd5 Nxd5', di: 'Se abre el centro: c3 y d4 dan a las blancas un peón central, y las negras contestan con d5 para no quedar aplastadas.' },
+        { san: 'O-O Be6 Bg5 Be7 Bxd5 Bxd5 Nxd5 Qxd5 Bxe7 Nxe7 Re1 f6', di: 'Las blancas cambian piezas y ponen la torre en e1. El rey negro no ha enrocado y se queda en el centro: ese es el blanco.' },
+        { san: 'Qe2 Qd7 Rac1 c6 d5 cxd5 Nd4', di: 'Qe2 y Rc1 juntan más piezas. Con 17.d5 se regala un peón para abrir la casilla d4 a un caballo.' },
+        { san: 'Kf7 Ne6 Rhc8 Qg4', di: 'El caballo salta a e6 y la dama sale a g4. Todo apunta al rey negro y a g7.' },
+        { san: 'g6 Ng5+ Ke8 Rxe7+ Kf8 Rf7+ Kg8 Rg7+ Kh8 Rxh7+', di: 'La torre se mete en e7, f7, g7 y h7 dando jaque sin parar, y las negras no la pueden comer sin perder. ¡Una de las combinaciones más famosas!' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces la Italiana! Centro, piezas fuera y enroque.' },
   ],
 };

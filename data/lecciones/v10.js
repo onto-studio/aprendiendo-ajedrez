@@ -251,6 +251,23 @@ export default {
         },
       ],
     },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'v10-modelo',
+      titulo: 'Partida modelo: el contraataque en la columna c',
+      cabecera: 'Shirov – Karpov, 1994 · Negras',
+      lado: 'b',
+      intro: 'Karpov con las negras ante Shirov. En el Avance, c5 golpea el centro y las torres entran por la columna c.',
+      pasos: [
+        { san: 'e4 c6 d4 d5 e5 Bf5 Nf3 e6 Be2 c5 O-O Nc6 c3 cxd4 cxd4 Nge7 a3 Nc8', di: 'c5 ataca d4 y los caballos van a e7 y c8 para buscar buenas casillas.' },
+        { san: 'Nbd2 Be7 b3 a5 Bb2 N8a7 Re1 O-O Nf1 Rc8 Ng3 Bg6 Qd2 Qb6 Bd1 Rc7 h4 h6 Re2 Rfc8 Qf4 Nb8 Re3 Nb5', di: 'Las negras ponen torres en c y esperan. La posición no tiene grietas.' },
+        { san: 'Ne2 Nd7 Nh2 Rc6 Ng4 Qd8 Rh3 Qf8 a4 Na3 Bxa3 Bxa3', di: 'El caballo llega a a3 y el alfil negro entra por las casillas oscuras.' },
+        { san: 'Rg3 h5 Ne3 Bb2 Ra2 Bc1 Qg5 Qb4 Nf4 Bxe3 fxe3 Rc1', di: 'El alfil se cambia en e3 y la torre baja hasta c1.' },
+        { san: 'Nxg6 Rxd1+ Kh2 fxg6 Qxg6 Qe7 Rf2 Qxh4+ Rh3 Qxf2', di: 'La dama y el peón recogen el flanco del rey. Las negras tienen ventaja decisiva.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Dominas la Caro-Kann! Alfil fuera, estructura sólida y ...c5 en el momento justo.' },
   ],
 };

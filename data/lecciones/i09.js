@@ -264,6 +264,23 @@ export default {
         },
       ],
     },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'i09-modelo',
+      titulo: 'Partida modelo: el final del peón de más',
+      cabecera: 'Grischuk – Ivanchuk, 2011 · Blancas',
+      lado: 'w',
+      intro: 'Grischuk con las blancas en la Francesa del Avance. Cuando las negras rompen en e5, las blancas cambian piezas y usan sus torres.',
+      pasos: [
+        { san: 'e4 e6 d4 d5 e5 c5 c3 Nc6 Nf3 Bd7 Be2 Nge7 O-O Nf5 dxc5 Bxc5 Bd3 Nfe7 Nbd2 Ng6 Nb3 Bb6 Re1 Qb8 Qe2 Bc7 Bxg6', di: 'Las blancas cambian en c5 y en g6. Las negras tienen que abrir el juego.' },
+        { san: 'hxg6 h4 Rh5 Bg5 Nxe5 Nxe5 Bxe5 Qxe5 Qxe5 Rxe5 f6 Re3 fxg5 hxg5', di: 'Las blancas juegan h4 y Bg5, y las negras toman el peón de e5.' },
+        { san: 'Rxg5 Nc5 O-O-O Nxe6 Bxe6 Rxe6 d4 cxd4 Rxd4 Rae1 Rd7', di: 'El caballo entra en c5 y e6. Queda un final de torres.' },
+        { san: 'g3 a6 R1e2 Rf7 Rc2+ Kd7 Rb6 Kd8 Kg2 Ra5 a3 g5 Rd6+ Ke7 Rc7+ Kxd6', di: 'La torre blanca entra por c2 y b6 y da jaques. Sus torres activas ganan material.' },
+        { san: 'Rxf7 Rb5 b4 a5 bxa5 Ke6 Rxg7 Rxa5 Kh3 Kf6 Rxb7 Rxa3 Kg4 Ra4+ Kh5 g4 Rb6+ Kf5 Rb8', di: 'Las blancas cambian peones, recogen b7 y avanzan su rey. Los peones pasados ganan.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces la Francesa con blancas! Ahora sabes cuándo avanzar con e5 y cómo defender d4 en el Avance y en la Tarrasch.' },
   ],
 };

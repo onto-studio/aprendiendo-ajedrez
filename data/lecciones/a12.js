@@ -128,6 +128,36 @@ export default {
         pistas: { 'no-cumple-objetivo': 'Tu alfil de c1 va a b2, donde antes estaba tu peón.' },
       },
     },
+    {
+      tipo: 'explicacion',
+      fen: 'r2qk2r/1bp1ppb1/pn1p1npp/1p6/3PP1PP/2N1BP2/PPPQN3/2KR1B1R w kq - 3 11',
+      modo: 'suelta',
+      pasos: [
+        { di: 'Ya salió la apertura. ¿Y ahora qué? Estos son los planes del medio juego.', hacer: [] },
+        { di: 'Tu golpe es c5: ataca la base del centro blanco y abre tu alfil de g7.', hacer: [{ limpiar: true }, { flecha: ['c7', 'c5'] }] },
+        { di: 'El avance b5 y b4 echa al caballo de c3 y busca al rey enrocado largo.', hacer: [{ limpiar: true }, { flecha: ['b5', 'b4'] }] },
+        { di: 'Desarrolla antes de abrir: tu rey también debe estar a salvo.', hacer: [{ limpiar: true }, { marcar: ['g8'], tipo: 'zona' }] },
+        { di: 'Las blancas quieren h4 y h5 o e5 para atacar. Contesta en el centro.', hacer: [{ limpiar: true }, { marcar: ['d4'], tipo: 'zona' }] },
+      ],
+    },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'a12-modelo',
+      titulo: 'Partida modelo: romper el centro y cazar al rey',
+      cabecera: 'Hunt – Svidler, 2012 · Negras',
+      lado: 'b',
+      intro: 'Svidler lleva las negras. La Moderna deja que las blancas avancen; después golpea ese centro y abre líneas contra su rey.',
+      pasos: [
+        { san: 'e4 g6 d4 Bg7 Nc3 d6 Be3 a6 f4 b5 Bd3 Bb7 Nf3 Nd7 e5 Nh6 Qe2 c5', di: 'Las negras juegan a6, b5, Bb7 y Nh6. El caballo de h6 irá a f5 para presionar d4.' },
+        { san: 'dxc5 dxe5 fxe5 Qc7 e6 fxe6 O-O-O Nf5 Ne4 O-O', di: 'c5 y dxe5 rompen el centro. Las blancas responden e6, pero las negras ponen el caballo en f5 y enrocan.' },
+        { san: 'Kb1 Bd5 a3 Rab8 Bf2 b4 a4 b3 c4', di: 'El alfil va a d5 y b4-b3 abre el escudo del rey blanco, que se fue a b1.' },
+        { san: 'Bxe4 Qxe4 Nxc5 Bxc5 Qxc5 Qxe6+ Kh8 Rhe1 Rb6 Qd5 Qb4 Bxf5 Qxa4 Nd4 Rxf5 Qd8+ Rf8', di: 'Las negras se quedan con las columnas abiertas. La dama come en a4 y la torre en f5.' },
+        { san: 'Qxe7 Qa2+ Kc1 Qa1+ Kd2 Qxb2+ Ke3 Qf2+ Ke4 Rf4+ Kd5 Rxd4+ Rxd4 Qxd4#', di: 'El rey blanco sale a caminar entre jaques de dama y torres, hasta el mate.' },
+      ],
+      final: 'mate',
+    },
     { tipo: 'premio', texto: '¡Ya conoces la Moderna! Dos alfiles en los lados y mucha paciencia.' },
   ],
 };

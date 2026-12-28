@@ -287,6 +287,23 @@ export default {
         },
       ],
     },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'v03-modelo',
+      titulo: 'Partida modelo: el contraataque de la Sveshnikov',
+      cabecera: 'Shirov – Kasparov, 2002 · Negras',
+      lado: 'b',
+      intro: 'Kasparov con las negras ante Shirov. Peones dobles en f, pero columna g, centro y una torre muy activa.',
+      pasos: [
+        { san: 'e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 Nf6 Nc3 e5 Ndb5 d6 Bg5 a6 Na3 b5 Bxf6 gxf6 Nd5 f5 Bxb5', di: 'Las blancas entregan el alfil en b5 por dos peones.' },
+        { san: 'axb5 Nxb5 Ra4 b4 Qh4 O-O Rg8 f4 Kd8 c3 Ra6 a4 fxe4', di: 'El rey negro va a d8, la torre sube a a6 y se come el peón blanco en e4.' },
+        { san: 'f5 Bb7 Ra2 e3 Nxe3 Qe4 Re1', di: 'Las negras avanzan e3 y ponen la dama en e4. La iniciativa cambia de bando.' },
+        { san: 'Nxb4 cxb4 Bh6 Kh1 Bxe3 Qe2 Rc6', di: 'El caballo se entrega en b4 y el alfil entra por h6 y e3.' },
+        { san: 'a5 Qxb4 Nxd6 Rxd6 Qxe3 Qd4 Qc1 Qd5', di: 'La dama negra domina el centro y las blancas quedan sin ataque.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Conoces la Sveshnikov! Peón atrasado, piezas activas y mucho espacio.' },
   ],
 };

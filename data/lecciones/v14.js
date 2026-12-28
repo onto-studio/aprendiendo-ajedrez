@@ -463,6 +463,23 @@ export default {
         pistas: { 'pieza-no-corresponde': 'Usa el peón de b, el que está en la cuarta fila.', 'no-cumple-objetivo': 'El peón avanza una casilla.' },
       },
     },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'v14-modelo',
+      titulo: 'Partida modelo: el peón de e que decide',
+      cabecera: 'Mecking – Spassky, 1976 · Negras',
+      lado: 'b',
+      intro: 'Spassky con las negras ante Mecking. La Scheveningen con e5: golpear el centro y usar la columna c.',
+      pasos: [
+        { san: 'e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nf6 Nc3 d6 Be2 Be7 O-O O-O f4 Nc6 Be3 e5 Nb3 a5', di: 'Las negras ganan su parte del centro con e5 y aseguran b4 con a5.' },
+        { san: 'a4 Nb4 Kh1 Bd7 Bf3 Qc7 Rf2 Rfc8 Rd2 b6 Nc1 Bc6 N1e2 Qb7 Ng3 Bf8', di: 'La torre blanca se pasa a d2 y las negras ponen dama y alfil en la diagonal larga.' },
+        { san: 'Nd5 Bxd5 exd5 e4 Nxe4 Nxe4 Bxe4 Qe7', di: 'El peón de e4 se entrega para abrir líneas.' },
+        { san: 'Qf3 Re8 Rd4 f5 Bxf5 Qxe3 Be6+ Rxe6 dxe6 Qxf3 gxf3 Nxc2 Rad1 Nxd4 Rxd4 Rc8', di: 'Las blancas cambian en e6 y queda un final.' },
+        { san: 'b4 g6 Rd5 axb4 Rb5 Rc6 Rxb4 d5 Rb5 d4 Rd5 Rd6', di: 'Las torres negras y el peón d empujan hasta d4. Las negras ganan el final.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces la Scheveningen! Peones en d6 y e6, contragolpe en h5 contra Keres y ataque con ...b5 contra el Inglés.' },
   ],
 };

@@ -125,6 +125,35 @@ export default {
         pistas: { 'pieza-no-corresponde': 'Usa el alfil de casillas oscuras.', 'no-cumple-objetivo': 'El alfil sube en diagonal por el flanco de rey, hasta la quinta fila.' },
       },
     },
+    {
+      tipo: 'explicacion',
+      fen: 'r2qk2r/3bbppp/p1nppn2/1p4B1/4PP2/2N2N2/PPPQ2PP/2KR1B1R w kq - 0 11',
+      modo: 'suelta',
+      pasos: [
+        { di: 'Ya salió la apertura. ¿Y ahora qué? Estos son los planes del medio juego.', hacer: [] },
+        { di: 'Con enroques opuestos, gana quien ataque primero: peones de g y h hacia su rey.', hacer: [{ limpiar: true }, { flecha: ['g2', 'g4'] }, { flecha: ['h2', 'h4'] }] },
+        { di: 'La columna d es tuya: dobla torres ahí y vigila el peón de d6.', hacer: [{ limpiar: true }, { flecha: ['d1', 'd6'] }] },
+        { di: 'La casilla d5 es ideal para un caballo si las negras juegan e5.', hacer: [{ limpiar: true }, { marcar: ['d5'], tipo: 'zona' }] },
+        { di: 'Las negras atacan con b4 y la columna c. Ten a mano la jugada Kb1.', hacer: [{ limpiar: true }, { flecha: ['b5', 'b4'] }] },
+      ],
+    },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'a14-modelo',
+      titulo: 'Partida modelo: enroques opuestos y la columna d',
+      cabecera: 'Leko – Morozevich, 2007 · Blancas',
+      lado: 'w',
+      intro: 'Leko con las blancas contra la Siciliana. Rey a la izquierda, presión en la columna d y en las casillas blancas.',
+      pasos: [
+        { san: 'e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 Nc6 Bg5 e6 Qd2 a6 O-O-O Bd7 f3 Be7 Be3 h5 Kb1 Qc7', di: 'Las blancas enrocan largo, ponen f3 y el rey en b1. Primero seguridad, después el juego.' },
+        { san: 'Nxc6 bxc6 Bf4 e5 Bg5 Be6 Bxf6 gxf6 f4 a5 f5 Bd7 a4', di: 'El caballo se cambia en c6, el alfil se come el caballo de f6 y f4-f5 encierra las piezas negras.' },
+        { san: 'Rb8 Bc4 Rb4 Bb3 Qb6 Rhe1 Rd4 Qe2 Rxd1+ Rxd1 Qc5 Rd3', di: 'Bc4 y Bb3 dominan la diagonal. Las torres se colocan y se cambian por la columna d.' },
+        { san: 'h4 Rh3 Bd8 Ka2 Kf8 Qe1 Be8 Rxh4', di: 'La torre pasa a h3 y gana el peón de h4. Las negras no pueden defender todo.' },
+        { san: 'Rxh4 Qxh4 Qg1 Qh8+ Ke7 h4 d5 exd5 Qxg2 h5', di: 'La dama entra en h8 y el peón h corre hacia coronar. Ese peón pasado decide.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces la idea de la Siciliana! Las negras cambian un peón del borde por uno central, y tú sacas piezas y enrocas largo.' },
   ],
 };

@@ -357,6 +357,23 @@ export default {
         },
       ],
     },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'v01-modelo',
+      titulo: 'Partida modelo: el ataque Marshall en acción',
+      cabecera: 'Shirov – Aronian, 2009 · Negras',
+      lado: 'b',
+      intro: 'Aronian con las negras ante Shirov. Un peón menos a cambio de dama en h3, torres en e8 y alfiles apuntando.',
+      pasos: [
+        { san: 'e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 O-O c3 d5 exd5 Nxd5 Nxe5 Nxe5 Rxe5 c6', di: 'Las negras entregan el peón y juegan c6. La torre blanca queda lejos de casa.' },
+        { san: 'd4 Bd6 Re1 Qh4 g3 Qh3 Be3 Bg4', di: 'Qh4-h3 y Bg4: la dama negra se mete en el flanco del rey.' },
+        { san: 'Qd3 Rae8 Nd2 Qh5 a4 Re6 axb5 axb5 Nf1', di: 'La torre sube a e6 y las blancas devuelven las piezas a defender.' },
+        { san: 'Bf5 Qd2 Bh3 Bd1 Qg6 Bf3 Qf5 Bh1 Rfe8', di: 'El alfil va a h3 y la dama a f5. Las torres se doblan en la columna e.' },
+        { san: 'Re2 h5 Qc2 Qg4 Ree1 h4 Qd1 Qf5 Qf3 Qg6', di: 'h5-h4 abre al rey blanco. La presión es demasiado grande y las blancas no aguantan.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces el gambito Marshall! Un peón a cambio de iniciativa: apréndelo bien antes de jugarlo.' },
   ],
 };

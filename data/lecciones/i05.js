@@ -366,6 +366,23 @@ export default {
         },
       ],
     },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'i05-modelo',
+      titulo: 'Partida modelo: el peón aislado y el avance central',
+      cabecera: 'Adams – Tiviakov, 1994 · Blancas',
+      lado: 'w',
+      intro: 'Adams con las blancas en la Alapin. Con el peón de d4 aislado se ataca con piezas activas y se avanza en el momento justo.',
+      pasos: [
+        { san: 'e4 c5 c3 d5 exd5 Qxd5 d4 Nf6 Nf3 Nc6 Be3 cxd4 cxd4 e6 Nc3 Qd6 a3 Be7 Bd3 O-O O-O', di: 'Queda el peón blanco solo en d4. A cambio, las blancas desarrollan rápido y enrocan.' },
+        { san: 'b6 Qe2 Bb7 Rad1 Rad8 Bg5 g6 Bc4 Rfe8 Rfe1 Nd5 Bxd5 exd5', di: 'El caballo negro llega a d5 y se cambia por el alfil. Quedan los peones de d4 y d5 frente a frente.' },
+        { san: 'Qd2 f6 Bf4 Qd7 b4 g5 Bg3 Bf8 h4 h6 hxg5 hxg5 Rxe8 Rxe8 Qa2', di: 'h4 y la columna e: las blancas abren el flanco del rey y cambian torres.' },
+        { san: 'Ne7 Ne4 Bg7 Nd6 Rd8 Rc1 Bc6 Qe2 Ba8 Qd3 Bf8 b5 Bh6 Re1 Rf8 Nh2 Bg7 Nf1 f5 Be5 Ng6 Ng3 Bxe5 dxe5', di: 'El caballo entra en d6 y las blancas empujan b5. El alfil se cambia y el peón llega a e5.' },
+        { san: 'Nh4 Ndxf5 Nxf5 e6 Qh7 Nxf5 Bb7 e7 Re8 Re6 Bc8 Qxd5', di: 'Nxf5 y e6-e7: el peón corre hasta casi coronar. Las negras no pueden detenerlo.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya sabes esquivar la Siciliana abierta con Alapin y Rossolimo!' },
   ],
 };

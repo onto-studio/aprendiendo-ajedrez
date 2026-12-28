@@ -399,6 +399,23 @@ export default {
         },
       ],
     },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'i18-modelo',
+      titulo: 'Partida modelo: el centro con e4 y el juego en b5',
+      cabecera: 'Nakamura – Lie, 2009 · Blancas',
+      lado: 'w',
+      intro: 'Nakamura con las blancas en la Trompowsky. Primero el centro con d5 y e4, después se entra por el flanco de dama.',
+      pasos: [
+        { san: 'd4 Nf6 Bg5 Ne4 Bf4 c5 f3 Qa5+ c3 Nf6 d5 Qb6 Bc1 g6 e4 d6 c4 e6', di: 'Las blancas retroceden el alfil, ponen d5 y e4. La dama negra pierde tiempo.' },
+        { san: 'Ne2 exd5 cxd5 Bg7 Nec3 O-O Be2 a6 a4 Nbd7 Na3 Qd8 O-O Rb8 Be3 Ne8 Qd2 Nc7', di: 'Las piezas se reagrupan: Nec3, a4 y Na3. Las blancas tienen más espacio.' },
+        { san: 'Rab1 Qe7 b4 Re8 Bf2 b6 Nc4 b5 axb5 axb5 Na5', di: 'b4 rompe el flanco de dama. El caballo va a c4 y a5.' },
+        { san: 'Qf6 Rfc1 Ra8 Nxb5 Nxb5 Bxb5 cxb4 Qxb4 Rd8 Nc6 Rf8 Bd4', di: 'Los caballos entran en b5 y c6. Caen los peones negros.' },
+        { san: 'Qg5 Bxg7 Kxg7 Qxd6 Ra2 Qg3 Qe3+ Kh1 Nf6 Re1 Qd2 Re2', di: 'Se gana el peón de d6 y la torre defiende la segunda fila. Las blancas quedan ganadas.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces la Trompowsky y la Torre! El alfil a g5, un centro sólido y el golpe e4 cuando llegue el momento.' },
   ],
 };

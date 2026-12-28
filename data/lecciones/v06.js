@@ -290,6 +290,23 @@ export default {
         pistas: { 'no-cumple-objetivo': 'Un paso del peón de e golpea el centro del rival.' },
       },
     },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'v06-modelo',
+      titulo: 'Partida modelo: los peones colgantes',
+      cabecera: 'Timman – Short, 1993 · Negras',
+      lado: 'b',
+      intro: 'Short con las negras ante Timman. Los peones de c5 y d5 dan espacio y terminan ganando la lucha.',
+      pasos: [
+        { san: 'd4 d5 c4 e6 Nc3 Nf6 Bg5 Be7 e3 O-O Nf3 h6 Bh4 b6 Be2 Bb7 Bxf6 Bxf6 cxd5 exd5 O-O c6 b4 Re8 Qb3', di: 'Las negras cambian en d5 con peones en d5 y c6. El alfil de f6 es fuerte.' },
+        { san: 'a5 b5 c5 dxc5 bxc5 Rac1', di: 'a5 y c5 crean los peones colgantes, que se mueven juntos.' },
+        { san: 'Bxc3 Qxc3 Nd7 Rfd1 Qb6 Bf1 Rac8 h3 Nf6 Nd2 c4 a4 Re6', di: 'c4 gana espacio en el flanco de dama y la torre sube a e6.' },
+        { san: 'Rc2 Rce8 Nf3 Ne4 Qa1 Rf6 Rd4 Rxf3 gxf3 Qg6+ Bg2 Ng5 Rc1 Nxf3+ Kf1 Nh2+ Kg1 Nf3+ Kf1', di: 'La torre se entrega en f3 para romper el rey y se recupera material.' },
+        { san: 'Nxd4 Qxd4 Qf5 Kg1 Re5 Qa7 Qc8 Kf1 Rg5 Qd4 Qf5 f4 Rg6 Kf2 Kh7 Rd1 Qc2+ Rd2 Qxa4 b6 Qb4 Rb2 Qe7 Ra2 Qh4+', di: 'El rey blanco está expuesto y la dama negra gana peones con jaques.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces el Gambito de Dama a fondo! Simplificas con cambios, sabes jugar con peones avanzados en el centro y rompes con c5 o e5.' },
   ],
 };

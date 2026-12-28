@@ -367,6 +367,35 @@ export default {
         pistas: { 'no-cumple-objetivo': 'Tu caballo de e5 puede comer un peón y atacar la torre y el alfil.' },
       },
     },
+    {
+      tipo: 'explicacion',
+      fen: 'r1bq1rk1/pp3ppp/2nb1n2/1B6/3P1p2/5N2/PPP3PP/RNBQ1RK1 w - - 3 9',
+      modo: 'suelta',
+      pasos: [
+        { di: 'Ya salió la apertura. ¿Y ahora qué? Estos son los planes del medio juego.', hacer: [] },
+        { di: 'Si aceptas el gambito, no te aferres al peón de f4: desarrolla y ataca el centro con d5.', hacer: [{ limpiar: true }, { flecha: ['d5', 'e4'] }] },
+        { di: 'Tu alfil en d6 y tu torre en la columna e apuntan al rey blanco.', hacer: [{ limpiar: true }, { flecha: ['d6', 'h2'] }, { marcar: ['e8'], tipo: 'zona' }] },
+        { di: 'Las blancas quieren recuperar f4 y abrir la columna f: vigila tu casilla f7.', hacer: [{ limpiar: true }, { marcar: ['f7'], tipo: 'zona' }] },
+        { di: 'Cambia piezas cuando las blancas se apuren: un peón de más pesa en el final.', hacer: [{ limpiar: true }, { marcar: ['f4'], tipo: 'zona' }] },
+      ],
+    },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'a04-modelo',
+      titulo: 'Partida modelo: desarrollo y centro contra el peón de más',
+      cabecera: 'Tarrasch – Rubinstein, 1923 · Negras',
+      lado: 'b',
+      intro: 'Rubinstein lleva las negras ante Tarrasch. Mira cómo las negras cambian a tiempo, atacan el centro con d5 y aprovechan cada debilidad.',
+      pasos: [
+        { san: 'e4 e5 Nf3 Nc6 Nc3 Nf6 Bb5 Bb4 O-O O-O d3 d6 Bg5 Bxc3 bxc3 Qe7 Re1 Nd8', di: 'Todo es simétrico hasta que las negras cambian en c3 y llevan el caballo a d8, camino de e6.' },
+        { san: 'd4 Bg4 h3 Bh5 g4 Bg6 d5 c6 Bc4 Rc8 dxc6 bxc6 Bd3 Ne6', di: 'Las blancas avanzan g4 y d5. Las negras responden con c6 y deshacen el centro, abriendo columnas.' },
+        { san: 'Bc1 Nc5 Nd2 h5 Ba3 Ne6 Nc4 c5 Bc1 hxg4 hxg4 Nh7 Kg2 Nhg5 f3 Rcd8 Nb2 d5', di: 'El peón h5 rompe el flanco del rey que las blancas adelantaron. Los caballos se instalan cerca del rey blanco.' },
+        { san: 'exd5 Rxd5 c4 Rd4 Be3 Rd6 Qe2 e4 fxe4 Nxe4', di: 'd5 y e4: las negras se quedan con el centro. Los peones blancos avanzados ya no protegen nada.' },
+        { san: 'Qf3 N4g5 Qg3 Qb7+ Kf1 Rb6 Na4 Bxd3+ cxd3 f5 Bxg5 fxg4+ Kg1 Nxg5 Nxb6 Nf3+ Kf2 Nxe1+', di: 'Jaques de dama, un alfil que se cambia y caballos en f3 y e1. El rey blanco no aguanta.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya tienes una respuesta clara para cada idea de las blancas después de 1.e4 e5!' },
   ],
 };

@@ -291,6 +291,23 @@ export default {
         },
       ],
     },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'i14-modelo',
+      titulo: 'Partida modelo: el rey en el centro y la columna b',
+      cabecera: 'Kasparov – Lautier, 1995 · Negras',
+      lado: 'b',
+      intro: 'Lautier con las negras ante Kasparov. En la Taimanov, cuando las blancas sacrifican una pieza, las negras defienden y devuelven el golpe.',
+      pasos: [
+        { san: 'e4 c5 Nf3 e6 d4 cxd4 Nxd4 Nc6 Nc3 Qc7 Be3 a6 Bd3 Nf6 O-O Ne5 h3 Bc5 Kh1 d6 f4 Ned7 a3 b5 Bxb5', di: 'Las negras preparan b5. Las blancas sacrifican un alfil para abrir el flanco de dama.' },
+        { san: 'axb5 Ndxb5 Qb6 Bxc5 dxc5 Nd6+ Ke7 Nxc8+ Rhxc8 e5 Ne8', di: 'El rey negro va a e7 y las torres se conectan. El caballo vuelve a e8 para defender.' },
+        { san: 'Qh5 h6 Rae1 f5 Rf3 c4 g4 fxg4 Qxg4 Ra5', di: 'Las negras cambian peones y la torre pasa a a5, desde donde defiende la quinta fila.' },
+        { san: 'Ne4 Qc6 Nd6 Nxd6 exd6+ Kf8', di: 'Los caballos se cambian y el rey negro sube a f8, más seguro.' },
+        { san: 'Rg1 g5 Rg3 Rf5 Qh5 Nf6 Qxh6+ Kf7 Kg1 Rg8', di: 'g5 y Rf5 frenan el ataque. La pieza de más de las negras decide.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces la Taimanov y la Kan! Dos Sicilianas flexibles: caballo y dama en la Taimanov, peón en a6 y alfil en a7 en la Kan.' },
   ],
 };

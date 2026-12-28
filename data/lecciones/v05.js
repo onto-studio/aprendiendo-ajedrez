@@ -292,6 +292,23 @@ export default {
         pistas: { 'no-cumple-objetivo': 'Tu dama recupera la pieza capturando en la casilla del alfil.' },
       },
     },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'v05-modelo',
+      titulo: 'Partida modelo: el ataque brillante de Anand',
+      cabecera: 'Aronian – Anand, 2013 · Negras',
+      lado: 'b',
+      intro: 'Anand con las negras ante Aronian, 2013. En la Meran, los alfiles negros atacan al rey blanco desde lejos.',
+      pasos: [
+        { san: 'd4 d5 c4 c6 Nf3 Nf6 Nc3 e6 e3 Nbd7 Bd3 dxc4 Bxc4 b5 Bd3', di: 'Las negras toman en c4 y juegan b5 para sacar al alfil de c4.' },
+        { san: 'Bd6 O-O O-O Qc2 Bb7 a3 Rc8 Ng5', di: 'Alfil a d6, Bb7 y enroque. La diagonal larga apunta a g2.' },
+        { san: 'c5 Nxh7 Ng4 f4', di: 'c5 golpea el centro y Ng4 ataca: las negras dejan comer h7.' },
+        { san: 'cxd4 exd4 Bc5 Be2 Nde5 Bxg4 Bxd4+', di: 'El alfil se entrega en d4 con jaque y el caballo negro llega a g4.' },
+        { san: 'Kh1 Nxg4 Nxf8 f5 Ng6 Qf6 h3 Qxg6 Qe2 Qh5 Qd3 Be3', di: 'La dama entra en h5 y el alfil en e3. El mate es inevitable.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces la Semieslava! Sabes el plan del Meran con c5, la defensa precisa de la Botvinnik y la solidez de la Moscú.' },
   ],
 };

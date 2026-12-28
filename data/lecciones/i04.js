@@ -266,6 +266,23 @@ export default {
         },
       ],
     },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'i04-modelo',
+      titulo: 'Partida modelo: la columna c y el caballo en c4',
+      cabecera: 'Anand – Kasparov, 1995 · Negras',
+      lado: 'b',
+      intro: 'Kasparov con las negras ante Anand, campeonato del mundo de 1995. Es el plan del Dragón: torre en c, caballo en c4 y peones contra el rey blanco.',
+      pasos: [
+        { san: 'e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 g6 Be3 Bg7 f3 O-O Qd2 Nc6 Bc4 Bd7 O-O-O Ne5 Bb3 Rc8 h4 h5 Kb1', di: 'Las blancas enrocan largo y las negras ponen la torre en c8 y el caballo en e5.' },
+        { san: 'Nc4 Bxc4 Rxc4 Nde2', di: 'El caballo llega a c4 y se cambia: la torre negra queda activa en la cuarta fila.' },
+        { san: 'b5 Bh6 Qa5 Bxg7 Kxg7 Nf4 Rfc8 Ncd5 Qxd2 Rxd2 Nxd5 Nxd5 Kf8', di: 'Las negras atacan con b5 y Qa5, y cambian las damas cuando les conviene.' },
+        { san: 'Re1 Rb8 b3 Rc5 Nf4 Rbc8 Kb2 a5 a3 Kg7 Nd5 Be6', di: 'En el final, las torres negras dominan la columna c y el alfil protege al rey.' },
+        { san: 'b4 axb4 axb4 Rc4 Nb6 Rxb4+ Ka3 Rxc2', di: 'El peón b y la torre en b4 rompen la defensa. El rey blanco queda atrapado.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya dominas el Dragón! Alfil en g7, torre en c8 y a contraatacar.' },
   ],
 };

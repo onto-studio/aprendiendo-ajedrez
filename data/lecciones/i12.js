@@ -368,6 +368,23 @@ export default {
         },
       ],
     },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'i12-modelo',
+      titulo: 'Partida modelo: romper el centro contra el ataque',
+      cabecera: 'Fischer – Korchnoi, 1962 · Negras',
+      lado: 'b',
+      intro: 'Korchnoi con las negras ante Fischer, 1962. La Pirc golpea con c5 y aprovecha que las blancas avanzaron demasiado.',
+      pasos: [
+        { san: 'e4 d6 d4 Nf6 Nc3 g6 f4 Bg7 Nf3 O-O Be2 c5 dxc5 Qa5 O-O Qxc5+', di: 'c5 ataca el centro y la dama sale a a5. Las negras recuperan el peón en c5.' },
+        { san: 'Kh1 Nc6 Nd2 a5 Nb3 Qb6 a4 Nb4', di: 'El caballo va a b4 y el peón a5 lo sostiene, mirando c2.' },
+        { san: 'g4 Bxg4 Bxg4 Nxg4 Qxg4 Nxc2 Nb5', di: 'g4 debilita al rey blanco. Las negras cambian piezas y el caballo come en c2.' },
+        { san: 'Nxa1 Nxa1 Qc6 f5 Qc4 Qf3 Qxa4 Nc7 Qxa1 Nd5 Rae8 Bg5 Qxb2', di: 'La dama negra recoge a4 y a1. Las negras ganan mucho material.' },
+        { san: 'Bxe7 Be5 Rf2 Qc1+ Rf1 Qh6 h3 gxf5 Bxf8 Rxf8 Ne7+ Kh8 Nxf5 Qe6 Rg1 a4 Rg4 Qb3 Qf1 a3 Rg3 Qxg3', di: 'Fischer busca jaques, pero las negras defienden y llegan con mucho material de más.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces la Pirc y la Alekhine! Sabes dejar que las blancas avancen y atacar su centro con calma.' },
   ],
 };

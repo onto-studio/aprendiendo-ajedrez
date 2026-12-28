@@ -117,6 +117,35 @@ export default {
         pistas: { 'no-cumple-objetivo': 'Tu alfil de d3 puede comer en c4 por la diagonal.' },
       },
     },
+    {
+      tipo: 'explicacion',
+      fen: 'r1b2rk1/pp1nqppp/2p1p3/3n4/2BP4/2N1PN2/PP3PPP/2RQK2R w K - 0 11',
+      modo: 'suelta',
+      pasos: [
+        { di: 'Ya salió la apertura. ¿Y ahora qué? Estos son los planes del medio juego.', hacer: [] },
+        { di: 'Tu plan clásico: avanzar b4 y b5 para debilitar los peones negros del flanco de dama.', hacer: [{ limpiar: true }, { flecha: ['b2', 'b4'] }] },
+        { di: 'Las torres van a la columna c y a la b: por ahí se entra a la posición negra.', hacer: [{ limpiar: true }, { marcar: ['c1'], tipo: 'zona' }, { marcar: ['b1'], tipo: 'zona' }] },
+        { di: 'Otra idea es preparar e4 para ganar más centro.', hacer: [{ limpiar: true }, { flecha: ['e3', 'e4'] }] },
+        { di: 'Las negras buscan liberarse con c5 o e5. Antes de que lleguen, coloca bien tus piezas.', hacer: [{ limpiar: true }, { flecha: ['c6', 'c5'] }, { flecha: ['e6', 'e5'] }] },
+      ],
+    },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'a05-modelo',
+      titulo: 'Partida modelo: la presión en el centro y la columna c',
+      cabecera: 'Karpov – Short, 1992 · Blancas',
+      lado: 'w',
+      intro: 'Karpov con las blancas. Verás la idea del Gambito de Dama: cambiar en d5, atacar los peones centrales con b4 y entrar por las columnas abiertas.',
+      pasos: [
+        { san: 'd4 d5 c4 e6 Nc3 Nf6 Bg5 Be7 e3 O-O Nf3 h6 Bh4 b6 Be2 Bb7 Bxf6 Bxf6 cxd5', di: 'Las blancas cambian alfil por caballo en f6 y luego cxd5. El peón negro queda en d5 como blanco.' },
+        { san: 'exd5 b4 c5 bxc5 bxc5 Rb1 Qa5 Qd2 cxd4 Nxd4 Bxd4 exd4', di: 'b4 obliga a las negras a decidir en el centro. Quedan peones en d4 y d5 frente a frente, y las blancas aprovechan la columna b.' },
+        { san: 'Ba6 Nb5 Qd8 O-O Nc6 Rfd1 Qf6 Bf1 Rab8 a4 Rfc8 Rb3 Bxb5 axb5', di: 'El caballo va a b5 y se cambia por el alfil. El peón en b5 gana espacio en el flanco de dama.' },
+        { san: 'Nd8 Qa2 Rc7 Ra3 Qf5 Re3 Ne6 Re5 Qg4 Be2 Qg6 g3 Rbc8 Bh5 Qf6 Qxd5', di: 'La torre presiona por e5 y la dama se come el peón de d5. Las blancas ya tienen un peón de más.' },
+        { san: 'g6 Be2 Rc3 h4 Ra3 Qe4 Rcc3 Kg2 Kg7 d5 Nc5 Qd4 Rc2 Re8 Raa2 Rg8+ Kxg8 Qxf6 Rxe2 Ra1 Ne4 Rxa2 Rxa2 Qd4 Rxf2+ Kg1 Re2 d6', di: 'Con Rg8+ se desvía el rey y cae el alfil de f6. Luego el peón d avanza hasta d6 y decide.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces el Gambito de Dama! Presiona d5, saca tus piezas y recupera el peón.' },
   ],
 };

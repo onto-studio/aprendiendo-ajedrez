@@ -248,6 +248,23 @@ export default {
         },
       ],
     },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'i11-modelo',
+      titulo: 'Partida modelo: atacar por la columna f',
+      cabecera: 'Turner – Agdestein, 2008 · Negras',
+      lado: 'b',
+      intro: 'Agdestein con las negras en la Holandesa. El plan: peón f4, caballo a g4 y entrar por las casillas oscuras.',
+      pasos: [
+        { san: 'd4 f5 g3 Nf6 Bg2 e6 Nf3 d5 O-O Bd6 c4 c6 b3 Qe7 Bb2 b6 Qc1 Bb7 Ba3 Nbd7 Bxd6 Qxd6', di: 'Las negras ponen e6, d5 y Bd6, y cambian el alfil que más molestaba.' },
+        { san: 'Qa3 c5 cxd5 exd5 Nc3 O-O Rac1 f4 Rfd1 a6 dxc5', di: 'c5 y O-O: las negras toman el centro y preparan f4.' },
+        { san: 'bxc5 Ng5 fxg3 hxg3 Ng4 Nf3', di: 'fxg3 abre la columna f y el caballo salta a g4.' },
+        { san: 'Rae8 Rd4 Nxf2 Kxf2 Qe7 Rdd1 d4 Kg1', di: 'Las negras sacrifican en f2 y avanzan el peón a d4, abriendo líneas contra el rey.' },
+        { san: 'Qe3+ Kh2 Nf6 Qxc5 Ng4+ Kh3 Nf2+ Kh2 Ng4+ Kh3 Nf2+ Kh2 Nxd1 Nxd1 Qh6+ Kg1 Rc8 Ng5 Rxc5 Rxc5 Qd6 Ne6 Bxg2', di: 'El caballo y la dama dan jaques, ganan una torre y queda un ataque imparable.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces la Holandesa! Sabes controlar e4 con f5 y jugar tanto el Leningrado como el muro de piedra.' },
   ],
 };

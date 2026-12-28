@@ -370,6 +370,23 @@ export default {
         pistas: { 'no-cumple-objetivo': 'El alfil recorre la diagonal larga hasta el final.' },
       },
     },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'v13-modelo',
+      titulo: 'Partida modelo: la India de Rey de Fischer',
+      cabecera: 'Taimanov – Fischer, 1971 · Negras',
+      lado: 'b',
+      intro: 'Fischer con las negras ante Taimanov, 1971. Las negras juegan f5, ganan espacio y contraatacan.',
+      pasos: [
+        { san: 'd4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5 O-O Nc6 d5 Ne7 Bd2 Ne8 Rc1 f5', di: 'El centro se cierra con d5. Las negras llevan el caballo a e8 y juegan f5.' },
+        { san: 'exf5 gxf5 Ng5 h6 Ne6 Bxe6 dxe6 Qc8 Qb3 c6 Bh5 Qxe6', di: 'exf5 y gxf5 abren la columna g. El peón de e6 se captura con la dama.' },
+        { san: 'Qxb7 Nf6 Be2 Rfb8 Qa6 Rxb2 Rfd1 e4 Qa3 Rb7 Bf4 d5', di: 'La torre entra en b2 y los peones e4 y d5 dan espacio.' },
+        { san: 'cxd5 cxd5 Nb5 Ng6 Nd4 Qd7 Qe3 Kh7 h3 Rf8 Ba6 Rb6 Rc7 Qa4 Rxg7+ Kxg7 Bxh6+ Kf7 Be2 Rfb8', di: 'Las blancas sacrifican en g7 y h6. Las negras defienden con calma.' },
+        { san: 'Nxf5 Rb1 Rxb1 Rxb1+ Kh2 Qd7 Nd4 Qd6+ g3 Qb4 Nc6 Qb6 Nxa7 Qxe3 Bxe3 Re1', di: 'Las torres y la dama negras entran en la primera fila y ganan.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces la India de Rey a fondo! Sabes atacar con f5 en la Clásica, contraatacar con b5 en la Sämisch y romper los Cuatro Peones con c5 y e6.' },
   ],
 };

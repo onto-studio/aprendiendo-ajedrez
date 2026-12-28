@@ -324,6 +324,23 @@ export default {
         pistas: { 'pieza-no-corresponde': 'Usa el peón de a, el que está en a4.', 'no-cumple-objetivo': 'El peón avanza una casilla y ataca al caballo vecino.' },
       },
     },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'v11-modelo',
+      titulo: 'Partida modelo: el golpe d5 en la Zaitsev',
+      cabecera: 'Timman – Karpov, 1990 · Negras',
+      lado: 'b',
+      intro: 'Karpov con las negras ante Timman, 1990. Cuando las negras logran d5, sus piezas salen con fuerza.',
+      pasos: [
+        { san: 'e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 d6 c3 O-O h3 Bb7 d4 Re8 Nbd2 Bf8 a4 h6 Bc2 exd4 cxd4 Nb4 Bb1 bxa4 Rxa4 a5 Ra3 Ra6', di: 'Las negras cambian en d4, juegan Nb4 y a5 para mover la torre a la sexta.' },
+        { san: 'Nh4 Nxe4 Nxe4 Bxe4 Bxe4 d5 Rae3 Rae6', di: 'Nxe4 y d5: las negras ganan el centro.' },
+        { san: 'Bg6 Qxh4 Rxe6 Rxe6 Rxe6 fxe6', di: 'Las blancas entran en g6 y se cambian las torres. Las negras quedan con piezas y peones activos.' },
+        { san: 'Be3 Qf6 Qg4 Bd6 h4 Nc6 Be8 Ne7 Bd7 Nf5 h5', di: 'El caballo va a f5 y el rey a f7. Las negras se ordenan con calma.' },
+        { san: 'Kf7 Bc8 Ke7 b3 c5 Qe2 cxd4 Bd2 d3 Qd1 Qh4 g3 Nxg3', di: 'c5 y el peón d avanzan. El caballo remata en g3.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces la Breyer y la Chigorin! Dos caminos para defender la Ruy López: serena con el caballo en b8, o combativa con el caballo en a5.' },
   ],
 };

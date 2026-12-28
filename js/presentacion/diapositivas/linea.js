@@ -148,7 +148,7 @@ export function crearLinea(slide, ctx) {
   }
 
   const enCurso = () => !!sesion && !sesion.terminada;
-  const ofrecerAyuda = () => ctx.avatar.decir(enCurso() ? T.ayudaOfrecida : T.empezarMemoria(lado), {
+  const ofrecerAyuda = () => ctx.avatar.decir(enCurso() ? T.ayudaOfrecida : slide.modelo ? (slide.intro ?? slide.titulo) : T.empezarMemoria(lado), {
     estado: 'atento',
     acciones: enCurso() ? [
       { texto: T.pista, icono: 'pista', onClick: () => sesion.pedirPista() },
@@ -179,7 +179,7 @@ export function crearLinea(slide, ctx) {
         boton(T.volverAVer, 'salir', salirDeMemoria)].filter(Boolean)); // replaceChildren escribiria "null" como texto
     } else {
       barra.replaceChildren(...[
-        boton(T.deMemoria, 'memoria', empezarMemoria, { principal: true }),
+        slide.modelo ? null : boton(T.deMemoria, 'memoria', empezarMemoria, { principal: true }),
         boton(T.voltear, 'voltear', voltear),
         previa ? estrellas(previa) : null].filter(Boolean));
     }

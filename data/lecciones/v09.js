@@ -274,6 +274,23 @@ export default {
         },
       ],
     },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'v09-modelo',
+      titulo: 'Partida modelo: el Gambito Evans',
+      cabecera: 'Nakamura – Hess, 2012 · Blancas',
+      lado: 'w',
+      intro: 'Nakamura con las blancas. Con el peón de b entregado se gana tiempo y se abre el centro.',
+      pasos: [
+        { san: 'e4 e5 Nf3 Nc6 Bc4 Bc5 b4 Bxb4 c3 Bd6 d4 Qe7 O-O Nf6 Nbd2 O-O', di: 'b4 echa al alfil negro y c3-d4 construyen el centro. Las negras retroceden a d6.' },
+        { san: 'Re1 Ba3 Nxe5 Nxe5 dxe5 Ne8 f4 Bxc1 Rxc1', di: 'Las blancas comen en e5, avanzan f4 y cambian piezas: su centro manda.' },
+        { san: 'd6 exd6 cxd6 Nf3 Bg4 h3 Rc8 Bb3 Bxf3 Qxf3 Rc5 Re3 Nc7 e5 dxe5 Qxb7 a5 Qe4 Ne6 fxe5 Re8', di: 'El peón de e5 gana espacio. La dama entra en b7.' },
+        { san: 'Rd1 Qc7 Rdd3 h6 Bd5 Qb6 c4 Qb1+ Kh2 Qxa2', di: 'Bd5 y c4 presionan. La dama negra se va lejos, a comer en a2.' },
+        { san: 'Bxe6 fxe6 Rd7 Kh8 Rxg7 Kxg7 Rg3+ Kf8 Qh7', di: 'Alfil en e6, torre en d7 y en g7: la dama llega a h7 y es mate.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya entiendes la Italiana y el Evans! Centro, ataque rápido y planes claros.' },
   ],
 };

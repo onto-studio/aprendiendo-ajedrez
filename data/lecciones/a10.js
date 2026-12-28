@@ -119,6 +119,35 @@ export default {
         },
       },
     },
+    {
+      tipo: 'explicacion',
+      fen: 'r2q1rk1/pp1n1ppp/2p1pnb1/8/PbBPP3/2N2N2/1P2QPPP/R1B2RK1 w - - 1 11',
+      modo: 'suelta',
+      pasos: [
+        { di: 'Ya salió la apertura. ¿Y ahora qué? Estos son los planes del medio juego.', hacer: [] },
+        { di: 'Tu alfil ya salió antes de e6: no queda encerrado. Úsalo para mirar e4.', hacer: [{ limpiar: true }, { flecha: ['g6', 'e4'] }] },
+        { di: 'Los golpes de la Eslava son c5 y e5: elige uno cuando estés desarrollado.', hacer: [{ limpiar: true }, { flecha: ['c6', 'c5'] }, { flecha: ['e6', 'e5'] }] },
+        { di: 'El caballo de b6 o d7 vigila las casillas e5 y c5.', hacer: [{ limpiar: true }, { flecha: ['d7', 'e5'] }] },
+        { di: 'Las blancas quieren e4, con un centro fuerte. No lo dejes avanzar sin presionarlo.', hacer: [{ limpiar: true }, { flecha: ['e4', 'e5'] }] },
+      ],
+    },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'a10-modelo',
+      titulo: 'Partida modelo: contragolpe contra el centro',
+      cabecera: 'Euwe – Alekhine, 1937 · Negras',
+      lado: 'b',
+      intro: 'Alekhine lleva las negras ante Euwe. Cuando las blancas levantan un centro grande con e4 y f4, la respuesta es golpearlo con las piezas.',
+      pasos: [
+        { san: 'd4 d5 c4 c6 Nf3 Nf6 Nc3 dxc4 a4 Bf5 e3 e6 Bxc4 Nbd7 O-O Bd6 Qe2 Ne4 Nxe4 Bxe4 Nd2 Bg6', di: 'Las negras toman en c4, sacan el alfil a f5 y cambian un par de caballos. Menos piezas, menos apuro.' },
+        { san: 'e4 Bc7 Bb3 O-O f4 Nf6 Bc2 Qxd4+', di: 'Las blancas avanzan e4 y f4. Las negras esperan el momento y se comen el peón de d4.' },
+        { san: 'Kh1 Qb4 g4 Rad8 f5 exf5 exf5 Rfe8 Qg2 Qxg4', di: 'El centro blanco se adelantó demasiado: la dama negra come en g4 y las negras suman peones.' },
+        { san: 'fxg6 hxg6 Bd1 Qxg2+ Kxg2 Rd4 Nf3 Rg4+ Kh3 Rd8 Bg5 Rb4 Bd2', di: 'Se cambian las damas. Las negras quedan con peones de más y piezas muy activas.' },
+        { san: 'Re4 Bb3 Re2 Bc3 Rd3 Kh4 Rxf3 Rxf3 Rxh2+ Rh3 g5+ Kxg5 Rxh3 Bd1 Ne4+', di: 'Las torres entran por e2, h2 y d3 y el rey blanco queda perseguido. Las negras ganan.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces la Defensa Eslava! c6, alfil afuera y un centro muy sólido.' },
   ],
 };

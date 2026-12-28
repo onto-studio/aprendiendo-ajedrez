@@ -125,6 +125,35 @@ export default {
         },
       },
     },
+    {
+      tipo: 'explicacion',
+      fen: 'r2q1rk1/pp1nbpp1/2p1pn1p/3p1b2/2P5/1P1P1NP1/PB1NPPBP/2RQ1RK1 b - - 4 10',
+      modo: 'suelta',
+      pasos: [
+        { di: 'Ya salió la apertura. ¿Y ahora qué? Estos son los planes del medio juego.', hacer: [] },
+        { di: 'Tus alfiles en g2 y b2 presionan d5 y e5: no necesitas ocupar el centro con peones al principio.', hacer: [{ limpiar: true }, { flecha: ['g2', 'd5'] }, { flecha: ['b2', 'e5'] }] },
+        { di: 'Después golpea con d3 y e4, o cambia en d5.', hacer: [{ limpiar: true }, { flecha: ['e2', 'e4'] }] },
+        { di: 'Tu torre ya está en la columna c: cuando se abra, entrará primero.', hacer: [{ limpiar: true }, { flecha: ['c1', 'c4'] }] },
+        { di: 'Las negras ganan espacio con d5 y c6; su plan es e5. Frénalo.', hacer: [{ limpiar: true }, { marcar: ['e5'], tipo: 'zona' }] },
+      ],
+    },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'a16-modelo',
+      titulo: 'Partida modelo: la diagonal larga y el control del centro',
+      cabecera: 'Dake – Feygin, 1933 · Blancas',
+      lado: 'w',
+      intro: 'Dake con las blancas. La Réti ataca el centro desde lejos con los alfiles y entra cuando aparece una casilla débil.',
+      pasos: [
+        { san: 'Nf3 d5 c4 c6 b3 Bf5 Bb2 e6 g3 Nf6 Bg2 Nbd7 O-O Bd6 d3 Qe7 cxd5 cxd5 Nd4 O-O Nxf5 exf5', di: 'Las blancas cambian en d5 y el caballo se come el alfil de f5. Las negras quedan con peones en f.' },
+        { san: 'Nc3 Qe6 Nb5 Be5 Bxe5 Qxe5 d4 Qe7 Nc7 Rac8 Nxd5', di: 'El caballo salta a b5 y c7, y se gana el peón de d5.' },
+        { san: 'Nxd5 Bxd5 Nf6 Bf3 Ne4 Rc1 Qa3 Bxe4 fxe4', di: 'Con un peón de más, se cambian piezas: menos piezas, más fácil ganar.' },
+        { san: 'Qd2 a6 Rc2 Rxc2 Qxc2 Rd8 e3 Re8 Rc1 h6 Qd2 Re6 Rc2 Rc6 Rxc6 bxc6 Qc2', di: 'La torre domina la columna c y el peón de c6 queda como blanco.' },
+        { san: 'f5 Qxc6 Kf7 Qd5+ Kg6 Qe6+ Kg5 h4+ Kh5 Qxf5+ g5 Kg2', di: 'La dama da jaques y recoge peones. El rey negro no tiene refugio.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces la Apertura Réti! Caballo a f3, ataque con c4, y los dos alfiles en b2 y g2 mirando el centro.' },
   ],
 };

@@ -338,6 +338,23 @@ export default {
         },
       ],
     },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'i06-modelo',
+      titulo: 'Partida modelo: la carrera de ataques',
+      cabecera: 'Gelfand – Nakamura, 2010 · Negras',
+      lado: 'b',
+      intro: 'Nakamura con las negras ante Gelfand. El centro cerrado deja dos ataques: las blancas por el flanco de dama, las negras contra el rey.',
+      pasos: [
+        { san: 'd4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5 O-O Nc6 d5 Ne7 Nd2 Ne8 b4', di: 'El centro se cierra con d5. Las blancas preparan b4 y c5.' },
+        { san: 'f5 c5 Nf6 f3 f4 Nc4 g5 a4 Ng6 Ba3 Rf7', di: 'f5, f4 y g5: los peones negros avanzan contra el rey blanco. La torre va a f7.' },
+        { san: 'b5 dxc5 Bxc5 h5 a5 g4 b6 g3 Kh1 Bf8', di: 'El peón g llega a g3. Las negras ni siquiera se detienen a defender el otro lado.' },
+        { san: 'd6 axb6 Bg1 Nh4 Re1 Nxg2 dxc7 Nxe1 Qxe1 g2+ Kxg2 Rg7+', di: 'El caballo se entrega en g2 y el peón avanza a g2 con jaque. El rey blanco queda desnudo.' },
+        { san: 'Kh1 Bh3 Bf1 Qd3 Nxe5 Bxf1 Qxf1 Qxc3 Rc1 Qxe5 c8=Q Rxc8 Rxc8 Qe6', di: 'La dama y el alfil negros entran. Las negras recuperan material y ganan.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces la India de Rey! Ahora sabes cuándo atacar el centro y cuándo lanzar tus peones.' },
   ],
 };

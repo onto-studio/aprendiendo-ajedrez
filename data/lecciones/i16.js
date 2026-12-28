@@ -350,6 +350,23 @@ export default {
         },
       ],
     },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'i16-modelo',
+      titulo: 'Partida modelo: regalar para atacar',
+      cabecera: 'Morphy – Bird, 1859 · Blancas',
+      lado: 'w',
+      intro: 'Morphy con las blancas ante Bird, 1859. La idea del Gambito de Rey: columna f abierta, alfil a f7 y cada pieza al ataque.',
+      pasos: [
+        { san: 'e4 e5 f4 exf4 Nf3 Be7 Bc4 Bh4+ g3 fxg3 O-O gxh2+ Kh1 d5 Bxd5', di: 'Las blancas dan peones y enrocan para usar la columna f. El alfil se come d5.' },
+        { san: 'Nf6 Bxf7+ Kxf7 Nxh4 Re8 d3 Bh3 Qh5+ Kg8 Rxf6 gxf6', di: 'Bxf7+ saca al rey negro. La torre se entrega en f6 para romper sus peones.' },
+        { san: 'Nc3 Re5 Qf3 Qd7 Bf4 Nc6 Kxh2 Bg4 Rg1 h5 Bxe5 fxe5 Nd5 Nd4 Nf6+', di: 'Las piezas entran: Bf4, Nc3 y el caballo llega a d5 y f6 con jaque.' },
+        { san: 'Kh8 Qe3 Qg7 Nxh5 Qh7 Rxg4 Qxh5 Qh3 Kh7 c3 Ne6 Rg6 Re8 Rxe6 Rxe6 Qxe6 Qxh4+ Qh3 Qxh3+ Kxh3', di: 'Las blancas recuperan material y cambian damas.' },
+        { san: 'c5 Kg4 Kg6 Kf3 Kf6 Ke3 Ke6 d4 exd4+ cxd4 cxd4+ Kxd4 Kd6 e5+ Ke6 Ke4 Ke7 Kd5 Kd7 e6+ Ke7 Ke5 a6 a3 Ke8 Kd6', di: 'En el final de reyes y peones, el rey blanco es más activo y el peón e gana el paso.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces el Gambito de Rey! Ofreces un peón, ganas juego rápido y buscas el centro.' },
   ],
 };

@@ -334,6 +334,23 @@ export default {
         },
       ],
     },
+    // Partida modelo tomada de los PGN de la carpeta de ajedrez (solo jugadas); comentarios propios, revisada con Stockfish.
+    {
+      tipo: 'linea',
+      modelo: true,
+      id: 'v07-modelo',
+      titulo: 'Partida modelo: el golpe de Tal',
+      cabecera: 'Tukmakov – Tal, 1969 · Negras',
+      lado: 'b',
+      intro: 'Tal con las negras ante Tukmakov, 1969. En la Benoni, la mayoría del flanco de dama y la presión sobre e4 traen táctica.',
+      pasos: [
+        { san: 'd4 Nf6 c4 c5 d5 e6 Nc3 exd5 cxd5 d6 e4 g6 Nf3 Bg7 Be2 O-O O-O Re8', di: 'Las negras ponen g6, Bg7 y Re8. La torre mira al peón de e4.' },
+        { san: 'Nd2 Nbd7 f3 a6 a4 Qc7 Qb3 Ne5 a5 Rb8 Nd1 Nh5 Nc4 f5', di: 'a6, Ne5, Nh5 y f5: todas las piezas negras están activas.' },
+        { san: 'exf5 Bxf5 g4 Nxc4 Bxc4 b5 axb6 Rxb6 Qa2 Bd4+', di: 'b5 abre el flanco de dama y el alfil entra en d4 con jaque.' },
+        { san: 'Kg2 Qg7 Nc3 Bd7 Bd2 Reb8 Rab1 Nf6 Rfc1 Qf7', di: 'La dama a g7 y la torre a b8: las negras presionan b2 y g4.' },
+        { san: 'b3 Nxg4 Ne4 Ne5', di: 'El caballo se mete en g4 y luego e5. Las blancas no pueden defenderlo todo y se rinden.' },
+      ],
+    },
     { tipo: 'premio', texto: '¡Ya conoces la Benoni! Tu mayoría de peones en el flanco de dama es tu mejor arma: úsala con b5.' },
   ],
 };
