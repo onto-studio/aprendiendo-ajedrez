@@ -1,5 +1,5 @@
 {
-  "version": "5b0aa7687413",
+  "version": "1ff34eb84ab7",
   "archivos": [
     "assets/accesorios/antifaz-cabeza.png",
     "assets/accesorios/antorcha-delante.png",
@@ -33,8 +33,10 @@
     "assets/apilados/medalla-rey-del-tablero.png",
     "assets/apilados/medalla-sin-pistas.png",
     "assets/apilados/medalla-teorico.png",
+    "assets/fondo-inicio-dia.png",
+    "assets/fondo-inicio-noche.png",
+    "assets/fondo-inicio-tarde.png",
     "assets/fondo-piezas.png",
-    "assets/fondo-portada.png",
     "assets/icono-192.png",
     "assets/icono-512.png",
     "assets/icono-maskable-512.png",
@@ -488,6 +490,7 @@
     "js/ui/iconos.js",
     "js/ui/menu-datos.js",
     "js/ui/menu.js",
+    "js/ui/momento.js",
     "js/ui/portapapeles.js",
     "js/ui/rutas.js",
     "js/ui/shell.js",

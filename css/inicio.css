@@ -6,12 +6,15 @@
 .inicio-heroe {
   position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; align-items: center; gap: 6px;
   padding: 22px 14px 26px; text-align: center; border: 3px solid var(--borde); border-radius: 36px; box-shadow: var(--sombra);
-  /* la escena (assets/fondo-portada.png, 384x256, hecha con PixelLab): cielo de atardecer arriba para que el título blanco se lea,
-     torres de ajedrez en el horizonte y una pradera-tablero abajo, donde se paran Capi y los botones.
-     El velo oscuro de arriba asegura que el título se lea aunque le caiga encima una nube clara. */
-  background: linear-gradient(180deg, rgba(10, 32, 22, 0.5) 0%, rgba(10, 32, 22, 0) 42%), #2b5322 url("../assets/fondo-portada.png") center bottom / cover no-repeat;
+  /* la escena (assets/fondo-inicio-*.png, 384x256, hechas con PixelLab) cambia con la hora del equipo (js/ui/momento.js):
+     castillo en la colina, cielo arriba para el título y un tablero abajo, donde se paran Capi y los botones.
+     El velo oscuro de arriba asegura que el título se lea aunque le caiga encima una nube o la luna. */
+  --paisaje: url("../assets/fondo-inicio-dia.png");
+  background: linear-gradient(180deg, rgba(10, 32, 22, 0.5) 0%, rgba(10, 32, 22, 0) 42%), #2b5322 var(--paisaje) center bottom / cover no-repeat;
   image-rendering: pixelated;
 }
+.inicio-heroe[data-momento="tarde"] { --paisaje: url("../assets/fondo-inicio-tarde.png"); }
+.inicio-heroe[data-momento="noche"] { --paisaje: url("../assets/fondo-inicio-noche.png"); }
 .inicio-titulo { margin: 0; font-size: clamp(2rem, 7vw, 3.6rem); line-height: 1.05; font-weight: 900; color: var(--tinta); text-shadow: 0 4px 0 rgba(0, 0, 0, 0.3); }
 .inicio-lema { margin: 0; font-size: clamp(1.1rem, 3.4vw, 1.5rem); font-weight: 800; color: var(--tinta-suave); }
 

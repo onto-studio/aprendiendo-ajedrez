@@ -2,6 +2,7 @@
 // La idea de jerarquía (un héroe, dos acciones claras, el resto debajo) viene del estudio de ChessKid; el dibujo y los textos son propios.
 import { h } from '../ui/dom.js';
 import { icono } from '../ui/iconos.js';
+import { momentoDelDia } from '../ui/momento.js';
 import { RUTA_MAPA, RUTA_PRIMOS, rutaDeZona } from '../ui/rutas.js';
 import { ZONAS, unidadesDeZona } from '../../data/unidades.js';
 import { PRIMOS, rutaDeCara } from '../../data/primos.js';
@@ -53,7 +54,7 @@ export async function mostrarInicio({ shell, almacen }) {
   const { desbloqueados } = await progresoDePrimos(almacen, datos);
 
   const el = h('div', { class: 'inicio' },
-    h('section', { class: 'inicio-heroe' },
+    h('section', { class: 'inicio-heroe', 'data-momento': momentoDelDia() },
       h('h2', { class: 'inicio-titulo' }, TEXTOS.titulo),
       h('p', { class: 'inicio-lema' }, T.lema),
       elenco(desbloqueados),
