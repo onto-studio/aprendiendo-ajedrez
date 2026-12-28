@@ -178,7 +178,7 @@ export default {
         { san: 'e3 Re8', di: 'Blancas: el peón avanza a e3 y defiende al peón de d4. Negras: la torre va a e8 y defiende al peón de e4.' },
         { san: 'Rc1 h6', di: 'Blancas: la torre va a c1, sin peones que la tapen. Negras: el peón avanza a h6.' },
         { san: 'Qd2 Re6', di: 'Blancas: la dama va a d2. Negras: la torre va a e6.' },
-        { san: 'Rc2 Rc6', di: 'Blancas: la torre va a c2 y defiende al peón de a2. Negras: la torre va a c6, sin peones que la tapen.' },
+        { san: 'Rc2 Rc6', di: 'Blancas: la torre va a c2 y defiende al peón de a2. Negras: la torre va a c6, sin peones que la tapen. Ojo: según la computadora, las negras tenían algo mejor: la dama va a e7.' },
         { san: 'Rxc6 bxc6', di: 'Blancas: la torre come la torre de c6. Negras: el peón recupera en c6.' },
         { san: 'Qc2', di: 'Blancas: la dama va a c2 y ataca a la vez a dos peones.', hacer: [{ flecha: ['c2', 'c6'] }, { flecha: ['c2', 'e4'] }] },
         { san: '', resumen: true, di: 'En resumen: La torre domina la columna c y el peón de c6 queda como blanco.' },

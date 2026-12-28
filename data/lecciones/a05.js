@@ -181,7 +181,7 @@ export default {
         { san: 'Kg7', di: 'Negras: el rey va a g7 y defiende al peón de g6.' },
         { san: 'd5 Nc5', reto: true, di: '¡Jugada clave! El peón avanza a d5, pelea por el centro y ataca al caballo de e6. La idea es seguir así: la dama se aparta del ataque, va a d4 y defiende al peón de f2. Negras: el caballo se aparta del ataque, va a c5 y ataca a la dama de e4.', hacer: [{ flecha: ['c5', 'e4'] }] },
         { san: 'Qd4 Rc2', reto: true, di: '¡Jugada clave! La dama se aparta del ataque, va a d4 y defiende al peón de f2. La idea es seguir así: la torre va a e7 y clava al peón: no puede moverse sin dejar a su rey en jaque. Negras: la torre va a c2.' },
-        { san: 'Re8 Raa2', di: 'Blancas: la torre va a e8. Negras: la torre va a la casilla a2.' },
+        { san: 'Re8 Raa2', di: 'Blancas: la torre va a e8. Negras: la torre va a la casilla a2. Ojo: según la computadora, las negras tenían algo mejor: la dama come en d4. Ojo: según la computadora, las blancas tenían algo mejor: la torre va a e7.' },
         { san: 'Rg8+ Kxg8', reto: true, di: '¡Jugada clave! La torre va a g8 y da jaque. Es un sacrificio: al final ganas una pieza. Negras: el rey come la torre de g8.' },
         { san: 'Qxf6 Rxe2', reto: true, di: '¡Jugada clave! La dama come la dama de f6. Al final ganas una torre o su valor. Negras: la torre come el alfil de e2 y clava al peón: no puede moverse sin dejar a su rey en jaque.' },
         { san: 'Ra1 Ne4', reto: true, di: '¡Jugada clave! La torre va a la casilla a1, sin peones que la tapen. La idea es seguir así: la torre come la torre de a2 y ataca a la vez a la torre y al peón. Negras: el caballo va a e4 y ataca a la dama de f6.', hacer: [{ flecha: ['e4', 'f6'] }] },

@@ -180,7 +180,7 @@ export default {
         { san: 'Be8 Rxh4', di: 'Negras: el alfil va a e8 y defiende al peón de f7. Blancas: la torre come el peón de h4 y ataca a la torre de h8.', hacer: [{ flecha: ['h4', 'h8'] }] },
         { san: '', resumen: true, di: 'En resumen: La torre pasa a h3 y gana el peón de h4. Las negras no pueden defender todo.' },
         { san: 'Rxh4 Qxh4', di: 'Negras: la torre recupera en h4 y ataca al peón de h2. Blancas: la dama recupera en h4.' },
-        { san: 'Qg1', di: 'Negras: la dama va a g1 y ataca al peón de g2.', hacer: [{ flecha: ['g1', 'g2'] }] },
+        { san: 'Qg1', di: 'Negras: la dama va a g1 y ataca al peón de g2. Ojo: según la computadora, las negras tenían algo mejor: el rey va a g8.', hacer: [{ flecha: ['g1', 'g2'] }] },
         { san: 'Qh8+ Ke7', reto: true, di: '¡Jugada clave! La dama va a h8 y da jaque. La idea es seguir así: el peón avanza a h4. Negras: el rey se aparta del ataque, va a e7 y defiende al peón de f6.' },
         { san: 'h4 d5', di: 'Blancas: el peón avanza a h4. Negras: el peón avanza a d5 y pelea por el centro.' },
         { san: 'exd5 Qxg2', di: 'Blancas: el peón come el peón de d5. Negras: la dama come el peón de g2.' },

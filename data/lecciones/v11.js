@@ -369,7 +369,7 @@ export default {
         { san: 'h5', di: 'Blancas: el peón avanza a h5.' },
         { san: '', resumen: true, di: 'En resumen: El caballo va a f5 y el rey a f7. Las negras se ordenan con calma.' },
         { san: 'Kf7 Bc8', di: 'Negras: el rey va a f7 y defiende al peón de e6. Blancas: el alfil va a c8.' },
-        { san: 'Ke7 b3', di: 'Negras: el rey va a e7. Blancas: el peón avanza a b3.' },
+        { san: 'Ke7 b3', di: 'Negras: el rey va a e7. Blancas: el peón avanza a b3. Ojo: según la computadora, las blancas tenían algo mejor: la dama va a f3.' },
         { san: 'c5 Qe2', reto: true, di: '¡Jugada clave! El peón avanza a c5. Las otras jugadas eran mucho peores. Blancas: la dama va a e2 y defiende al alfil de e3.' },
         { san: 'cxd4 Bd2', di: 'Negras: el peón come el peón de d4 y ataca al alfil de e3. Blancas: el alfil se aparta del ataque, va a d2 y ataca al peón de a5.', hacer: [{ flecha: ['d2', 'a5'] }] },
         { san: 'd3 Qd1', reto: true, di: '¡Jugada clave! El peón avanza a d3 y ataca a la dama de e2. Al final sales ganando material. Blancas: la dama se aparta del ataque y va a d1.' },

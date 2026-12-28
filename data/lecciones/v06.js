@@ -340,7 +340,7 @@ export default {
         { san: 'Nxd4 Qxd4', di: 'Negras: el caballo come la torre de d4. Blancas: la dama recupera en d4.' },
         { san: 'Qf5 Kg1', di: 'Negras: la dama va a f5 y clava al peón: no puede moverse sin dejar a su rey en jaque. Blancas: el rey va a g1.' },
         { san: 'Re5 Qa7', di: 'Negras: la torre va a e5 y defiende al peón de d5. Blancas: la dama va a la casilla a7 y ataca a la vez al alfil y al peón.', hacer: [{ flecha: ['a7', 'b7'] }, { flecha: ['a7', 'a5'] }] },
-        { san: 'Qc8 Kf1', di: 'Negras: la dama va a c8 y defiende al peón de c4. Blancas: el rey va a f1.' },
+        { san: 'Qc8 Kf1', di: 'Negras: la dama va a c8 y defiende al peón de c4. Blancas: el rey va a f1. Ojo: según la computadora, las blancas tenían algo mejor: el rey va a h2.' },
         { san: 'Rg5 Qd4', di: 'Negras: la torre va a g5. Blancas: la dama va a d4.' },
         { san: 'Qf5 f4', di: 'Negras: la dama va a f5 y clava al peón: no puede moverse sin dejar a su rey en jaque. Blancas: el peón avanza a f4 y ataca a la torre de g5.', hacer: [{ flecha: ['f4', 'g5'] }] },
         { san: 'Rg6 Kf2', di: 'Negras: la torre se aparta del ataque y va a g6. Blancas: el rey va a f2.' },

@@ -315,7 +315,7 @@ export default {
         { san: 'Rdd3 h6', di: 'Blancas: la torre va a d3 y defiende al peón de c3. Negras: el peón avanza a h6.' },
         { san: 'Bd5 Qb6', di: 'Blancas: el alfil va a d5. Negras: la dama va a b6 y defiende al caballo de e6.' },
         { san: 'c4 Qb1+', di: 'Blancas: el peón avanza a c4 y defiende al alfil de d5. Negras: la dama va a b1, da jaque y ataca al peón.', hacer: [{ flecha: ['b1', 'a2'] }] },
-        { san: 'Kh2 Qxa2', di: 'Blancas: el rey se aparta del ataque y va a h2. Negras: la dama come el peón de a2 y clava al peón: no puede moverse sin dejar a su rey en jaque.' },
+        { san: 'Kh2 Qxa2', di: 'Blancas: el rey se aparta del ataque y va a h2. Negras: la dama come el peón de a2 y clava al peón: no puede moverse sin dejar a su rey en jaque. Ojo: según la computadora, las negras tenían algo mejor: la dama va a b8.' },
         { san: '', resumen: true, di: 'En resumen: Bd5 y c4 presionan. La dama negra se va lejos, a comer en a2.' },
         { san: 'Bxe6 fxe6', reto: true, di: '¡Jugada clave! El alfil come el caballo de e6 y clava al peón: no puede moverse sin dejar a su rey en jaque. Es un sacrificio: al final ganas una pieza. Negras: el peón recupera en e6.' },
         { san: 'Rd7 Kh8', reto: true, di: '¡Jugada clave! La torre va a d7. Al final ganas la dama o su valor. Negras: el rey va a h8.' },
