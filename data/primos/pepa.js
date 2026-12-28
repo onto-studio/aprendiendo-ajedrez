@@ -72,4 +72,40 @@ export const DIALOGOS = {
     '¡Otra partida, equipo! ¿Te animas?',
     '¡A la revancha! Prometo juego limpio.',
   ],
+  buena: [
+    '¡Buena jugada, equipo!',
+    '¡Así se juega!',
+    '¡Gran pase!',
+    '¡Muy bien jugado!',
+  ],
+  neutra: [
+    'Jugada de trámite.',
+    'Seguimos en el partido.',
+    'Pelota en el medio.',
+    'Nada cambia todavía.',
+  ],
+  floja: [
+    'Había una jugada mejor.',
+    'Esa salió un poco floja.',
+    'Se nos escapó un pase.',
+    'Ajustemos la defensa.',
+  ],
+  ventajaNino: [
+    '¡Vas ganando el partido!',
+    '¡La ventaja es tuya!',
+    '¡Vas arriba en el marcador!',
+    '¡Ahora mandas tú!',
+  ],
+  ventajaPrimo: [
+    'Voy ganando, ¡queda partido!',
+    'Mi equipo va adelante.',
+    'La ventaja es mía por ahora.',
+    'Voy arriba en el marcador.',
+  ],
+  parejo: [
+    'Partido muy parejo.',
+    'Marcador empatado.',
+    'Vamos iguales, equipo.',
+    'Nadie saca ventaja.',
+  ],
 };

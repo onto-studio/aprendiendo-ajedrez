@@ -9,7 +9,7 @@ import { ELO_INICIAL_NINO, ELO_MAX, ELO_MIN, esperado, nuevoElo } from '../js/pr
 import { Almacen } from '../js/estado/almacen.js';
 import { leerRespaldo, limpiarPrimos, normalizar, perfilNuevo } from '../js/estado/modelo.js';
 
-const MOMENTOS = ['saludo', 'desbloqueo', 'jaque', 'capturaDama', 'muyBuena', 'muyMala', 'protector', 'gana', 'pierde', 'tablas', 'rendida', 'revancha'];
+const MOMENTOS = ['saludo', 'desbloqueo', 'jaque', 'capturaDama', 'muyBuena', 'muyMala', 'protector', 'gana', 'pierde', 'tablas', 'rendida', 'revancha', 'buena', 'neutra', 'floja', 'ventajaNino', 'ventajaPrimo', 'parejo'];
 const PROHIBIDAS = /\b(mal|malo|mala|incorrecto|error|equivocado|tonto|bobo|torpe|fatal|horrible|terrible|rid[ií]culo)\b|perder el tiempo/i;
 const almacenVacio = () => new Almacen({ getItem: () => null, setItem: () => {} });
 
@@ -49,7 +49,7 @@ test('cada primo tiene ficha completa y sus 4 caras existen', () => {
   }
 });
 
-test('los diálogos de los 13 primos cumplen la guía: 12 momentos, 4+ frases distintas de 90 letras o menos, sin palabras prohibidas', async () => {
+test('los diálogos de los 13 primos cumplen la guía: 18 momentos, 4+ frases distintas de 90 letras o menos, sin palabras prohibidas', async () => {
   for (const p of PRIMOS) {
     const d = await cargarDialogos(p.id);
     assert.deepEqual(Object.keys(d).sort(), [...MOMENTOS].sort(), p.id);

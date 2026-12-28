@@ -43,12 +43,12 @@ export function crearJugadorDelPrimo({ primo, maia, stockfish, eloNino, azar = M
   };
 }
 
-/** El tipo de una jugada del niño ('muyBuena', 'normal', 'floja', 'muyMala'), o undefined si no hay juez o tarda demasiado. */
+/** El juicio de una jugada del niño ({ tipo, perdida, ventaja }), o undefined si no hay juez o tarda demasiado. */
 async function juzgar({ stockfish, fenAntes, mov, enFila, limitado }) {
   if (!stockfish) return undefined;
   const tarea = () => enFila(async () => {
     if (limitado) await stockfish.opciones({ UCI_LimitStrength: false }); // el juez va a fuerza completa aunque el primo juegue limitado
-    return (await juzgarJugada(stockfish, { fenAntes, jugada: aUci(mov), profundidad: PROFUNDIDAD_JUEZ, tiempoMs: TIEMPO_JUEZ_MS })).tipo;
+    return (await juzgarJugada(stockfish, { fenAntes, jugada: aUci(mov), profundidad: PROFUNDIDAD_JUEZ, tiempoMs: TIEMPO_JUEZ_MS }));
   });
   let reloj;
   const limite = new Promise((resolver) => { reloj = setTimeout(resolver, TIEMPO_MAXIMO_JUEZ_MS, undefined); });
@@ -80,9 +80,11 @@ export function crearSesionPrimo({
   async function alMovimientoNino({ fenAntes, fenDespues, mov }) {
     const mia = ++jugadasDelNino;
     const evento = describirJugada({ fenAntes, fenDespues, colorNino });
-    const tipo = await juzgar({ stockfish, fenAntes, mov, enFila: enFila ?? ((tarea) => tarea()), limitado });
-    const puedeHablar = !sesion.terminada && !sesion.destruida && mia === jugadasDelNino;
-    const dicho = comentarista.tras({ ...evento, tipo }, { puedeHablar });
+    const juicio = await juzgar({ stockfish, fenAntes, mov, enFila: enFila ?? ((tarea) => tarea()), limitado });
+    const enApuro = sesion.pos.turno === colorNino && sesion.pos.enJaque(); // la ayuda para salir del jaque no se tapa
+    const preguntando = !!avatar.acciones?.childElementCount; // ni los botones de "¿terminamos?" o de la pista
+    const puedeHablar = !sesion.terminada && !sesion.destruida && !enApuro && !preguntando && mia === jugadasDelNino;
+    const dicho = comentarista.tras({ ...evento, ...juicio }, { puedeHablar });
     if (!dicho?.frase) return;
     avatar.decir(dicho.frase, { estado: dicho.estado });
     alComentar(dicho.frase, dicho.momento);

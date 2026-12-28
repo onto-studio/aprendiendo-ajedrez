@@ -7,7 +7,7 @@ import { primoPorId, cargarDialogos } from '../data/primos.js';
 import { Almacen } from '../js/estado/almacen.js';
 
 const INICIAL = 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1';
-const MOMENTOS = ['saludo', 'desbloqueo', 'jaque', 'capturaDama', 'muyBuena', 'muyMala', 'protector', 'gana', 'pierde', 'tablas', 'rendida', 'revancha'];
+const MOMENTOS = ['saludo', 'desbloqueo', 'jaque', 'capturaDama', 'muyBuena', 'muyMala', 'protector', 'gana', 'pierde', 'tablas', 'rendida', 'revancha', 'buena', 'neutra', 'floja', 'ventajaNino', 'ventajaPrimo', 'parejo'];
 const dialogosFalsos = () => Object.fromEntries(MOMENTOS.map((m) => [m, [`${m}-1`, `${m}-2`, `${m}-3`, `${m}-4`]]));
 const comentarista = () => new Comentarista({ dialogos: dialogosFalsos(), azar: () => 0 });
 
@@ -25,21 +25,38 @@ test('describirJugada: ve el jaque que da el niño y la dama que le captura al p
   assert.equal(describirJugada({ fenAntes: INICIAL, fenDespues: INICIAL.replace('w KQkq', 'b KQkq'), colorNino: 'w' }).capturaDama, false);
 });
 
-test('comenta una vez cada 3 jugadas como máximo, aunque todas sean muy buenas', () => {
-  const c = comentarista();
+test('con un ritmo de 3, comenta una vez cada 3 jugadas como máximo, aunque todas sean muy buenas', () => {
+  const c = new Comentarista({ dialogos: dialogosFalsos(), azar: () => 0, cada: 3 });
   const dicho = [1, 2, 3, 4, 5, 6, 7].map(() => c.tras({ tipo: 'muyBuena' })?.momento ?? null);
   assert.deepEqual(dicho, ['muyBuena', null, null, 'muyBuena', null, null, 'muyBuena']); // la primera jugada que lo merece ya puede comentarse
 });
 
-test('el jaque y capturar la dama se comentan, y la dama gana al jaque en prioridad solo si no hay jaque', () => {
+test('comenta cada jugada diciendo si fue buena, neutra o floja', () => {
   const c = comentarista();
+  const momento = (j) => c.tras(j).momento;
+  assert.equal(momento({ tipo: 'muyBuena' }), 'muyBuena');
+  assert.equal(momento({ tipo: 'normal', perdida: 0 }), 'buena');
+  assert.equal(momento({ tipo: 'normal', perdida: 60 }), 'neutra');
+  assert.equal(momento({ tipo: 'floja', perdida: 150 }), 'floja');
+  assert.equal(momento({ tipo: 'muyMala', perdida: 400 }), 'muyMala');
+});
+
+test('después de la jugada dice quién va ganando', () => {
+  const c = comentarista();
+  assert.match(c.tras({ tipo: 'normal', perdida: 0, ventaja: 300 }).frase, /^buena-\d ventajaNino-\d$/);
+  assert.match(c.tras({ tipo: 'muyMala', perdida: 400, ventaja: -300 }).frase, /^muyMala-\d ventajaPrimo-\d$/);
+  assert.match(c.tras({ tipo: 'normal', perdida: 0, ventaja: 20 }).frase, /^buena-\d parejo-\d$/);
+});
+
+test('el jaque y capturar la dama se comentan, y la dama gana al jaque en prioridad solo si no hay jaque', () => {
+  const c = new Comentarista({ dialogos: dialogosFalsos(), azar: () => 0, cada: 3 });
   assert.equal(c.tras({ jaque: true, capturaDama: true, tipo: 'muyBuena' }).momento, 'jaque');
   c.tras({}); c.tras({});
   assert.equal(c.tras({ capturaDama: true }).momento, 'capturaDama');
 });
 
-test('una jugada muy floja recibe una pista amable, no más rápido que cada 3 jugadas', () => {
-  const c = comentarista();
+test('una jugada muy floja recibe una pista amable, también con un ritmo de 3', () => {
+  const c = new Comentarista({ dialogos: dialogosFalsos(), azar: () => 0, cada: 3 });
   assert.equal(c.tras({ tipo: 'muyMala' }).momento, 'muyMala');
   assert.equal(c.tras({ tipo: 'muyMala' }), null, 'la siguiente es muy pronto');
 });
@@ -51,7 +68,7 @@ test(`tras ${SEGUIDAS_FLOJAS} jugadas flojas seguidas el tono se vuelve protecto
   assert.equal(c.tras({ tipo: 'floja' }).momento, 'protector');
   assert.equal(c.flojasSeguidas, 0);
   c.tras({ tipo: 'normal' });
-  assert.equal(c.tras({ tipo: 'floja' }), null);
+  assert.equal(c.tras({ tipo: 'floja' }).momento, 'floja');
 });
 
 test('una jugada normal rompe la racha de flojas; sin juez (tipo indefinido) la racha no cambia', () => {
@@ -186,7 +203,7 @@ test('con Stockfish, una jugada flojísima recibe la pista amable del primo (la 
   tablero.onIntento('d2', 'd4'); // Stockfish falso: es 400 peor que e2e4
   await esperarHasta(() => comentarios.length > 0);
   assert.equal(comentarios[0].momento, 'muyMala');
-  assert.match(comentarios[0].texto, /^muyMala-/);
+  assert.match(comentarios[0].texto, /^muyMala-\d ventajaPrimo-\d$/);
   await esperarHasta(() => sesion.pos.turno === 'w' && !sesion.ocupado);
 });
 

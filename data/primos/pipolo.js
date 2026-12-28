@@ -72,4 +72,40 @@ export const DIALOGOS = {
     '¡Juguemos de nuevo! Mis piezas piden bis.',
     '¿La revancha? ¡Acepto sin pensarlo mucho!',
   ],
+  buena: [
+    '¡Buena! No me río, aplaudo.',
+    '¡Uy, jugadón!',
+    '¡Esa no era chiste!',
+    '¡Bravo, casi se me cae la nariz!',
+  ],
+  neutra: [
+    'Ni chiste ni drama.',
+    'Jugada sin cosquillas.',
+    'Normalita, como pan solo.',
+    'Seguimos, sin risas aún.',
+  ],
+  floja: [
+    'Esa se resbaló un poquito.',
+    'Había una más sabrosa.',
+    'Flojita, como mis chistes.',
+    '¡Plop! Te faltó algo.',
+  ],
+  ventajaNino: [
+    '¡Vas ganando! Me pongo serio.',
+    'La ventaja es tuya, ¡socorro!',
+    'Vas adelante, yo de payaso.',
+    '¡Mandas tú, jefe!',
+  ],
+  ventajaPrimo: [
+    'Voy ganando... ¡no es broma!',
+    'Tengo ventaja, qué raro.',
+    'Voy adelante, por un pelito.',
+    'Por ahora me río yo, contigo.',
+  ],
+  parejo: [
+    'Empatados como dos calcetines.',
+    'Vamos parejos.',
+    'Ni tú ni yo, ¡todavía!',
+    'Iguales, como gemelos.',
+  ],
 };

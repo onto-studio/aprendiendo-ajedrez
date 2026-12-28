@@ -72,4 +72,40 @@ export const DIALOGOS = {
     'Otra partida... sería muy lindo.',
     '¿Revancha...? Prometo ser amable.',
   ],
+  buena: [
+    '...Muy buena.',
+    'Oh... me gustó.',
+    '...Bien pensado.',
+    'Eso... estuvo lindo.',
+  ],
+  neutra: [
+    '...Está bien.',
+    'Mmm... normal.',
+    '...Seguimos.',
+    'Una jugada tranquila...',
+  ],
+  floja: [
+    '...Había una mejor.',
+    'Mmm... quedó flojita.',
+    '...Te costó un poquito.',
+    'Piensa... sin apuro.',
+  ],
+  ventajaNino: [
+    '...Vas ganando tú.',
+    'Tienes ventaja... qué bien.',
+    '...Estás adelante.',
+    'Ahora mandas tú...',
+  ],
+  ventajaPrimo: [
+    '...Voy ganando yo.',
+    'Tengo un poco de ventaja...',
+    '...Voy adelante, perdón.',
+    'Por ahora... voy yo.',
+  ],
+  parejo: [
+    '...Vamos parejos.',
+    'Mmm... iguales.',
+    '...Nadie va adelante.',
+    'Parejitos...',
+  ],
 };

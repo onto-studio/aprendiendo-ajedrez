@@ -1,17 +1,23 @@
 // El comentarista de un primo: decide cuándo habla y qué dice, según lo que hizo el niño. Lógica pura (sin DOM ni motores).
-//   - Como máximo un comentario cada CADA_CUANTAS jugadas del niño; solo el final de la partida habla siempre.
-//   - Una jugada muy buena, muy floja, un jaque o capturarle la dama son los motivos para hablar.
+//   - Comenta cada jugada del niño: si fue buena, neutra o floja, y quién va ganando en la posición (las dos cosas las
+//     mide el juez; sin juez solo se notan el jaque y la captura de la dama).
+//   - Un jaque o capturarle la dama se dicen antes que la calidad de la jugada.
 //   - Tras SEGUIDAS_FLOJAS jugadas flojas seguidas el tono se vuelve más protector (nunca más burlón).
 // Los errores no castigan: el primo da una idea, no un reproche.
 import { PosicionAjedrez } from '../reglas/posicion.js';
 
-export const CADA_CUANTAS = 3;
+export const CADA_CUANTAS = 1;
 export const SEGUIDAS_FLOJAS = 3;
+/** Hasta esta pérdida (en centésimas de peón) una jugada se celebra como buena; de ahí a "floja" es neutra. */
+export const PERDIDA_BUENA = 30;
+/** Desde esta ventaja (peón y medio) se dice que uno de los dos va ganando. */
+export const VENTAJA_CLARA = 150;
 
 /** Cómo se pone la cara del primo en cada momento (estados de css/avatar.css). */
 export const ESTADO_DE = {
   saludo: 'contento', desbloqueo: 'celebrando', jaque: 'sorprendido', capturaDama: 'sorprendido', muyBuena: 'contento',
-  muyMala: 'animando', protector: 'animando', gana: 'celebrando', pierde: 'contento', tablas: 'contento', rendida: 'animando', revancha: 'contento',
+  muyMala: 'animando', protector: 'animando', buena: 'contento', neutra: 'contento', floja: 'animando', ventajaNino: 'contento', ventajaPrimo: 'contento', parejo: 'contento',
+  gana: 'celebrando', pierde: 'contento', tablas: 'contento', rendida: 'animando', revancha: 'contento',
 };
 
 /** Cuando Capi diría una frase de sus bancos (al tocarlo, o tras 20 s sin jugar), el primo dice una de las suyas. */
@@ -61,20 +67,26 @@ export class Comentarista {
 
   /**
    * Tras una jugada del niño. Devuelve qué decir, o null si calla.
-   * @param {{jaque?:boolean, capturaDama?:boolean, tipo?:'muyBuena'|'normal'|'floja'|'muyMala'}} jugada  `tipo` falta si no hay quien juzgue
+   * @param {{jaque?:boolean, capturaDama?:boolean, tipo?:'muyBuena'|'normal'|'floja'|'muyMala', perdida?:number, ventaja?:number}} jugada
+   *   `tipo`, `perdida` y `ventaja` faltan si no hay quien juzgue; `ventaja` es en centésimas de peón a favor del niño
    * @param {{puedeHablar?:boolean}} [o]  falso si la partida ya terminó o el niño ya movió otra vez (el comentario llegaría viejo)
    */
-  tras({ jaque = false, capturaDama = false, tipo } = {}, { puedeHablar = true } = {}) {
+  tras({ jaque = false, capturaDama = false, tipo, perdida, ventaja } = {}, { puedeHablar = true } = {}) {
     this.jugadasSinHablar += 1;
     if (tipo === 'floja' || tipo === 'muyMala') this.flojasSeguidas += 1;
     else if (tipo) this.flojasSeguidas = 0;
 
     const protector = this.flojasSeguidas >= SEGUIDAS_FLOJAS;
-    const momento = jaque ? 'jaque' : capturaDama ? 'capturaDama' : protector ? 'protector' : tipo === 'muyMala' ? 'muyMala' : tipo === 'muyBuena' ? 'muyBuena' : null;
+    const momento = jaque ? 'jaque' : capturaDama ? 'capturaDama' : protector ? 'protector' : tipo === 'normal' ? (perdida <= PERDIDA_BUENA ? 'buena' : 'neutra') : tipo ?? null;
     if (protector) this.flojasSeguidas = 0; // el aliento se da una vez, no en cada jugada
     if (!momento || !puedeHablar || this.jugadasSinHablar < this.cada) return null;
     this.jugadasSinHablar = 0;
-    return this.decir(momento);
+    const dicho = this.decir(momento);
+    if (ventaja !== undefined) {
+      const quien = ventaja >= VENTAJA_CLARA ? 'ventajaNino' : ventaja <= -VENTAJA_CLARA ? 'ventajaPrimo' : 'parejo';
+      dicho.frase = [dicho.frase, this.frase(quien)].filter(Boolean).join(' ');
+    }
+    return dicho;
   }
 
   /** Al terminar la partida (siempre habla). `resultado` es el del niño: 'gana' | 'pierde' | 'tablas'. */

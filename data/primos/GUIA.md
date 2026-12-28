@@ -20,6 +20,12 @@ El coordinador los importa desde `data/primos.js`; no toques ese archivo ni ning
 | `desbloqueo` | Pantalla de celebración: el niño acaba de desbloquearlo ("quiere jugar contigo") |
 | `jaque` | El niño le da jaque |
 | `capturaDama` | El niño captura la dama del primo |
+| `buena` | El niño hizo una buena jugada (la mejor o casi) |
+| `neutra` | El niño hizo una jugada que no cambia mucho |
+| `floja` | El niño perdió un poco de ventaja (menos que en `muyMala`) |
+| `ventajaNino` | Se agrega a la frase: el niño va ganando (40 caracteres como máximo) |
+| `ventajaPrimo` | Se agrega a la frase: el primo va ganando (40 como máximo) |
+| `parejo` | Se agrega a la frase: nadie tiene ventaja clara (40 como máximo) |
 | `muyBuena` | El niño hizo una jugada excelente (la mejor, o ganó mucho, o salvó la partida) |
 | `muyMala` | El niño hizo una jugada muy floja (dejó una pieza colgando, perdió ventaja o permite un mate). Reacciona con tu personalidad **y da una pista amable** (por ejemplo: revisar si una pieza está protegida, mirar si el rey está a salvo, mirar las capturas del rival) |
 | `protector` | Es la tercera o cuarta jugada floja seguida: el tono se vuelve más protector y alentador, nunca más burlón. Anima y ofrece una idea concreta |
@@ -39,7 +45,7 @@ El coordinador los importa desde `data/primos.js`; no toques ese archivo ni ning
 - Los tres primos de arriba (1600 en adelante) son más fuertes: pueden sonar algo más seguros, pero siempre amables.
 - Nada de datos que cambien con el tiempo ni referencias a marcas o personas reales.
 - Los chistes y datos curiosos deben ser **verdaderos y apropiados** para niños.
-- Cada archivo debe tener menos de 120 líneas. Una frase por línea, entre comillas simples; si una frase lleva apóstrofo usa comillas dobles. Las frases con `¿?` y `¡!` van tal cual.
+- Cada archivo debe tener menos de 150 líneas. Una frase por línea, entre comillas simples; si una frase lleva apóstrofo usa comillas dobles. Las frases con `¿?` y `¡!` van tal cual.
 
 ## Los primos y su voz
 

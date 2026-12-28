@@ -84,4 +84,40 @@ export const DIALOGOS = {
     '¿Una revancha? Prometo un final todavía más dramático.',
     '¡Otra obra, otro escenario! Tú decides cuándo.',
   ],
+  buena: [
+    '¡Ovación de pie!',
+    '¡Qué gran escena!',
+    '¡Magnífica actuación!',
+    '¡Aplausos para ti!',
+  ],
+  neutra: [
+    'La obra continúa.',
+    'Una escena tranquila.',
+    'Sin giros por ahora.',
+    'Seguimos en el segundo acto.',
+  ],
+  floja: [
+    'Esa escena perdió brillo.',
+    'Había un final mejor.',
+    'Se te escapó una línea.',
+    '¡Ay! Un tropiezo en escena.',
+  ],
+  ventajaNino: [
+    '¡Eres la estrella: vas ganando!',
+    'El escenario es tuyo.',
+    'Llevas la ventaja, ¡qué drama!',
+    'Ahora mandas tú.',
+  ],
+  ventajaPrimo: [
+    'Voy ganando, ¡pero falta acto!',
+    'El foco me sigue a mí.',
+    'Tengo ventaja, por ahora.',
+    'Voy adelante en la función.',
+  ],
+  parejo: [
+    'Estrellas parejas.',
+    '¡Suspenso! Vamos iguales.',
+    'Nadie se lleva el telón.',
+    'Empate dramático.',
+  ],
 };

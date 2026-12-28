@@ -84,4 +84,40 @@ export const DIALOGOS = {
     '¿Jugamos otra? ¡Bandera verde cuando digas!',
     '¡Vamos a la pista otra vez! Tú eliges la salida.',
   ],
+  buena: [
+    '¡Gran curva!',
+    '¡Aceleraste perfecto!',
+    '¡Vuelta rápida!',
+    '¡Qué maniobra!',
+  ],
+  neutra: [
+    'Velocidad de crucero.',
+    'Vuelta normal.',
+    'Seguimos en pista.',
+    'Sin cambios en la carrera.',
+  ],
+  floja: [
+    'Tomaste ancha esa curva.',
+    'Perdiste un poco de velocidad.',
+    'Había una línea mejor.',
+    'El motor tosió un poco.',
+  ],
+  ventajaNino: [
+    '¡Vas primero en la carrera!',
+    '¡Me llevas ventaja!',
+    'Vas adelante, ¡te sigo!',
+    'La punta es tuya.',
+  ],
+  ventajaPrimo: [
+    'Voy primera, ¡pisa a fondo!',
+    'Llevo la punta por ahora.',
+    'Te saco un poco de ventaja.',
+    'Voy adelante en la pista.',
+  ],
+  parejo: [
+    'Rueda a rueda.',
+    'Carrera pareja.',
+    'Vamos lado a lado.',
+    'Nadie toma la punta.',
+  ],
 };

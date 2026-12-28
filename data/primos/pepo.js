@@ -84,4 +84,40 @@ export const DIALOGOS = {
     'Mmm, otra más, ¿te parece? Yo pongo las piezas.',
     'Una más y nos vamos a dormir, ¿trato?',
   ],
+  buena: [
+    'Mmm... qué buena jugada.',
+    'Oh, eso me despertó.',
+    'Muy bien... zzz... muy bien.',
+    'Ah, esa estuvo linda.',
+  ],
+  neutra: [
+    'Mmm... una jugada normal.',
+    'Ajá... seguimos.',
+    'Tranquilita... como mi siesta.',
+    'Ni frío ni calor... mmm.',
+  ],
+  floja: [
+    'Mmm... había algo mejor.',
+    'Creo que esa fue flojita.',
+    'Ay... me regalaste un poquito.',
+    'Mmm... piénsala más despacio.',
+  ],
+  ventajaNino: [
+    'Vas ganando tú... mmm.',
+    'Tienes ventaja, qué sueño.',
+    'Vas adelante, me despierto.',
+    'Ahora mandas tú... zzz.',
+  ],
+  ventajaPrimo: [
+    'Voy ganando yo, sin querer.',
+    'Mmm... voy un poco adelante.',
+    'Tengo ventaja... y sueño.',
+    'Por ahora mando yo.',
+  ],
+  parejo: [
+    'Estamos parejos... mmm.',
+    'Vamos iguales.',
+    'Nadie gana... por ahora.',
+    'Todo equilibrado... zzz.',
+  ],
 };

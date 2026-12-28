@@ -84,4 +84,40 @@ export const DIALOGOS = {
     '¡Otra partida! El entrenamiento no para.',
     '¡Vamos otra vez, compañero! ¿Listo?',
   ],
+  buena: [
+    '¡Buen levantamiento!',
+    '¡Esa tuvo fuerza!',
+    '¡Muy buena repetición!',
+    '¡Así se entrena!',
+  ],
+  neutra: [
+    'Jugada de calentamiento.',
+    'Trote suave, seguimos.',
+    'Una repetición normal.',
+    'Ritmo tranquilo.',
+  ],
+  floja: [
+    'Te faltó un poco de fuerza.',
+    'Había una más potente.',
+    'Esa repetición salió floja.',
+    'Un tropezón en la pista.',
+  ],
+  ventajaNino: [
+    '¡Vas ganando tú, campeón!',
+    '¡Tienes la ventaja!',
+    '¡Vas adelante en la carrera!',
+    '¡Tú levantas más hoy!',
+  ],
+  ventajaPrimo: [
+    'Voy ganando yo, ¡a remontar!',
+    'Llevo la delantera.',
+    'Tengo ventaja, queda partida.',
+    'Por ahora levanto más yo.',
+  ],
+  parejo: [
+    'Vamos codo a codo.',
+    'Fuerzas parejas.',
+    'Empate en la pista.',
+    'Los dos vamos iguales.',
+  ],
 };

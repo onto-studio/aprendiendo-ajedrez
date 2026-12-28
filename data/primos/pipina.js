@@ -84,4 +84,40 @@ export const DIALOGOS = {
     'Un buen científico repite sus pruebas. ¿Jugamos de nuevo?',
     '¿Una partida más? Preparo el laboratorio.',
   ],
+  buena: [
+    'Hipótesis: ¡buena jugada!',
+    'Experimento exitoso.',
+    'Muy bien razonado.',
+    'Los datos dicen: ¡excelente!',
+  ],
+  neutra: [
+    'Resultado neutro.',
+    'Sin cambios en el experimento.',
+    'Jugada estable.',
+    'Anoto: todo sigue igual.',
+  ],
+  floja: [
+    'Había una mejor fórmula.',
+    'El experimento bajó un poco.',
+    'Revisemos esa hipótesis.',
+    'Los datos dicen: algo floja.',
+  ],
+  ventajaNino: [
+    'Mis datos: vas ganando tú.',
+    'La ventaja es tuya.',
+    'Medición: estás adelante.',
+    'Comprobado: mandas tú.',
+  ],
+  ventajaPrimo: [
+    'Mis datos: voy ganando yo.',
+    'La ventaja es mía, por ahora.',
+    'Medición: voy adelante.',
+    'Comprobado: llevo ventaja.',
+  ],
+  parejo: [
+    'Balanza en equilibrio.',
+    'Medición: vamos parejos.',
+    'Empate según mis datos.',
+    'Nadie tiene ventaja.',
+  ],
 };

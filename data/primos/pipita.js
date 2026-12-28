@@ -72,4 +72,40 @@ export const DIALOGOS = {
     '¡Nuevo viaje! ¿Te animas a otra partida?',
     '¡A la aventura de nuevo! ¿Jugamos?',
   ],
+  buena: [
+    '¡Gran hallazgo!',
+    '¡Buen paso en la expedición!',
+    '¡Encontraste un atajo!',
+    '¡Valiente y certera!',
+  ],
+  neutra: [
+    'Seguimos explorando.',
+    'Camino llano.',
+    'Un paso tranquilo.',
+    'El mapa sigue igual.',
+  ],
+  floja: [
+    'Había un sendero mejor.',
+    'Te desviaste un poquito.',
+    'Ese paso resbaló.',
+    'Ojo con esa ruta.',
+  ],
+  ventajaNino: [
+    '¡Vas ganando la expedición!',
+    'El tesoro está de tu lado.',
+    '¡Llevas la ventaja!',
+    'Vas delante en el mapa.',
+  ],
+  ventajaPrimo: [
+    'Voy ganando, ¡alcánzame!',
+    'El tesoro está más cerca mío.',
+    'Tengo ventaja en la ruta.',
+    'Voy delante, por ahora.',
+  ],
+  parejo: [
+    'Vamos a la misma altura.',
+    'El tesoro espera: parejos.',
+    'Nadie va delante.',
+    'Expedición empatada.',
+  ],
 };

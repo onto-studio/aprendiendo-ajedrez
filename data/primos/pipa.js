@@ -84,4 +84,40 @@ export const DIALOGOS = {
     'Vamos otra vez. Esta vez quizá salga un arcoíris.',
     '¿Una más? Prometo que será bien colorida.',
   ],
+  buena: [
+    '¡Qué pincelada tan bonita!',
+    'Esa jugada tiene color.',
+    '¡Precioso trazo!',
+    'Me encanta cómo pintas.',
+  ],
+  neutra: [
+    'Un trazo suave.',
+    'Color tranquilo, seguimos.',
+    'Una pincelada sencilla.',
+    'El cuadro sigue igual.',
+  ],
+  floja: [
+    'Ese color quedó apagado.',
+    'Había un trazo más bonito.',
+    'Tu pincel tembló un poquito.',
+    'Se corrió un poco la pintura.',
+  ],
+  ventajaNino: [
+    'Tu color llena el cuadro: ganas.',
+    'Vas ganando tú, ¡qué bello!',
+    'Tienes ventaja en este lienzo.',
+    'Ahora brillas más que yo.',
+  ],
+  ventajaPrimo: [
+    'Voy ganando yo, por ahora.',
+    'Mi color cubre más el cuadro.',
+    'Tengo un poco de ventaja.',
+    'Mis piezas brillan más ahora.',
+  ],
+  parejo: [
+    'Mitad y mitad: vamos parejos.',
+    'Los dos colores empatan.',
+    'Cuadro equilibrado.',
+    'Vamos iguales.',
+  ],
 };

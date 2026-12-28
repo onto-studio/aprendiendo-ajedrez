@@ -84,4 +84,40 @@ export const DIALOGOS = {
     'Otra ronda, otra estación. ¿Te animas?',
     'La próxima vez traigo mejores herramientas. ¿Jugamos?',
   ],
+  buena: [
+    'Buena semilla.',
+    'Esa jugada florecerá.',
+    'Muy bien cultivado.',
+    'Echaste buenas raíces.',
+  ],
+  neutra: [
+    'El huerto sigue igual.',
+    'Una jugada serena.',
+    'Riego normal.',
+    'Todo crece sin cambios.',
+  ],
+  floja: [
+    'Había mejor tierra para eso.',
+    'Esa semilla quedó débil.',
+    'Faltó un poco de paciencia.',
+    'Tu huerto perdió una hojita.',
+  ],
+  ventajaNino: [
+    'Tu jardín florece: vas ganando.',
+    'La ventaja es tuya.',
+    'Tu cosecha va adelante.',
+    'Ahora mandas tú.',
+  ],
+  ventajaPrimo: [
+    'Mi huerto va un poco adelante.',
+    'Voy ganando, con paciencia.',
+    'La ventaja es mía, por ahora.',
+    'Mi cosecha crece más.',
+  ],
+  parejo: [
+    'Dos jardines parejos.',
+    'Equilibrio, como las estaciones.',
+    'Vamos iguales.',
+    'Nadie saca ventaja.',
+  ],
 };

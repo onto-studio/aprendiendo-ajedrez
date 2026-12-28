@@ -84,4 +84,40 @@ export const DIALOGOS = {
     '¡Vamos otra vez! ¡Me divertí un montón!',
     '¿Jugamos otra partida? ¡Yo ya puse las piezas!',
   ],
+  buena: [
+    '¡Qué buena, qué buena!',
+    '¡Sí, muy bien movida!',
+    '¡Me gustó un montón!',
+    '¡Eso estuvo genial!',
+  ],
+  neutra: [
+    'Jugada tranqui, ¡sigamos!',
+    'Ni fu ni fa, ¡me toca!',
+    'Una jugadita normal.',
+    '¡Ya moviste! Todo igual.',
+  ],
+  floja: [
+    '¡Uy! Había una mejor.',
+    'Mmm, esa te costó un poquito.',
+    '¡Ojito, que me ayudaste!',
+    'Esa quedó flojita.',
+  ],
+  ventajaNino: [
+    '¡Vas ganando tú, qué emoción!',
+    '¡Ahora mandas tú!',
+    '¡Estás arriba, sigue así!',
+    '¡Me llevas ventaja!',
+  ],
+  ventajaPrimo: [
+    '¡Voy ganando yo, pero falta!',
+    '¡Por ahora voy adelante!',
+    '¡Tengo ventaja, a remontar!',
+    '¡Ahora mando yo un ratito!',
+  ],
+  parejo: [
+    '¡Estamos parejitos!',
+    '¡Vamos igual, igual!',
+    '¡Nadie va adelante todavía!',
+    '¡Empate por ahora!',
+  ],
 };

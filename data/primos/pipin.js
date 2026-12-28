@@ -84,4 +84,40 @@ export const DIALOGOS = {
     '¿Una revancha? Me gusta el trabajo bien hecho.',
     'Otra partida, otro plano. ¿Te animas?',
   ],
+  buena: [
+    'Plano impecable.',
+    'Muy buena construcción.',
+    'Medida exacta.',
+    'Excelente cimiento.',
+  ],
+  neutra: [
+    'La obra sigue igual.',
+    'Ladrillo normal.',
+    'Sin cambios en el plano.',
+    'Jugada ordenada.',
+  ],
+  floja: [
+    'Esa medida quedó corta.',
+    'Había un plano mejor.',
+    'Se movió un ladrillo.',
+    'Revisa ese cimiento.',
+  ],
+  ventajaNino: [
+    'Tu edificio va más alto: ganas.',
+    'La ventaja es tuya.',
+    'Vas adelante en la obra.',
+    'Tus cimientos mandan ahora.',
+  ],
+  ventajaPrimo: [
+    'Mi edificio va más alto.',
+    'Voy ganando, según mis medidas.',
+    'La ventaja es mía, por ahora.',
+    'Mi obra va adelantada.',
+  ],
+  parejo: [
+    'Alturas iguales: parejos.',
+    'Todo en equilibrio.',
+    'Vamos iguales.',
+    'Nadie saca ventaja.',
+  ],
 };

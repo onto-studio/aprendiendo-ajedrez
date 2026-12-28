@@ -1,5 +1,5 @@
 // El juez: mide qué tan buena fue una jugada del niño comparándola con la mejor que veía Stockfish.
-// Sirve solo para que el primo comente ("qué jugada tan buena", "cuidado con tu rey"); nunca para castigar ni puntuar.
+// Sirve solo para que el primo comente ("qué jugada tan buena", "vas ganando tú"); nunca para castigar ni puntuar.
 import { Chess } from '../vendor/chess.js';
 import { puntaje } from './uci.js';
 
@@ -26,7 +26,8 @@ function aplicar(fen, uci) {
 /**
  * @param {{buscar:Function}} motor  un MotorUci (o uno falso en las pruebas)
  * @param {{fenAntes:string, jugada:string, profundidad?:number, tiempoMs?:number}} p  `jugada` en uci ("e2e4")
- * @returns {Promise<{perdida:number, mejor:string|null, tipo:'muyBuena'|'normal'|'floja'|'muyMala'}>}
+ * @returns {Promise<{perdida:number, mejor:string|null, ventaja?:number, tipo:'muyBuena'|'normal'|'floja'|'muyMala'}>}
+ *   `ventaja`: cómo queda la posición tras la jugada, en centésimas de peón a favor de quien la hizo
  */
 export async function juzgarJugada(motor, { fenAntes, jugada, profundidad = 10, tiempoMs = 500 }) {
   const { lineas } = await motor.buscar({ fen: fenAntes, profundidad, tiempoMs, multipv: 2 });
@@ -59,5 +60,5 @@ export async function juzgarJugada(motor, { fenAntes, jugada, profundidad = 10, 
   if (perdida >= UMBRALES.muyMala) tipo = 'muyMala';
   else if (perdida >= UMBRALES.floja) tipo = 'floja';
   else if (esMate || (perdida <= UMBRALES.casiMejor && unica)) tipo = 'muyBuena';
-  return { perdida, mejor: mejor.uci, tipo };
+  return { perdida, mejor: mejor.uci, tipo, ventaja: jugado };
 }
