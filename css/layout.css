@@ -99,3 +99,13 @@
 /* El mapa se desplaza con la rueda o el dedo: la barra blanca no hace falta. */
 .mapa { scrollbar-width: none; }
 .mapa::-webkit-scrollbar { display: none; }
+
+/* La lección en el computador: la columna del tablero mide lo que puede medir el tablero (lo limita el alto),
+   y Capi con sus botones queda pegado a él. Lo que sobra de ancho se reparte a los dos costados; la barra sigue de lado a lado. */
+@media (min-aspect-ratio: 11/10) and (min-height: 481px) {
+  .app[data-pantalla="leccion"] {
+    grid-template-columns: 1fr minmax(0, calc(100dvh - 100px)) clamp(270px, 30vw, 400px) 1fr;
+    grid-template-areas: "barra barra barra barra" ". escena guia ." ". escena nav .";
+    column-gap: 8px;
+  }
+}
