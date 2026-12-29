@@ -1730,6 +1730,1163 @@ export const INDICE = {
       "s40-e8"
     ]
   },
+  "f01": {
+    "estrellas": [
+      "f01-e1",
+      "f01-e2",
+      "f01-e3",
+      "f01-linea",
+      "f01-partida-dificil"
+    ],
+    "ejercicios": [
+      "f01-e1",
+      "f01-e2",
+      "f01-e3"
+    ]
+  },
+  "f02": {
+    "estrellas": [
+      "f02-e1",
+      "f02-e2",
+      "f02-linea",
+      "f02-partida-dificil"
+    ],
+    "ejercicios": [
+      "f02-e1",
+      "f02-e2"
+    ]
+  },
+  "f03": {
+    "estrellas": [
+      "f03-e1",
+      "f03-linea",
+      "f03-partida-dificil"
+    ],
+    "ejercicios": [
+      "f03-e1"
+    ]
+  },
+  "f04": {
+    "estrellas": [
+      "f04-e1",
+      "f04-partida-dificil"
+    ],
+    "ejercicios": [
+      "f04-e1"
+    ]
+  },
+  "f05": {
+    "estrellas": [
+      "f05-e1",
+      "f05-e2",
+      "f05-e3",
+      "f05-linea",
+      "f05-partida-dificil"
+    ],
+    "ejercicios": [
+      "f05-e1",
+      "f05-e2",
+      "f05-e3"
+    ]
+  },
+  "f06": {
+    "estrellas": [
+      "f06-e1",
+      "f06-linea",
+      "f06-partida-dificil"
+    ],
+    "ejercicios": [
+      "f06-e1"
+    ]
+  },
+  "f07": {
+    "estrellas": [
+      "f07-e1",
+      "f07-linea",
+      "f07-partida-dificil"
+    ],
+    "ejercicios": [
+      "f07-e1"
+    ]
+  },
+  "f08": {
+    "estrellas": [
+      "f08-e1",
+      "f08-e2",
+      "f08-e3",
+      "f08-linea",
+      "f08-partida-dificil"
+    ],
+    "ejercicios": [
+      "f08-e1",
+      "f08-e2",
+      "f08-e3"
+    ]
+  },
+  "f09": {
+    "estrellas": [
+      "f09-e1",
+      "f09-partida-dificil"
+    ],
+    "ejercicios": [
+      "f09-e1"
+    ]
+  },
+  "f10": {
+    "estrellas": [
+      "f10-e1",
+      "f10-e2",
+      "f10-linea",
+      "f10-partida-dificil"
+    ],
+    "ejercicios": [
+      "f10-e1",
+      "f10-e2"
+    ]
+  },
+  "f11": {
+    "estrellas": [
+      "f11-e1",
+      "f11-e2",
+      "f11-linea",
+      "f11-partida-dificil"
+    ],
+    "ejercicios": [
+      "f11-e1",
+      "f11-e2"
+    ]
+  },
+  "f12": {
+    "estrellas": [
+      "f12-e1",
+      "f12-e2",
+      "f12-e3",
+      "f12-linea",
+      "f12-partida-dificil"
+    ],
+    "ejercicios": [
+      "f12-e1",
+      "f12-e2",
+      "f12-e3"
+    ]
+  },
+  "f13": {
+    "estrellas": [
+      "f13-e1",
+      "f13-e2",
+      "f13-e3",
+      "f13-linea",
+      "f13-partida-dificil"
+    ],
+    "ejercicios": [
+      "f13-e1",
+      "f13-e2",
+      "f13-e3"
+    ]
+  },
+  "f14": {
+    "estrellas": [
+      "f14-e1",
+      "f14-partida-dificil"
+    ],
+    "ejercicios": [
+      "f14-e1"
+    ]
+  },
+  "f15": {
+    "estrellas": [
+      "f15-e1",
+      "f15-e2",
+      "f15-linea",
+      "f15-partida-dificil"
+    ],
+    "ejercicios": [
+      "f15-e1",
+      "f15-e2"
+    ]
+  },
+  "f16": {
+    "estrellas": [
+      "f16-e1",
+      "f16-linea",
+      "f16-partida-dificil"
+    ],
+    "ejercicios": [
+      "f16-e1"
+    ]
+  },
+  "f17": {
+    "estrellas": [
+      "f17-e1",
+      "f17-e2",
+      "f17-linea",
+      "f17-partida-dificil"
+    ],
+    "ejercicios": [
+      "f17-e1",
+      "f17-e2"
+    ]
+  },
+  "f18": {
+    "estrellas": [
+      "f18-e1",
+      "f18-e2",
+      "f18-linea",
+      "f18-partida-dificil"
+    ],
+    "ejercicios": [
+      "f18-e1",
+      "f18-e2"
+    ]
+  },
+  "f19": {
+    "estrellas": [
+      "f19-e1",
+      "f19-linea",
+      "f19-partida-dificil"
+    ],
+    "ejercicios": [
+      "f19-e1"
+    ]
+  },
+  "f20": {
+    "estrellas": [
+      "f20-e1",
+      "f20-e2",
+      "f20-linea",
+      "f20-partida-dificil"
+    ],
+    "ejercicios": [
+      "f20-e1",
+      "f20-e2"
+    ]
+  },
+  "f21": {
+    "estrellas": [
+      "f21-e1",
+      "f21-e2",
+      "f21-e3",
+      "f21-linea",
+      "f21-partida-dificil"
+    ],
+    "ejercicios": [
+      "f21-e1",
+      "f21-e2",
+      "f21-e3"
+    ]
+  },
+  "f22": {
+    "estrellas": [
+      "f22-e1",
+      "f22-linea",
+      "f22-partida-dificil"
+    ],
+    "ejercicios": [
+      "f22-e1"
+    ]
+  },
+  "f23": {
+    "estrellas": [
+      "f23-e1",
+      "f23-linea",
+      "f23-partida-dificil"
+    ],
+    "ejercicios": [
+      "f23-e1"
+    ]
+  },
+  "f24": {
+    "estrellas": [
+      "f24-e1",
+      "f24-linea",
+      "f24-partida-dificil"
+    ],
+    "ejercicios": [
+      "f24-e1"
+    ]
+  },
+  "f25": {
+    "estrellas": [
+      "f25-e1",
+      "f25-e2",
+      "f25-e3",
+      "f25-linea",
+      "f25-partida-dificil"
+    ],
+    "ejercicios": [
+      "f25-e1",
+      "f25-e2",
+      "f25-e3"
+    ]
+  },
+  "f26": {
+    "estrellas": [
+      "f26-e1",
+      "f26-e2",
+      "f26-e3",
+      "f26-linea",
+      "f26-partida-dificil"
+    ],
+    "ejercicios": [
+      "f26-e1",
+      "f26-e2",
+      "f26-e3"
+    ]
+  },
+  "f27": {
+    "estrellas": [
+      "f27-e1",
+      "f27-e2",
+      "f27-e3",
+      "f27-linea",
+      "f27-partida-dificil"
+    ],
+    "ejercicios": [
+      "f27-e1",
+      "f27-e2",
+      "f27-e3"
+    ]
+  },
+  "f28": {
+    "estrellas": [
+      "f28-e1",
+      "f28-linea",
+      "f28-partida-dificil"
+    ],
+    "ejercicios": [
+      "f28-e1"
+    ]
+  },
+  "f29": {
+    "estrellas": [
+      "f29-e1",
+      "f29-linea",
+      "f29-partida-dificil"
+    ],
+    "ejercicios": [
+      "f29-e1"
+    ]
+  },
+  "f30": {
+    "estrellas": [
+      "f30-e1",
+      "f30-linea",
+      "f30-partida-dificil"
+    ],
+    "ejercicios": [
+      "f30-e1"
+    ]
+  },
+  "f31": {
+    "estrellas": [
+      "f31-e1",
+      "f31-linea",
+      "f31-partida-dificil"
+    ],
+    "ejercicios": [
+      "f31-e1"
+    ]
+  },
+  "f32": {
+    "estrellas": [
+      "f32-e1",
+      "f32-e2",
+      "f32-e3",
+      "f32-linea",
+      "f32-partida-dificil"
+    ],
+    "ejercicios": [
+      "f32-e1",
+      "f32-e2",
+      "f32-e3"
+    ]
+  },
+  "f33": {
+    "estrellas": [
+      "f33-e1",
+      "f33-e2",
+      "f33-linea",
+      "f33-partida-dificil"
+    ],
+    "ejercicios": [
+      "f33-e1",
+      "f33-e2"
+    ]
+  },
+  "f34": {
+    "estrellas": [
+      "f34-e1",
+      "f34-linea",
+      "f34-partida-dificil"
+    ],
+    "ejercicios": [
+      "f34-e1"
+    ]
+  },
+  "f35": {
+    "estrellas": [
+      "f35-e1",
+      "f35-linea",
+      "f35-partida-dificil"
+    ],
+    "ejercicios": [
+      "f35-e1"
+    ]
+  },
+  "f36": {
+    "estrellas": [
+      "f36-e1",
+      "f36-e2",
+      "f36-linea",
+      "f36-partida-dificil"
+    ],
+    "ejercicios": [
+      "f36-e1",
+      "f36-e2"
+    ]
+  },
+  "f37": {
+    "estrellas": [
+      "f37-e1",
+      "f37-e2",
+      "f37-e3",
+      "f37-linea",
+      "f37-partida-dificil"
+    ],
+    "ejercicios": [
+      "f37-e1",
+      "f37-e2",
+      "f37-e3"
+    ]
+  },
+  "f38": {
+    "estrellas": [
+      "f38-e1",
+      "f38-e2",
+      "f38-e3",
+      "f38-linea",
+      "f38-partida-dificil"
+    ],
+    "ejercicios": [
+      "f38-e1",
+      "f38-e2",
+      "f38-e3"
+    ]
+  },
+  "f39": {
+    "estrellas": [
+      "f39-e1",
+      "f39-linea",
+      "f39-partida-dificil"
+    ],
+    "ejercicios": [
+      "f39-e1"
+    ]
+  },
+  "f40": {
+    "estrellas": [
+      "f40-e1",
+      "f40-linea",
+      "f40-partida-dificil"
+    ],
+    "ejercicios": [
+      "f40-e1"
+    ]
+  },
+  "f41": {
+    "estrellas": [
+      "f41-e1",
+      "f41-linea",
+      "f41-partida-dificil"
+    ],
+    "ejercicios": [
+      "f41-e1"
+    ]
+  },
+  "f42": {
+    "estrellas": [
+      "f42-e1",
+      "f42-linea",
+      "f42-partida-dificil"
+    ],
+    "ejercicios": [
+      "f42-e1"
+    ]
+  },
+  "f43": {
+    "estrellas": [
+      "f43-e1",
+      "f43-linea",
+      "f43-partida-dificil"
+    ],
+    "ejercicios": [
+      "f43-e1"
+    ]
+  },
+  "f44": {
+    "estrellas": [
+      "f44-e1",
+      "f44-linea",
+      "f44-partida-dificil"
+    ],
+    "ejercicios": [
+      "f44-e1"
+    ]
+  },
+  "f45": {
+    "estrellas": [
+      "f45-e1",
+      "f45-linea",
+      "f45-partida-dificil"
+    ],
+    "ejercicios": [
+      "f45-e1"
+    ]
+  },
+  "f46": {
+    "estrellas": [
+      "f46-e1",
+      "f46-linea",
+      "f46-partida-dificil"
+    ],
+    "ejercicios": [
+      "f46-e1"
+    ]
+  },
+  "f47": {
+    "estrellas": [
+      "f47-e1",
+      "f47-e2",
+      "f47-e3",
+      "f47-linea",
+      "f47-partida-dificil"
+    ],
+    "ejercicios": [
+      "f47-e1",
+      "f47-e2",
+      "f47-e3"
+    ]
+  },
+  "f48": {
+    "estrellas": [
+      "f48-e1",
+      "f48-linea",
+      "f48-partida-dificil"
+    ],
+    "ejercicios": [
+      "f48-e1"
+    ]
+  },
+  "f49": {
+    "estrellas": [
+      "f49-e1",
+      "f49-linea",
+      "f49-partida-dificil"
+    ],
+    "ejercicios": [
+      "f49-e1"
+    ]
+  },
+  "f50": {
+    "estrellas": [
+      "f50-e1",
+      "f50-e2",
+      "f50-e3",
+      "f50-linea",
+      "f50-partida-dificil"
+    ],
+    "ejercicios": [
+      "f50-e1",
+      "f50-e2",
+      "f50-e3"
+    ]
+  },
+  "f51": {
+    "estrellas": [
+      "f51-e1",
+      "f51-linea",
+      "f51-partida-dificil"
+    ],
+    "ejercicios": [
+      "f51-e1"
+    ]
+  },
+  "f52": {
+    "estrellas": [
+      "f52-e1",
+      "f52-e2",
+      "f52-linea",
+      "f52-partida-dificil"
+    ],
+    "ejercicios": [
+      "f52-e1",
+      "f52-e2"
+    ]
+  },
+  "f53": {
+    "estrellas": [
+      "f53-e1",
+      "f53-linea",
+      "f53-partida-dificil"
+    ],
+    "ejercicios": [
+      "f53-e1"
+    ]
+  },
+  "f54": {
+    "estrellas": [
+      "f54-e1",
+      "f54-e2",
+      "f54-e3",
+      "f54-linea",
+      "f54-partida-dificil"
+    ],
+    "ejercicios": [
+      "f54-e1",
+      "f54-e2",
+      "f54-e3"
+    ]
+  },
+  "f55": {
+    "estrellas": [
+      "f55-e1",
+      "f55-linea",
+      "f55-partida-dificil"
+    ],
+    "ejercicios": [
+      "f55-e1"
+    ]
+  },
+  "f56": {
+    "estrellas": [
+      "f56-e1",
+      "f56-e2",
+      "f56-e3",
+      "f56-linea",
+      "f56-partida-dificil"
+    ],
+    "ejercicios": [
+      "f56-e1",
+      "f56-e2",
+      "f56-e3"
+    ]
+  },
+  "f57": {
+    "estrellas": [
+      "f57-e1",
+      "f57-linea",
+      "f57-partida-dificil"
+    ],
+    "ejercicios": [
+      "f57-e1"
+    ]
+  },
+  "f58": {
+    "estrellas": [
+      "f58-e1",
+      "f58-linea",
+      "f58-partida-dificil"
+    ],
+    "ejercicios": [
+      "f58-e1"
+    ]
+  },
+  "f59": {
+    "estrellas": [
+      "f59-e1",
+      "f59-e2",
+      "f59-e3",
+      "f59-linea",
+      "f59-partida-dificil"
+    ],
+    "ejercicios": [
+      "f59-e1",
+      "f59-e2",
+      "f59-e3"
+    ]
+  },
+  "f60": {
+    "estrellas": [
+      "f60-e1",
+      "f60-linea",
+      "f60-partida-dificil"
+    ],
+    "ejercicios": [
+      "f60-e1"
+    ]
+  },
+  "f61": {
+    "estrellas": [
+      "f61-e1",
+      "f61-linea",
+      "f61-partida-dificil"
+    ],
+    "ejercicios": [
+      "f61-e1"
+    ]
+  },
+  "f62": {
+    "estrellas": [
+      "f62-e1",
+      "f62-e2",
+      "f62-e3",
+      "f62-linea",
+      "f62-partida-dificil"
+    ],
+    "ejercicios": [
+      "f62-e1",
+      "f62-e2",
+      "f62-e3"
+    ]
+  },
+  "f63": {
+    "estrellas": [
+      "f63-e1",
+      "f63-e2",
+      "f63-linea",
+      "f63-partida-dificil"
+    ],
+    "ejercicios": [
+      "f63-e1",
+      "f63-e2"
+    ]
+  },
+  "f64": {
+    "estrellas": [
+      "f64-e1",
+      "f64-linea",
+      "f64-partida-dificil"
+    ],
+    "ejercicios": [
+      "f64-e1"
+    ]
+  },
+  "f65": {
+    "estrellas": [
+      "f65-e1",
+      "f65-e2",
+      "f65-linea",
+      "f65-partida-dificil"
+    ],
+    "ejercicios": [
+      "f65-e1",
+      "f65-e2"
+    ]
+  },
+  "f66": {
+    "estrellas": [
+      "f66-e1",
+      "f66-e2",
+      "f66-e3",
+      "f66-linea",
+      "f66-partida-dificil"
+    ],
+    "ejercicios": [
+      "f66-e1",
+      "f66-e2",
+      "f66-e3"
+    ]
+  },
+  "f67": {
+    "estrellas": [
+      "f67-e1",
+      "f67-e2",
+      "f67-e3",
+      "f67-linea",
+      "f67-partida-dificil"
+    ],
+    "ejercicios": [
+      "f67-e1",
+      "f67-e2",
+      "f67-e3"
+    ]
+  },
+  "f68": {
+    "estrellas": [
+      "f68-e1",
+      "f68-e2",
+      "f68-e3",
+      "f68-linea",
+      "f68-partida-dificil"
+    ],
+    "ejercicios": [
+      "f68-e1",
+      "f68-e2",
+      "f68-e3"
+    ]
+  },
+  "f69": {
+    "estrellas": [
+      "f69-e1",
+      "f69-linea",
+      "f69-partida-dificil"
+    ],
+    "ejercicios": [
+      "f69-e1"
+    ]
+  },
+  "f70": {
+    "estrellas": [
+      "f70-e1",
+      "f70-linea",
+      "f70-partida-dificil"
+    ],
+    "ejercicios": [
+      "f70-e1"
+    ]
+  },
+  "f71": {
+    "estrellas": [
+      "f71-e1",
+      "f71-linea",
+      "f71-partida-dificil"
+    ],
+    "ejercicios": [
+      "f71-e1"
+    ]
+  },
+  "f72": {
+    "estrellas": [
+      "f72-e1",
+      "f72-linea",
+      "f72-partida-dificil"
+    ],
+    "ejercicios": [
+      "f72-e1"
+    ]
+  },
+  "f73": {
+    "estrellas": [
+      "f73-e1",
+      "f73-linea",
+      "f73-partida-dificil"
+    ],
+    "ejercicios": [
+      "f73-e1"
+    ]
+  },
+  "f74": {
+    "estrellas": [
+      "f74-e1",
+      "f74-linea",
+      "f74-partida-dificil"
+    ],
+    "ejercicios": [
+      "f74-e1"
+    ]
+  },
+  "f75": {
+    "estrellas": [
+      "f75-e1",
+      "f75-linea",
+      "f75-partida-dificil"
+    ],
+    "ejercicios": [
+      "f75-e1"
+    ]
+  },
+  "f76": {
+    "estrellas": [
+      "f76-e1",
+      "f76-e2",
+      "f76-e3",
+      "f76-linea",
+      "f76-partida-dificil"
+    ],
+    "ejercicios": [
+      "f76-e1",
+      "f76-e2",
+      "f76-e3"
+    ]
+  },
+  "f77": {
+    "estrellas": [
+      "f77-e1",
+      "f77-e2",
+      "f77-e3",
+      "f77-linea",
+      "f77-partida-dificil"
+    ],
+    "ejercicios": [
+      "f77-e1",
+      "f77-e2",
+      "f77-e3"
+    ]
+  },
+  "f78": {
+    "estrellas": [
+      "f78-e1",
+      "f78-e2",
+      "f78-linea",
+      "f78-partida-dificil"
+    ],
+    "ejercicios": [
+      "f78-e1",
+      "f78-e2"
+    ]
+  },
+  "f79": {
+    "estrellas": [
+      "f79-e1",
+      "f79-e2",
+      "f79-e3",
+      "f79-linea",
+      "f79-partida-dificil"
+    ],
+    "ejercicios": [
+      "f79-e1",
+      "f79-e2",
+      "f79-e3"
+    ]
+  },
+  "f80": {
+    "estrellas": [
+      "f80-e1",
+      "f80-e2",
+      "f80-e3",
+      "f80-linea",
+      "f80-partida-dificil"
+    ],
+    "ejercicios": [
+      "f80-e1",
+      "f80-e2",
+      "f80-e3"
+    ]
+  },
+  "f81": {
+    "estrellas": [
+      "f81-e1",
+      "f81-e2",
+      "f81-e3",
+      "f81-linea",
+      "f81-partida-dificil"
+    ],
+    "ejercicios": [
+      "f81-e1",
+      "f81-e2",
+      "f81-e3"
+    ]
+  },
+  "f82": {
+    "estrellas": [
+      "f82-e1",
+      "f82-e2",
+      "f82-e3",
+      "f82-linea",
+      "f82-partida-dificil"
+    ],
+    "ejercicios": [
+      "f82-e1",
+      "f82-e2",
+      "f82-e3"
+    ]
+  },
+  "f83": {
+    "estrellas": [
+      "f83-e1",
+      "f83-e2",
+      "f83-linea",
+      "f83-partida-dificil"
+    ],
+    "ejercicios": [
+      "f83-e1",
+      "f83-e2"
+    ]
+  },
+  "f84": {
+    "estrellas": [
+      "f84-e1",
+      "f84-linea",
+      "f84-partida-dificil"
+    ],
+    "ejercicios": [
+      "f84-e1"
+    ]
+  },
+  "f85": {
+    "estrellas": [
+      "f85-e1",
+      "f85-e2",
+      "f85-linea",
+      "f85-partida-dificil"
+    ],
+    "ejercicios": [
+      "f85-e1",
+      "f85-e2"
+    ]
+  },
+  "f86": {
+    "estrellas": [
+      "f86-e1",
+      "f86-linea",
+      "f86-partida-dificil"
+    ],
+    "ejercicios": [
+      "f86-e1"
+    ]
+  },
+  "f87": {
+    "estrellas": [
+      "f87-e1",
+      "f87-e2",
+      "f87-e3",
+      "f87-linea",
+      "f87-partida-dificil"
+    ],
+    "ejercicios": [
+      "f87-e1",
+      "f87-e2",
+      "f87-e3"
+    ]
+  },
+  "f88": {
+    "estrellas": [
+      "f88-e1",
+      "f88-e2",
+      "f88-e3",
+      "f88-linea",
+      "f88-partida-dificil"
+    ],
+    "ejercicios": [
+      "f88-e1",
+      "f88-e2",
+      "f88-e3"
+    ]
+  },
+  "f89": {
+    "estrellas": [
+      "f89-e1",
+      "f89-e2",
+      "f89-e3",
+      "f89-linea",
+      "f89-partida-dificil"
+    ],
+    "ejercicios": [
+      "f89-e1",
+      "f89-e2",
+      "f89-e3"
+    ]
+  },
+  "f90": {
+    "estrellas": [
+      "f90-e1",
+      "f90-linea",
+      "f90-partida-dificil"
+    ],
+    "ejercicios": [
+      "f90-e1"
+    ]
+  },
+  "f91": {
+    "estrellas": [
+      "f91-e1",
+      "f91-e2",
+      "f91-e3",
+      "f91-linea",
+      "f91-partida-dificil"
+    ],
+    "ejercicios": [
+      "f91-e1",
+      "f91-e2",
+      "f91-e3"
+    ]
+  },
+  "f92": {
+    "estrellas": [
+      "f92-e1",
+      "f92-e2",
+      "f92-e3",
+      "f92-linea",
+      "f92-partida-dificil"
+    ],
+    "ejercicios": [
+      "f92-e1",
+      "f92-e2",
+      "f92-e3"
+    ]
+  },
+  "f93": {
+    "estrellas": [
+      "f93-e1",
+      "f93-linea",
+      "f93-partida-dificil"
+    ],
+    "ejercicios": [
+      "f93-e1"
+    ]
+  },
+  "f94": {
+    "estrellas": [
+      "f94-e1",
+      "f94-e2",
+      "f94-linea",
+      "f94-partida-dificil"
+    ],
+    "ejercicios": [
+      "f94-e1",
+      "f94-e2"
+    ]
+  },
+  "f95": {
+    "estrellas": [
+      "f95-e1",
+      "f95-linea",
+      "f95-partida-dificil"
+    ],
+    "ejercicios": [
+      "f95-e1"
+    ]
+  },
+  "f96": {
+    "estrellas": [
+      "f96-e1",
+      "f96-linea",
+      "f96-partida-dificil"
+    ],
+    "ejercicios": [
+      "f96-e1"
+    ]
+  },
+  "f97": {
+    "estrellas": [
+      "f97-e1",
+      "f97-linea",
+      "f97-partida-dificil"
+    ],
+    "ejercicios": [
+      "f97-e1"
+    ]
+  },
+  "f98": {
+    "estrellas": [
+      "f98-e1",
+      "f98-linea",
+      "f98-partida-dificil"
+    ],
+    "ejercicios": [
+      "f98-e1"
+    ]
+  },
+  "f99": {
+    "estrellas": [
+      "f99-e1",
+      "f99-linea",
+      "f99-partida-dificil"
+    ],
+    "ejercicios": [
+      "f99-e1"
+    ]
+  },
+  "f100": {
+    "estrellas": [
+      "f100-e1",
+      "f100-linea",
+      "f100-partida-dificil"
+    ],
+    "ejercicios": [
+      "f100-e1"
+    ]
+  },
   "t01": {
     "estrellas": [
       "t01-e1",

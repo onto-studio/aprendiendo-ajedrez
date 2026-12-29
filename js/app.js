@@ -66,7 +66,7 @@ async function abrirPantalla() {
   if (herramienta) return abrirHerramienta(herramienta[1]);
   const zona = location.hash.match(/^#\/mapa\/([a-z]+)$/);
   if (zona) return mostrarMapa(app, zona[1]);
-  const pedida = location.hash.match(/^#\/leccion\/([a-z]\d\d)$/);
+  const pedida = location.hash.match(/^#\/leccion\/([a-z]\d{2,3})$/);
   if (!pedida) return mostrarMapa(app);
   const leccion = await mostrarLeccion(app, pedida[1]);
   if (!leccion) irAlMapa();
