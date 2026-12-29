@@ -24,7 +24,7 @@ const llega = (id, fen, pieza, destino, enunciado, explicacion, pistas = {}, ext
 
 export default {
   id: 'u15',
-  numero: 22,
+  numero: 25,
   titulo: 'La gran partida',
   diapositivas: [
     {

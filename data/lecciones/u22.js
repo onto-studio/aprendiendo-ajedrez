@@ -6,7 +6,7 @@
 
 export default {
   id: 'u22',
-  numero: 21,
+  numero: 24,
   titulo: 'Tu primer torneo',
   diapositivas: [
     {

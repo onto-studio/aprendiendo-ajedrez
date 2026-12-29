@@ -6,7 +6,7 @@
 
 export default {
   id: 'u21',
-  numero: 18,
+  numero: 21,
   titulo: 'Leer y anotar jugadas',
   diapositivas: [
     { tipo: 'portada', titulo: 'Leer y anotar', texto: 'Las jugadas se pueden escribir. ¡Así guardas tus partidas!', estado: 'contento' },
