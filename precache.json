@@ -1,5 +1,5 @@
 {
-  "version": "e37a7418792e",
+  "version": "540126c522e6",
   "archivos": [
     "assets/accesorios/antifaz-cabeza.png",
     "assets/accesorios/antorcha-delante.png",
@@ -440,6 +440,7 @@
     "js/presentacion/teclas.js",
     "js/primos/archivos.js",
     "js/primos/capacidades.js",
+    "js/primos/codigo-flechas.js",
     "js/primos/comentarista.js",
     "js/primos/desbloqueo.js",
     "js/primos/descarga.js",

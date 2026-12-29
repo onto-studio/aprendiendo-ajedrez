@@ -6,6 +6,7 @@ const plural = (n, uno, varios) => `${n} ${n === 1 ? uno : varios}`;
 export const TEXTOS_PRIMOS = {
   nav: 'Primos',
   titulo: 'Los primos de Capi',
+  codigoSecreto: '¡Encontraste el código secreto! Ya están todos mis primos.',
   saludoPipo: 'Mis primos quieren jugar contigo. Cada uno juega a su manera. ¡Elige uno!',
   saludoVacio: 'Mis primos están esperando. Se desbloquean al terminar islas. ¡Tú puedes!',
   tarjetaAria: (nombre, elo, record) => `${nombre}, nivel ${elo}. ${record}`,

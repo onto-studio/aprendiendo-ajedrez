@@ -154,6 +154,12 @@ export class Almacen {
     this.#guardar();
   }
 
+  /** El código de flechas: quedan todos libres, sin celebrar uno por uno. */
+  liberarPrimos(ids) {
+    this.perfil.primos.todos = true;
+    this.avisarPrimos(ids);
+  }
+
   /**
    * Anota una partida contra un primo y actualiza el Elo estimado. Rendirse no cuenta: abandonar no castiga.
    * @param {'gana'|'tablas'|'pierde'} resultado  desde el punto de vista del niño

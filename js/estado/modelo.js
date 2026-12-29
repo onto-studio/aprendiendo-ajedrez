@@ -40,7 +40,9 @@ export function limpiarPrimos(crudo) {
     }
   }
   const elo = crudo.eloNino;
-  return { avisados, record, eloNino: typeof elo === 'number' && Number.isFinite(elo) ? acotarElo(Math.round(elo)) : base.eloNino };
+  const limpio = { avisados, record, eloNino: typeof elo === 'number' && Number.isFinite(elo) ? acotarElo(Math.round(elo)) : base.eloNino };
+  if (crudo.todos === true) limpio.todos = true; // el código de flechas
+  return limpio;
 }
 
 export const perfilNuevo = (id, nombre = NOMBRE_INICIAL, avatar = AVATARES_PERFIL[0]) => ({

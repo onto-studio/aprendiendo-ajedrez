@@ -10,13 +10,14 @@ export const MAX_NOTA_TACTICAS = 18; // 6 islas de Tácticas x 3 estrellas
  */
 export const estadoDeDesbloqueo = (perfil, { profesor = false, notasTacticas = 0 } = {}) => ({
   profesor,
+  todos: perfil.primos?.todos === true, // usó el código de flechas
   notasTacticas,
   completas: new Set(perfil.unidadesCompletas ?? []),
   victorias: Object.fromEntries(Object.entries(perfil.primos?.record ?? {}).map(([id, r]) => [id, r.ganadas ?? 0])),
 });
 
 export function estaDesbloqueado(primo, estado) {
-  if (estado.profesor) return true;
+  if (estado.profesor || estado.todos) return true;
   const { unidad, tacticas, victoriaSobre } = primo.desbloqueo;
   if (unidad && !estado.completas.has(unidad)) return false;
   if (tacticas !== undefined && estado.notasTacticas < tacticas) return false;

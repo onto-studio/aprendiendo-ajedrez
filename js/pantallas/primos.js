@@ -5,12 +5,13 @@ import { icono } from '../ui/iconos.js';
 import { botonAccion } from '../ui/botones.js';
 import { Avatar } from '../avatar/avatar.js';
 import { crearCajaTablero } from '../presentacion/cajaTablero.js';
-import { cargarDialogos, primoPorId, rutaDeCara } from '../../data/primos.js';
+import { PRIMOS, cargarDialogos, primoPorId, rutaDeCara } from '../../data/primos.js';
 import { esperarControlDelServiceWorker, estaAislada } from '../primos/capacidades.js';
 import { registrarYa } from '../pwa.js';
 import { GestorMotores, TOTAL_MAIA_MB } from '../primos/motores.js';
 import { crearSesionPrimo, registrarFinal } from '../primos/partida-primo.js';
 import { progresoDePrimos } from '../primos/progreso-primos.js';
+import { crearDetector, flechaDeDesliz, flechaDeTecla } from '../primos/codigo-flechas.js';
 import { condicionDe, crearCelebracion, crearSala } from './primos-lobby.js';
 import { TEXTOS_PRIMOS as T } from '../textos/primos.js';
 
@@ -84,6 +85,25 @@ export async function mostrarPrimos(app) {
     avatar.decir(T.quiereJugar(primo.nombre), { estado: 'celebrando' });
     celebracion.boton.focus();
   }
+
+  // ---------- el código secreto: flechas (o deslizar el dedo) en la sala ----------
+  const detectar = crearDetector();
+  async function flecha(direccion) {
+    if (!direccion || !el.querySelector('.primos-sala') || !detectar(direccion)) return;
+    almacen.liberarPrimos(PRIMOS.map((p) => p.id));
+    sonido.reproducir('medalla');
+    await sala();
+    if (!destruida) avatar.decir(T.codigoSecreto, { estado: 'celebrando' });
+  }
+  const alTeclear = (ev) => flecha(flechaDeTecla(ev));
+  let inicioDedo = null;
+  window.addEventListener('keydown', alTeclear);
+  el.addEventListener('touchstart', (ev) => { inicioDedo = ev.touches.length === 1 ? ev.touches[0] : null; }, { passive: true });
+  el.addEventListener('touchend', (ev) => {
+    const fin = ev.changedTouches[0];
+    if (inicioDedo) flecha(flechaDeDesliz(fin.clientX - inicioDedo.clientX, fin.clientY - inicioDedo.clientY));
+    inicioDedo = null;
+  }, { passive: true });
 
   // ---------- antes de jugar ----------
   function elegirColor(primo) {
@@ -225,6 +245,7 @@ export async function mostrarPrimos(app) {
   return {
     destruir() {
       destruida = true;
+      window.removeEventListener('keydown', alTeclear);
       volverAPipo();
       motores.cerrar();
       el.remove();
