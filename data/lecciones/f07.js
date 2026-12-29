@@ -17,16 +17,93 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "En el rincón del color contrario a su alfil, el rival aguanta.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Aprende la defensa: el alfil se interpone cuando hay jaque.",
+          "di": "La esquina h8 es oscura y su alfil va por las claras: es el rincón bueno para él.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "h8"
+              ],
+              "tipo": "objetivo"
+            },
+            {
+              "flecha": [
+                "b3",
+                "g8"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Si das jaque por la fila 8, su alfil se mete en g8.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "a7",
+                "a8"
+              ]
+            },
+            {
+              "mover": [
+                "b3",
+                "g8"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "En el rincón bueno siempre hay con qué taparse: son tablas.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "a7",
+                "a8"
+              ]
+            },
+            {
+              "mover": [
+                "b3",
+                "g8"
+              ]
+            },
+            {
+              "marcar": [
+                "g8"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: aprende la defensa: el alfil se interpone cuando hay jaque.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "a7",

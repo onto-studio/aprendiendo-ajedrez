@@ -17,16 +17,101 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Dos peones juntos y avanzados pueden más que una torre.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Avanza el que la torre no puede frenar.",
+          "di": "Dos peones vecinos y muy adelantados.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "a6",
+                "a8"
+              ]
+            },
+            {
+              "flecha": [
+                "b5",
+                "b8"
+              ]
+            },
+            {
+              "marcar": [
+                "a6",
+                "b5"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Avanza b6: se cuidan el uno al otro.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "b5",
+                "b6"
+              ]
+            },
+            {
+              "marcar": [
+                "a8",
+                "b8"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "La torre sola no puede frenar a los dos.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "b5",
+                "b6"
+              ]
+            },
+            {
+              "flecha": [
+                "b6",
+                "b7"
+              ]
+            },
+            {
+              "flecha": [
+                "a6",
+                "a7"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: avanza el que la torre no puede frenar.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "b5",

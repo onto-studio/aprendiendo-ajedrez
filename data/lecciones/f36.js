@@ -17,16 +17,83 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "El rey y el alfil pueden frenar al peón mirándolo de frente.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Lleva tu rey delante del peón y sacrifica el alfil si hace falta.",
+          "di": "Su peón quiere coronar en f1.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "f4",
+                "f1"
+              ]
+            },
+            {
+              "marcar": [
+                "f1"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Tu rey camina hasta ponerse delante: d2, e1, f1.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "d2",
+                "e1",
+                "f1"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Si el peón llega a f3, cómelo con el alfil: con un alfil solo no te ganan.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "c6",
+                "f3"
+              ]
+            },
+            {
+              "marcar": [
+                "f3"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: lleva tu rey delante del peón y sacrifica el alfil si hace falta.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "c3",

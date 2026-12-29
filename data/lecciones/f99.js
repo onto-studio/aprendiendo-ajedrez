@@ -17,16 +17,77 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "La dama gana si consigue meter a su rey.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Da jaques en zigzag y acerca tu rey.",
+          "di": "Su torre, apoyada en el peón, forma una muralla.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "d5"
+              ],
+              "tipo": "x"
+            },
+            {
+              "flecha": [
+                "e6",
+                "d5"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "La dama rodea la muralla y da jaques por detrás.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "h3",
+                "h7"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Tu rey avanza por f4 y g4 para ayudar.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "f4",
+                "g4",
+                "g5"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: da jaques en zigzag y acerca tu rey.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "e4",

@@ -17,16 +17,83 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "Si la torre que defiende está lejos, en la orilla, hay tablas.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Fíjate cómo defiende el rival: guarda la distancia.",
+          "di": "Su torre está lejos de tu rey: tiene sitio para dar jaques.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "a8",
+                "e8"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Si la tapas, ella da jaque de lado.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "d7",
+                "d8"
+              ]
+            },
+            {
+              "mover": [
+                "a8",
+                "a7"
+              ]
+            },
+            {
+              "flecha": [
+                "a7",
+                "e7"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Toda esta distancia es la que la salva.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "b7",
+                "c7",
+                "d7"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: fíjate cómo defiende el rival: guarda la distancia.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "d7",

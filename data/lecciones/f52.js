@@ -17,16 +17,103 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "La torre espera en la tercera fila; cuando el peón avanza, da jaques desde atrás.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "No dejes entrar al rey rival: esa es la barrera.",
+          "di": "Pon la torre en la fila 3: su rey no puede cruzarla.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "g6",
+                "g3"
+              ]
+            },
+            {
+              "marcar": "linea:a3-h3",
+              "tipo": "luz"
+            }
+          ]
+        },
+        {
+          "di": "Cuando el peón baje a e3, tu torre se va lejos hacia atrás.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "g6",
+                "g3"
+              ]
+            },
+            {
+              "mover": [
+                "e4",
+                "e3"
+              ]
+            },
+            {
+              "mover": [
+                "g3",
+                "g8"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Desde atrás das jaques y su rey no tiene dónde esconderse.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "g6",
+                "g3"
+              ]
+            },
+            {
+              "mover": [
+                "e4",
+                "e3"
+              ]
+            },
+            {
+              "mover": [
+                "g3",
+                "g8"
+              ]
+            },
+            {
+              "flecha": [
+                "g8",
+                "d8"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: no dejes entrar al rey rival: esa es la barrera.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "g6",

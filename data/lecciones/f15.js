@@ -17,16 +17,89 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Desde la casilla b7 (o g7) el caballo casi no puede ayudar.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Avanza el peón: el caballo no llega a tiempo.",
+          "di": "Desde b7 el caballo tiene muy pocas salidas.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "a5",
+                "c5",
+                "d6"
+              ],
+              "tipo": "zona"
+            },
+            {
+              "marcar": [
+                "b7"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "El peón a a6 lo ataca y lo obliga a moverse tarde.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "a5",
+                "a6"
+              ]
+            },
+            {
+              "flecha": [
+                "a6",
+                "b7"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "El caballo no alcanza: el peón llega a a8.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "a5",
+                "a8"
+              ]
+            },
+            {
+              "marcar": [
+                "a8"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: avanza el peón: el caballo no llega a tiempo.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "a5",

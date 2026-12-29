@@ -17,16 +17,85 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "La torre puede cerrar el paso al rey rival por toda una fila.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Primero corta al rey, después busca el peón.",
+          "di": "La torre en g5 cierra toda la fila 5: su rey no puede bajar.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "g7",
+                "g5"
+              ]
+            },
+            {
+              "marcar": "linea:a5-h5",
+              "tipo": "luz"
+            }
+          ]
+        },
+        {
+          "di": "Su rey quedó lejos del camino del peón.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "g7",
+                "g5"
+              ]
+            },
+            {
+              "marcar": [
+                "b6"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Ahora acerca tu rey y ataca el peón con la torre.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "h8",
+                "g7"
+              ]
+            },
+            {
+              "flecha": [
+                "g7",
+                "g5"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: primero corta al rey, después busca el peón.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "g7",

@@ -17,16 +17,115 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "Con el peón en la orilla la diagonal se acorta, pero hay un recurso.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Busca la casilla desde la que el alfil se entrega por el peón.",
+          "di": "Su peón de torre quiere h1.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "h3",
+                "h1"
+              ]
+            },
+            {
+              "marcar": [
+                "h1"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Alfil a d7 y c6: mira la diagonal larga.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "a4",
+                "d7"
+              ]
+            },
+            {
+              "mover": [
+                "h3",
+                "h2"
+              ]
+            },
+            {
+              "mover": [
+                "d7",
+                "c6"
+              ]
+            },
+            {
+              "marcar": "linea:c6-h1",
+              "tipo": "luz"
+            }
+          ]
+        },
+        {
+          "di": "El alfil se entrega en h1 y el peón desaparece.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "a4",
+                "d7"
+              ]
+            },
+            {
+              "mover": [
+                "h3",
+                "h2"
+              ]
+            },
+            {
+              "mover": [
+                "d7",
+                "c6"
+              ]
+            },
+            {
+              "mover": [
+                "g2",
+                "g1"
+              ]
+            },
+            {
+              "mover": [
+                "c6",
+                "h1"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: busca la casilla desde la que el alfil se entrega por el peón.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "a4",

@@ -17,16 +17,94 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Cerca de la orilla el caballo tiene menos saltos para frenar al peón.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Avanza el peón y usa tu rey para estorbar al caballo.",
+          "di": "Avanza el peón a b7: amenaza coronar.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "b6",
+                "b7"
+              ]
+            },
+            {
+              "marcar": [
+                "b8"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "El caballo solo puede dar jaques para frenarte.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "b6",
+                "b7"
+              ]
+            },
+            {
+              "mover": [
+                "e5",
+                "d7"
+              ]
+            },
+            {
+              "flecha": [
+                "d7",
+                "b8"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Tu rey pasa por c8 y d8 hasta que se acaben los jaques.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "c8",
+                "d8"
+              ],
+              "tipo": "zona"
+            },
+            {
+              "marcar": [
+                "b8"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: avanza el peón y usa tu rey para estorbar al caballo.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "b6",

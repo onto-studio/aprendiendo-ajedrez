@@ -17,16 +17,103 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "Contra el peón de caballo, la torre defensora aguanta en su primera fila.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Aquí no se puede ganar: fíjate cómo se defiende.",
+          "di": "Su rey está delante de tu peón.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "b8"
+              ],
+              "tipo": "x"
+            },
+            {
+              "flecha": [
+                "b5",
+                "b8"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Si tu rey avanza, su torre se va a la primera fila de su lado.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "a5",
+                "a6"
+              ]
+            },
+            {
+              "mover": [
+                "c1",
+                "c8"
+              ]
+            },
+            {
+              "marcar": "linea:a8-h8",
+              "tipo": "luz"
+            }
+          ]
+        },
+        {
+          "di": "Desde ahí no deja pasar a tu rey: son tablas.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "a5",
+                "a6"
+              ]
+            },
+            {
+              "mover": [
+                "c1",
+                "c8"
+              ]
+            },
+            {
+              "mover": [
+                "b5",
+                "b6"
+              ]
+            },
+            {
+              "mover": [
+                "c8",
+                "f8"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: aquí no se puede ganar: fíjate cómo se defiende.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "a5",

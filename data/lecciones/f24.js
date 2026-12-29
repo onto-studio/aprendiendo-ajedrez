@@ -17,16 +17,110 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "El rey que se pone en medio del camino empuja y estorba al otro.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Mete tu rey entre el rey rival y la zona donde quiere estar.",
+          "di": "Su peón baja por la columna d; tu torre lo espera al final.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "d4",
+                "d1"
+              ]
+            },
+            {
+              "marcar": "linea:d1-d4",
+              "tipo": "luz"
+            }
+          ]
+        },
+        {
+          "di": "Tu rey se acerca por g4 y g3.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "g4",
+                "g3"
+              ],
+              "tipo": "zona"
+            },
+            {
+              "flecha": [
+                "h5",
+                "g4"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Cuando el peón avance, jaque en e1 y tu rey se pone al lado.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "h5",
+                "g4"
+              ]
+            },
+            {
+              "mover": [
+                "e4",
+                "e3"
+              ]
+            },
+            {
+              "mover": [
+                "g4",
+                "g3"
+              ]
+            },
+            {
+              "mover": [
+                "d4",
+                "d3"
+              ]
+            },
+            {
+              "mover": [
+                "d1",
+                "e1"
+              ]
+            },
+            {
+              "flecha": [
+                "e1",
+                "e3"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: mete tu rey entre el rey rival y la zona donde quiere estar.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "h5",

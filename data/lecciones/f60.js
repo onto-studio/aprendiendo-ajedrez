@@ -17,16 +17,77 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Con el rey rival cortado por dos columnas, el peón avanza.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Sube rey y peón juntos, protegido por la torre.",
+          "di": "Tu torre corta por la columna e: su rey no puede pasar.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": "linea:e1-e8",
+              "tipo": "luz"
+            }
+          ]
+        },
+        {
+          "di": "Entre su rey y tu peón hay dos columnas de distancia.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "e6",
+                "e5",
+                "e4"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Sube tu rey primero y luego el peón.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "b4",
+                "b5",
+                "b6"
+              ],
+              "tipo": "zona"
+            },
+            {
+              "flecha": [
+                "c4",
+                "c8"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: sube rey y peón juntos, protegido por la torre.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "c3",

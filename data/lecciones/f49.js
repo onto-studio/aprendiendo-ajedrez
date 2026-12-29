@@ -17,16 +17,87 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "Peones muy separados dan más opciones, pero no siempre ganan.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Rey y alfil se reparten un peón cada uno.",
+          "di": "Su alfil se queda cuidando b8.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "b8"
+              ],
+              "tipo": "x"
+            },
+            {
+              "flecha": [
+                "b7",
+                "b8"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Su rey se queda cuidando f5.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "f6"
+              ],
+              "tipo": "x"
+            },
+            {
+              "flecha": [
+                "f5",
+                "f6"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Tu rey va y viene, pero no puede romper las dos defensas.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "e4",
+                "d5"
+              ]
+            },
+            {
+              "marcar": [
+                "c6"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: rey y alfil se reparten un peón cada uno.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "e4",

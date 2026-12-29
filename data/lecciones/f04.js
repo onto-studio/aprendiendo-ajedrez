@@ -17,16 +17,94 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "Contra un peón de la orilla, el rey defensor se salva en el rincón.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Métete en el rincón y no salgas de ahí: acaba en ahogado.",
+          "di": "Tu refugio es el rincón h1, justo delante de su peón.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "h1"
+              ],
+              "tipo": "objetivo"
+            },
+            {
+              "flecha": [
+                "h3",
+                "h1"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Ve a la esquina y espera a que el peón avance.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "g1",
+                "h1"
+              ]
+            },
+            {
+              "mover": [
+                "h3",
+                "h2"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "No tienes ninguna jugada y no estás en jaque: ahogado, ¡tablas!",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "g1",
+                "h1"
+              ]
+            },
+            {
+              "mover": [
+                "h3",
+                "h2"
+              ]
+            },
+            {
+              "marcar": [
+                "g1",
+                "g2"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: métete en el rincón y no salgas de ahí: acaba en ahogado.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "g1",

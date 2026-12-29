@@ -17,16 +17,119 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "La misma idea de Vancura sirve contra peones de torre en los dos lados.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Encuentra la jugada exacta de la torre.",
+          "di": "Torre a e5: ataca el peón a desde el costado.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "e8",
+                "e5"
+              ]
+            },
+            {
+              "marcar": "linea:a5-e5",
+              "tipo": "luz"
+            }
+          ]
+        },
+        {
+          "di": "Si el peón avanza, la torre lo sigue de lado.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "e8",
+                "e5"
+              ]
+            },
+            {
+              "mover": [
+                "a5",
+                "a4"
+              ]
+            },
+            {
+              "mover": [
+                "e5",
+                "e4"
+              ]
+            },
+            {
+              "marcar": "linea:a4-e4",
+              "tipo": "luz"
+            }
+          ]
+        },
+        {
+          "di": "Con la torre rival atada a su peón, son tablas.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "e8",
+                "e5"
+              ]
+            },
+            {
+              "mover": [
+                "a5",
+                "a4"
+              ]
+            },
+            {
+              "mover": [
+                "e5",
+                "e4"
+              ]
+            },
+            {
+              "mover": [
+                "g6",
+                "f6"
+              ]
+            },
+            {
+              "mover": [
+                "e4",
+                "h4"
+              ]
+            },
+            {
+              "flecha": [
+                "h4",
+                "h5"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: encuentra la jugada exacta de la torre.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "e8",

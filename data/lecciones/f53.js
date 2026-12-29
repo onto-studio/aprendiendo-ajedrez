@@ -17,16 +17,144 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Con el peón en séptima y el rey delante, se construye un puente.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Lleva la torre a la cuarta fila para tapar los jaques.",
+          "di": "Tu peón está en séptima, pero tu rey le estorba.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "d7",
+                "d8"
+              ]
+            },
+            {
+              "marcar": [
+                "d8"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Jaque en f1 para alejar al rey rival.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "e1",
+                "f1"
+              ]
+            },
+            {
+              "mover": [
+                "f7",
+                "g7"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "La torre sube a la fila 4: ahí armará el puente.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "e1",
+                "f1"
+              ]
+            },
+            {
+              "mover": [
+                "f7",
+                "g7"
+              ]
+            },
+            {
+              "mover": [
+                "f1",
+                "f4"
+              ]
+            },
+            {
+              "marcar": "linea:a4-h4",
+              "tipo": "luz"
+            }
+          ]
+        },
+        {
+          "di": "Cuando tu rey salga y le den jaque, la torre se pone en medio.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "e1",
+                "f1"
+              ]
+            },
+            {
+              "mover": [
+                "f7",
+                "g7"
+              ]
+            },
+            {
+              "mover": [
+                "f1",
+                "f4"
+              ]
+            },
+            {
+              "mover": [
+                "c2",
+                "c1"
+              ]
+            },
+            {
+              "mover": [
+                "d8",
+                "e7"
+              ]
+            },
+            {
+              "flecha": [
+                "f4",
+                "d4"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: lleva la torre a la cuarta fila para tapar los jaques.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "e1",

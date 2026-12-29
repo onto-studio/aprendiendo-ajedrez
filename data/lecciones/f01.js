@@ -17,16 +17,210 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Si el rey rival no entra en el cuadrado del peón, el peón corona solo.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Avanza sin miedo: cuenta las casillas antes que el rey rival.",
+          "di": "Mira el camino del peón: quiere llegar a a8 y convertirse en dama.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "a2",
+                "a8"
+              ]
+            },
+            {
+              "marcar": [
+                "a8"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "El cuadrado del peón: desde a2 puede saltar dos, así que se dibuja desde a3 hasta f8.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "a3",
+                "a4",
+                "a5",
+                "a6",
+                "a7",
+                "a8",
+                "b3",
+                "b4",
+                "b5",
+                "b6",
+                "b7",
+                "b8",
+                "c3",
+                "c4",
+                "c5",
+                "c6",
+                "c7",
+                "c8",
+                "d3",
+                "d4",
+                "d5",
+                "d6",
+                "d7",
+                "d8",
+                "e3",
+                "e4",
+                "e5",
+                "e6",
+                "e7",
+                "e8",
+                "f3",
+                "f4",
+                "f5",
+                "f6",
+                "f7",
+                "f8"
+              ],
+              "tipo": "zona"
+            },
+            {
+              "flecha": [
+                "a3",
+                "f8"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Si el rey rival entra en el cuadrado, atrapa al peón. En g8 está afuera.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "a3",
+                "a4",
+                "a5",
+                "a6",
+                "a7",
+                "a8",
+                "b3",
+                "b4",
+                "b5",
+                "b6",
+                "b7",
+                "b8",
+                "c3",
+                "c4",
+                "c5",
+                "c6",
+                "c7",
+                "c8",
+                "d3",
+                "d4",
+                "d5",
+                "d6",
+                "d7",
+                "d8",
+                "e3",
+                "e4",
+                "e5",
+                "e6",
+                "e7",
+                "e8",
+                "f3",
+                "f4",
+                "f5",
+                "f6",
+                "f7",
+                "f8"
+              ],
+              "tipo": "zona"
+            },
+            {
+              "marcar": [
+                "g8"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Avanza a a4: ahora el cuadrado es más chico y su rey no alcanza a entrar.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "a2",
+                "a4"
+              ]
+            },
+            {
+              "marcar": [
+                "a4",
+                "a5",
+                "a6",
+                "a7",
+                "a8",
+                "b4",
+                "b5",
+                "b6",
+                "b7",
+                "b8",
+                "c4",
+                "c5",
+                "c6",
+                "c7",
+                "c8",
+                "d4",
+                "d5",
+                "d6",
+                "d7",
+                "d8",
+                "e4",
+                "e5",
+                "e6",
+                "e7",
+                "e8"
+              ],
+              "tipo": "zona"
+            },
+            {
+              "marcar": [
+                "g8"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: avanza sin miedo: cuenta las casillas antes que el rey rival.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "a2",

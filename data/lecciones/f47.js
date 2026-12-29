@@ -17,16 +17,98 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "Aunque los peones estén separados, el alfil puede frenarlos.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Mantén el alfil apuntando a donde quieren coronar.",
+          "di": "Sus peones quieren b1 y e1.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "b4",
+                "b1"
+              ]
+            },
+            {
+              "flecha": [
+                "e3",
+                "e1"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Tu rey frena el peón e.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "f1",
+                "e2"
+              ]
+            },
+            {
+              "mover": [
+                "b4",
+                "b3"
+              ]
+            },
+            {
+              "mover": [
+                "e2",
+                "d1"
+              ]
+            },
+            {
+              "marcar": [
+                "e2",
+                "d1"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Tu alfil vigila b1 desde la diagonal.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": "linea:b1-h7",
+              "tipo": "luz"
+            },
+            {
+              "marcar": [
+                "b1"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: mantén el alfil apuntando a donde quieren coronar.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "f1",

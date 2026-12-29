@@ -17,16 +17,105 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Tras una carrera de peones, a veces quien mueve primero gana la otra dama.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Da jaques que acerquen tu dama hasta ganar o dar mate.",
+          "di": "Las dos damas están en el tablero, pero te toca a ti.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "a1"
+              ],
+              "tipo": "objetivo"
+            },
+            {
+              "marcar": [
+                "c2"
+              ],
+              "tipo": "sol"
+            }
+          ]
+        },
+        {
+          "di": "Da jaques: c5, c4 y a6, acercándote a su rey.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "c2",
+                "c5"
+              ]
+            },
+            {
+              "mover": [
+                "a3",
+                "a2"
+              ]
+            },
+            {
+              "mover": [
+                "c5",
+                "c4"
+              ]
+            },
+            {
+              "mover": [
+                "a2",
+                "a3"
+              ]
+            },
+            {
+              "mover": [
+                "c4",
+                "a6"
+              ]
+            },
+            {
+              "flecha": [
+                "a6",
+                "a3"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Mientras le das jaque, su dama no puede hacer nada.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "c2",
+                "c5"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: da jaques que acerquen tu dama hasta ganar o dar mate.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "c2",

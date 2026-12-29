@@ -17,16 +17,76 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Si el rey rival está en el rincón del color de su alfil, la torre gana.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Ataca al alfil hasta que no tenga dónde taparse bien.",
+          "di": "Su alfil solo pisa casillas oscuras, como la esquina h8.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": "linea:a7-g1",
+              "tipo": "luz"
+            },
+            {
+              "marcar": [
+                "h8"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Su rey está junto a un rincón de ese color: está en peligro.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "g8",
+                "h8"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Tu rey en g6 le quita f7, g7 y h7.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "f7",
+                "g7",
+                "h7"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: ataca al alfil hasta que no tenga dónde taparse bien.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "f7",

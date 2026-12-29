@@ -17,16 +17,93 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Contra un caballo, el alfil gana tiempos con facilidad.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Espera con una jugada de alfil y el caballo se queda sin sitio.",
+          "di": "Tu peón está a un paso de d8.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "d7",
+                "d8"
+              ]
+            },
+            {
+              "marcar": [
+                "d8"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "El caballo cuida d8 desde f7.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "f7",
+                "d8"
+              ]
+            },
+            {
+              "marcar": [
+                "f7"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Alfil a d5: ataca al caballo y ya no puede cumplir las dos cosas.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "c8",
+                "c7"
+              ]
+            },
+            {
+              "mover": [
+                "f7",
+                "d8"
+              ]
+            },
+            {
+              "mover": [
+                "f3",
+                "d5"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: espera con una jugada de alfil y el caballo se queda sin sitio.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "c8",

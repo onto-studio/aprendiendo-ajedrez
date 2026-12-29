@@ -17,16 +17,99 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "El caballo y el rincón pueden encerrar al rey rival aunque su peón avance.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "No persigas: coloca el caballo donde cierre el paso.",
+          "di": "El caballo en g3 cierra el paso de su rey.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "f5",
+                "g3"
+              ]
+            },
+            {
+              "marcar": [
+                "e2",
+                "e4",
+                "f1",
+                "f5",
+                "h1",
+                "h5"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Aunque el peón llegue a h2, tu caballo puede frenarlo en h1.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "f5",
+                "g3"
+              ]
+            },
+            {
+              "mover": [
+                "h3",
+                "h2"
+              ]
+            },
+            {
+              "flecha": [
+                "g3",
+                "h1"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Al final tu rey llega a f2 y deja encerrado al suyo en la esquina.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "f2"
+              ],
+              "tipo": "objetivo"
+            },
+            {
+              "marcar": [
+                "g1",
+                "g2"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: no persigas: coloca el caballo donde cierre el paso.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "f5",

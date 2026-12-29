@@ -17,16 +17,80 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Dos peones en la misma columna ganan con paciencia.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Primero avanza el rey, el peón de atrás sirve para ganar un tiempo.",
+          "di": "Tienes dos peones en la columna b.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "b4",
+                "b5"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "El rey va primero: c3, d4, c5.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "c3",
+                "d4",
+                "c4",
+                "c5"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Cuando sea el momento, entregas un peón y tu rey entra.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "b6",
+                "b7"
+              ],
+              "tipo": "zona"
+            },
+            {
+              "marcar": [
+                "b5"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: primero avanza el rey, el peón de atrás sirve para ganar un tiempo.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "b3",

@@ -17,16 +17,80 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Con mucho espacio para tu rey, los dos peones ganan.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Da un rodeo con el rey por el lado libre.",
+          "di": "Tus peones están muy separados.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "a6",
+                "a8"
+              ]
+            },
+            {
+              "flecha": [
+                "e4",
+                "e8"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Su alfil cuida a7 y su rey frena al peón e.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "a7",
+                "e5"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Tu rey da un rodeo por el lado libre y entra.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "d3",
+                "e2",
+                "f1",
+                "g2",
+                "h3"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: da un rodeo con el rey por el lado libre.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "c4",

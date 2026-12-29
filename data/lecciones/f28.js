@@ -17,16 +17,88 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "Con el peón en la orilla, el ahogado puede salvar al que lo empuja.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Aquí la torre no logra más que tablas: aprende a reconocerlo.",
+          "di": "Su peón está a un paso de a1.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "a2",
+                "a1"
+              ]
+            },
+            {
+              "marcar": [
+                "a1"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Con jaque en b8, su rey se mete en la esquina.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "h8",
+                "b8"
+              ]
+            },
+            {
+              "mover": [
+                "b2",
+                "a1"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Ojo: si le quitas todas las casillas, es ahogado y son tablas.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "a1"
+              ],
+              "tipo": "x"
+            },
+            {
+              "marcar": [
+                "b1",
+                "b2"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: aquí la torre no logra más que tablas: aprende a reconocerlo.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "h8",

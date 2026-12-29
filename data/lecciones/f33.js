@@ -17,16 +17,115 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Con alfiles del mismo color se echa al alfil rival o se cambia.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Ofrece el cambio cuando el peón pueda seguir solo.",
+          "di": "Su alfil vigila la casilla d7.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": "linea:b5-e8",
+              "tipo": "luz"
+            },
+            {
+              "marcar": [
+                "d7"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Lleva tu alfil a c6 para ofrecer el cambio.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "h5",
+                "f3"
+              ]
+            },
+            {
+              "mover": [
+                "b5",
+                "a4"
+              ]
+            },
+            {
+              "mover": [
+                "f3",
+                "c6"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Si cambian alfiles, tu peón corona: su rey no llega.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "h5",
+                "f3"
+              ]
+            },
+            {
+              "mover": [
+                "b5",
+                "a4"
+              ]
+            },
+            {
+              "mover": [
+                "f3",
+                "c6"
+              ]
+            },
+            {
+              "mover": [
+                "a4",
+                "c6"
+              ]
+            },
+            {
+              "mover": [
+                "c7",
+                "c6"
+              ]
+            },
+            {
+              "flecha": [
+                "d6",
+                "d8"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: ofrece el cambio cuando el peón pueda seguir solo.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "h5",

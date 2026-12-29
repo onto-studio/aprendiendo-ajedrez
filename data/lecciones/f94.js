@@ -17,16 +17,100 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Con el rey rival en la orilla se puede ganar.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Da jaques y amenaza mate hasta separar la torre.",
+          "di": "Su rey está en la orilla y el tuyo enfrente.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "c7",
+                "d7"
+              ],
+              "tipo": "x"
+            },
+            {
+              "flecha": [
+                "d6",
+                "d7"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Jaque en f8: su torre tiene que taparlo.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "f1",
+                "f8"
+              ]
+            },
+            {
+              "mover": [
+                "e7",
+                "e8"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Vuelve a f7 y amenaza desde otro lado.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "f1",
+                "f8"
+              ]
+            },
+            {
+              "mover": [
+                "e7",
+                "e8"
+              ]
+            },
+            {
+              "mover": [
+                "f8",
+                "f7"
+              ]
+            },
+            {
+              "flecha": [
+                "f7",
+                "d7"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: da jaques y amenaza mate hasta separar la torre.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "f1",

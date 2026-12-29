@@ -17,16 +17,119 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "Entregar el peón en el momento justo salva la partida.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Avanza para cambiar las casillas clave.",
+          "di": "Entrega tu peón en e5.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "e4",
+                "e5"
+              ]
+            },
+            {
+              "mover": [
+                "f6",
+                "e5"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Ahora toma la oposición con Kg2.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "e4",
+                "e5"
+              ]
+            },
+            {
+              "mover": [
+                "f6",
+                "e5"
+              ]
+            },
+            {
+              "mover": [
+                "h2",
+                "g2"
+              ]
+            },
+            {
+              "marcar": [
+                "g2"
+              ],
+              "tipo": "sol"
+            },
+            {
+              "marcar": [
+                "g3"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Con la oposición, su peón no pasa.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "e4",
+                "e5"
+              ]
+            },
+            {
+              "mover": [
+                "f6",
+                "e5"
+              ]
+            },
+            {
+              "mover": [
+                "h2",
+                "g2"
+              ]
+            },
+            {
+              "marcar": [
+                "f2",
+                "e2",
+                "e1"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: avanza para cambiar las casillas clave.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "e4",

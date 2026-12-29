@@ -17,16 +17,91 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "El peón de alfil en séptima también tiene trucos de ahogado.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Rey y peón juntos: busca las casillas donde la dama no puede entrar.",
+          "di": "Tu peón de alfil quiere coronar en f8.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "f7",
+                "f8"
+              ]
+            },
+            {
+              "marcar": [
+                "f8"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Busca el rincón g7, g8 y h8 junto a tu peón.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "g7",
+                "g8",
+                "h8"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Si la dama come f7 con tu rey en h8, es ahogado: ¡tablas!",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "h8"
+              ],
+              "tipo": "sol"
+            },
+            {
+              "marcar": [
+                "g7",
+                "g8",
+                "h7"
+              ],
+              "tipo": "x"
+            },
+            {
+              "marcar": [
+                "f7"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: rey y peón juntos: busca las casillas donde la dama no puede entrar.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "d6",

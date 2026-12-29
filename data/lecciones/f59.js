@@ -17,16 +17,91 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "Cuando tu rey está cortado, la torre atacando el peón puede salvarte.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Jaques y vuelta: no dejes que el rival se organice.",
+          "di": "Su torre le cierra el paso a tu rey por la columna d.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": "linea:d1-d8",
+              "tipo": "luz"
+            }
+          ]
+        },
+        {
+          "di": "Tu torre ataca el peón desde el otro lado.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "h1",
+                "c1"
+              ]
+            },
+            {
+              "flecha": [
+                "c1",
+                "c5"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Atacas y das jaques: su rey no puede avanzar tranquilo.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "h1",
+                "c1"
+              ]
+            },
+            {
+              "mover": [
+                "c6",
+                "b5"
+              ]
+            },
+            {
+              "mover": [
+                "c1",
+                "b1"
+              ]
+            },
+            {
+              "flecha": [
+                "b1",
+                "b5"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: jaques y vuelta: no dejes que el rival se organice.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "h1",

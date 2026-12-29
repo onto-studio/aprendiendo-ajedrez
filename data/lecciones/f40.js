@@ -17,16 +17,81 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Un caballo sin buena casilla de apoyo se puede desalojar.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Persigue al caballo con el alfil y avanza.",
+          "di": "El caballo de f6 no tiene un apoyo firme.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "f6"
+              ],
+              "tipo": "x"
+            },
+            {
+              "marcar": [
+                "d8"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Jaque en b3 para apartar a su rey.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "c2",
+                "b3"
+              ]
+            },
+            {
+              "flecha": [
+                "b3",
+                "d5"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Después persigue al caballo y avanza el peón.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "d6",
+                "d8"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: persigue al caballo con el alfil y avanza.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "c2",

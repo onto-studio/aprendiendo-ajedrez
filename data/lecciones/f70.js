@@ -17,16 +17,97 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "Dos peones de caballo no siempre ganan.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Presiona con la torre y no regales la segunda fila.",
+          "di": "Sus dos peones de caballo están en la misma columna.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "g7",
+                "g5"
+              ]
+            },
+            {
+              "flecha": [
+                "g4",
+                "g3"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Guarda tu segunda fila con la torre.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "b4",
+                "b2"
+              ]
+            },
+            {
+              "marcar": "linea:a2-h2",
+              "tipo": "luz"
+            }
+          ]
+        },
+        {
+          "di": "Espera sin apurarte: su rey no consigue avanzar.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "b4",
+                "b2"
+              ]
+            },
+            {
+              "mover": [
+                "g4",
+                "g3"
+              ]
+            },
+            {
+              "mover": [
+                "b2",
+                "c2"
+              ]
+            },
+            {
+              "flecha": [
+                "c2",
+                "h2"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: presiona con la torre y no regales la segunda fila.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "b4",

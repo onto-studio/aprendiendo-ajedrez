@@ -17,16 +17,72 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Antes de avanzar hay que colocar bien el rey y el alfil.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Busca el momento exacto para empujar.",
+          "di": "No empujes todavía: primero mejora tu rey y tu alfil.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "g5",
+                "h4"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "El rey se mete por el costado: h6, g7, f6.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "h6",
+                "g7",
+                "f6"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Recién entonces avanza e6.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "e5",
+                "e6"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: busca el momento exacto para empujar.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "d2",

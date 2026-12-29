@@ -17,16 +17,123 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Con los reyes lejos, sacrificar peones puede abrir paso a uno.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Empuja el peón del centro primero.",
+          "di": "Primero avanza el peón del centro: b6.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "b5",
+                "b6"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Después c6: te comen, pero se abren los caminos.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "b5",
+                "b6"
+              ]
+            },
+            {
+              "mover": [
+                "a7",
+                "b6"
+              ]
+            },
+            {
+              "mover": [
+                "c5",
+                "c6"
+              ]
+            },
+            {
+              "mover": [
+                "b7",
+                "c6"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "El peón a queda libre y su rey no lo alcanza.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "b5",
+                "b6"
+              ]
+            },
+            {
+              "mover": [
+                "a7",
+                "b6"
+              ]
+            },
+            {
+              "mover": [
+                "c5",
+                "c6"
+              ]
+            },
+            {
+              "mover": [
+                "b7",
+                "c6"
+              ]
+            },
+            {
+              "mover": [
+                "a5",
+                "a6"
+              ]
+            },
+            {
+              "flecha": [
+                "a6",
+                "a8"
+              ]
+            },
+            {
+              "marcar": [
+                "a8"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: empuja el peón del centro primero.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "b5",

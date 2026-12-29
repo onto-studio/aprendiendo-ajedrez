@@ -17,16 +17,83 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Hay un orden para empujar y ganar un tiempo.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Avanza el rey primero y guarda jugadas de peón.",
+          "di": "Tu rey va delante de tus peones.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "g4",
+                "h5",
+                "h6"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Guarda jugadas de peón para ganar un tiempo.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "g2",
+                "g3"
+              ]
+            },
+            {
+              "flecha": [
+                "h2",
+                "h3"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Luego empujan juntos y uno corona.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "g2",
+                "g8"
+              ]
+            },
+            {
+              "marcar": [
+                "g8"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: avanza el rey primero y guarda jugadas de peón.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "f4",

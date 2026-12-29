@@ -17,16 +17,83 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "Con un peón en la orilla el defensor tiene menos terreno que cuidar.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Con un poco de atención son tablas.",
+          "di": "Su alfil frena el peón a.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "a7"
+              ],
+              "tipo": "x"
+            },
+            {
+              "flecha": [
+                "a6",
+                "a7"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Su rey frena el peón d.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "d6"
+              ],
+              "tipo": "x"
+            },
+            {
+              "flecha": [
+                "d5",
+                "d6"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Tu rey no encuentra por dónde entrar: son tablas.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "b5",
+                "c6",
+                "b7"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: con un poco de atención son tablas.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "e4",

@@ -17,16 +17,100 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "Aun con el peón lejos, la defensa exige jugadas exactas.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Usa los jaques para que el rey rival no encuentre refugio.",
+          "di": "Su peón va hacia a1.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "a4",
+                "a1"
+              ]
+            },
+            {
+              "marcar": [
+                "a1"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Jaque en b8: su rey no puede estar cómodo.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "h8",
+                "b8"
+              ]
+            },
+            {
+              "mover": [
+                "c3",
+                "b3"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Tu rey cuida c1 y c2, y la torre busca otro jaque.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "h8",
+                "b8"
+              ]
+            },
+            {
+              "mover": [
+                "c3",
+                "b3"
+              ]
+            },
+            {
+              "mover": [
+                "b8",
+                "c8"
+              ]
+            },
+            {
+              "marcar": [
+                "c1",
+                "c2"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: usa los jaques para que el rey rival no encuentre refugio.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "h8",

@@ -17,16 +17,77 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Con peones separados hay un orden exacto para avanzar.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Primero el peón lejano, después cruza con el rey.",
+          "di": "Primero avanza el peón que está lejos del rey rival.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "f3",
+                "f4"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Tu rey va a ayudarlo: d5, e6, f5.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "d5",
+                "e6",
+                "f5"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "El alfil rival tiene que entregarse por un peón y el otro corona.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "f3",
+                "f8"
+              ]
+            },
+            {
+              "flecha": [
+                "c6",
+                "c8"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: primero el peón lejano, después cruza con el rey.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "f3",

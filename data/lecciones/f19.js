@@ -17,16 +17,84 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "La dama no siempre gana: hay trampas que se repiten mucho.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Antes de cada jaque, mira si el rival queda ahogado.",
+          "di": "Su peón en c2 está a un paso: tu dama vigila c1.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "e3",
+                "c1"
+              ]
+            },
+            {
+              "marcar": [
+                "c1"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "La trampa: si su rey va a a1 y comes el peón, puede quedar ahogado.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "a1"
+              ],
+              "tipo": "x"
+            },
+            {
+              "marcar": [
+                "c2"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Antes de comer, cuenta si al rival le queda alguna jugada.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "a1",
+                "a2",
+                "b2",
+                "b1"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: antes de cada jaque, mira si el rival queda ahogado.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "e3",

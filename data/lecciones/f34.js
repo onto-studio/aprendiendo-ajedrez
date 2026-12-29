@@ -17,16 +17,80 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "Si el rey defensor está detrás del peón, no puedes ofrecer el cambio.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Es tablas: reconoce la defensa.",
+          "di": "Su alfil vigila d7 desde esta diagonal.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": "linea:h3-c8",
+              "tipo": "luz"
+            },
+            {
+              "marcar": [
+                "d7"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Y su rey está pegado a c6, detrás de tu peón.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "c5",
+                "c6"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Si lo echas de una diagonal, se va a otra: son tablas.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "e8",
+                "d7"
+              ]
+            },
+            {
+              "mover": [
+                "h3",
+                "f1"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: es tablas: reconoce la defensa.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "e8",

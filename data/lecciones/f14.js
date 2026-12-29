@@ -17,16 +17,94 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Si el rey rival está encerrado delante de su peón, un caballo puede dar mate.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "No te apures en comer el peón: encierra y remata.",
+          "di": "Su rey está en la esquina, delante de su propio peón.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "a1"
+              ],
+              "tipo": "x"
+            },
+            {
+              "flecha": [
+                "a3",
+                "a1"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Tu rey en c2 le quita b1 y b2.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "b1",
+                "b2"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Caballo a c1; si el peón avanza, jaque mate en b3.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "e2",
+                "c1"
+              ]
+            },
+            {
+              "mover": [
+                "a3",
+                "a2"
+              ]
+            },
+            {
+              "mover": [
+                "c1",
+                "b3"
+              ]
+            },
+            {
+              "flecha": [
+                "b3",
+                "a1"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: no te apures en comer el peón: encierra y remata.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "e2",

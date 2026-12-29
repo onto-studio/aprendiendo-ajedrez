@@ -17,16 +17,100 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Con el peón casi arriba, importa mucho a quién le toca mover.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Haz que sea el rival quien tenga que apartarse.",
+          "di": "Tu peón quiere llegar a f8. Tu rey cuida f7 y g7.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "f6",
+                "f8"
+              ]
+            },
+            {
+              "marcar": [
+                "f7",
+                "g7"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Avanza a f7: su rey tiene que salir de delante.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "f6",
+                "f7"
+              ]
+            },
+            {
+              "marcar": [
+                "f8"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Tu rey entra en g7 y protege la casilla donde coronas.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "f6",
+                "f7"
+              ]
+            },
+            {
+              "mover": [
+                "f8",
+                "e7"
+              ]
+            },
+            {
+              "mover": [
+                "g6",
+                "g7"
+              ]
+            },
+            {
+              "marcar": [
+                "f8"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: haz que sea el rival quien tenga que apartarse.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "f6",

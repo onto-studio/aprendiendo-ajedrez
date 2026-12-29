@@ -17,16 +17,121 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Dos peones separados se protegen solos.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Si el rey come uno, el otro corre a coronar.",
+          "di": "Tu rey está lejos, pero tus peones se cuidan solos.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "f4",
+                "h4"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Avanza h5: si comen f4, este es el cuadrado de h y su rey queda fuera.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "h4",
+                "h5"
+              ]
+            },
+            {
+              "mover": [
+                "f5",
+                "f4"
+              ]
+            },
+            {
+              "marcar": [
+                "e5",
+                "e6",
+                "e7",
+                "e8",
+                "f5",
+                "f6",
+                "f7",
+                "f8",
+                "g5",
+                "g6",
+                "g7",
+                "g8",
+                "h5",
+                "h6",
+                "h7",
+                "h8"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Cuando su rey va hacia h, avanza f.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "h4",
+                "h5"
+              ]
+            },
+            {
+              "mover": [
+                "f5",
+                "f6"
+              ]
+            },
+            {
+              "mover": [
+                "a1",
+                "b2"
+              ]
+            },
+            {
+              "mover": [
+                "f6",
+                "g7"
+              ]
+            },
+            {
+              "mover": [
+                "f4",
+                "f5"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: si el rey come uno, el otro corre a coronar.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "h4",

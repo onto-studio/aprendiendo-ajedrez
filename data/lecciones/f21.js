@@ -17,16 +17,115 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "La torre gana si tu rey llega a tiempo a ayudarla.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Acerca tu rey: la torre sola no basta.",
+          "di": "Su peón corre hacia c1.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "c4",
+                "c1"
+              ]
+            },
+            {
+              "marcar": [
+                "c1"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Tu rey está lejos y tiene que bajar.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "h6",
+                "g5"
+              ]
+            },
+            {
+              "flecha": [
+                "g5",
+                "f4"
+              ]
+            },
+            {
+              "flecha": [
+                "f4",
+                "e3"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "La torre va a c8, detrás del peón, y entre los dos lo atrapan.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "h6",
+                "g5"
+              ]
+            },
+            {
+              "mover": [
+                "c4",
+                "c3"
+              ]
+            },
+            {
+              "mover": [
+                "g5",
+                "f4"
+              ]
+            },
+            {
+              "mover": [
+                "c3",
+                "c2"
+              ]
+            },
+            {
+              "mover": [
+                "e8",
+                "c8"
+              ]
+            },
+            {
+              "marcar": "linea:c8-c2",
+              "tipo": "luz"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: acerca tu rey: la torre sola no basta.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "h6",

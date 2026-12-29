@@ -17,16 +17,87 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "Si el defensor coloca bien rey y alfil, dos peones no bastan.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Es tablas: fíjate en cómo se defiende.",
+          "di": "Tus peones quieren e7 y c7.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "e6",
+                "e7"
+              ]
+            },
+            {
+              "flecha": [
+                "c6",
+                "c7"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Su rey se planta en d8, entre los dos.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "d8"
+              ],
+              "tipo": "objetivo"
+            },
+            {
+              "marcar": [
+                "d7",
+                "e7",
+                "c7"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Y su alfil no suelta c7: por eso son tablas.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": "linea:b8-h2",
+              "tipo": "luz"
+            },
+            {
+              "marcar": [
+                "c7"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: es tablas: fíjate en cómo se defiende.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "d5",

@@ -17,16 +17,88 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Un peón muy avanzado, bien apoyado, puede ganar a la torre.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Acerca tu rey esquivando los jaques.",
+          "di": "Tu peón amenaza coronar en c8.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "c7",
+                "c8"
+              ]
+            },
+            {
+              "marcar": [
+                "c8"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "La torre dará jaques: tu rey baja para escapar.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "d5",
+                "d4",
+                "d3",
+                "c2"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Luego vuelve a subir por el otro lado, hasta quedar junto al peón.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "b3",
+                "b4",
+                "b5",
+                "b6",
+                "b7"
+              ],
+              "tipo": "zona"
+            },
+            {
+              "marcar": [
+                "c8"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: acerca tu rey esquivando los jaques.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "d6",

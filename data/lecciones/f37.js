@@ -17,16 +17,93 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "El alfil defiende bien desde lejos una diagonal larga.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Vigila la casilla de coronación sin perder la diagonal.",
+          "di": "Su peón quiere coronar en f1.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "f3",
+                "f1"
+              ]
+            },
+            {
+              "marcar": [
+                "f1"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Jaque en c5 y alfil a g1: trabaja desde lejos.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "e7",
+                "c5"
+              ]
+            },
+            {
+              "mover": [
+                "f2",
+                "e2"
+              ]
+            },
+            {
+              "mover": [
+                "c5",
+                "g1"
+              ]
+            },
+            {
+              "marcar": "linea:a7-g1",
+              "tipo": "luz"
+            }
+          ]
+        },
+        {
+          "di": "Si el caballo tapa una diagonal, cámbiate a la otra.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": "linea:h2-b8",
+              "tipo": "luz"
+            },
+            {
+              "marcar": "linea:a7-g1",
+              "tipo": "luz"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: vigila la casilla de coronación sin perder la diagonal.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "e7",

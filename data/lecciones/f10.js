@@ -17,16 +17,93 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "El caballo puede frenar un peón a punto de coronar.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Salta a una casilla desde la que vigiles la coronación.",
+          "di": "Su peón quiere coronar en d1.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "d2",
+                "d1"
+              ]
+            },
+            {
+              "marcar": [
+                "d1"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Pon tu caballo delante.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "b2",
+                "d1"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Si lo atacan, salta a f2: desde ahí sigue vigilando d1.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "b2",
+                "d1"
+              ]
+            },
+            {
+              "mover": [
+                "b3",
+                "c2"
+              ]
+            },
+            {
+              "mover": [
+                "d1",
+                "f2"
+              ]
+            },
+            {
+              "flecha": [
+                "f2",
+                "d1"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: salta a una casilla desde la que vigiles la coronación.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "b2",

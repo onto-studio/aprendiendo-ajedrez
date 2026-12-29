@@ -17,16 +17,81 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "Lejos de la orilla, la torre clava el alfil y hay tablas.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Clava el alfil y saca tu rey de la orilla.",
+          "di": "Su rey y su alfil están en la misma fila: una torre ahí lo clava.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": "linea:a5-f5",
+              "tipo": "luz"
+            },
+            {
+              "marcar": [
+                "e5"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Saca tu rey de la orilla y de las líneas de jaque.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "e2",
+                "d2",
+                "d3"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Con el alfil clavado no pueden atacar: son tablas.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "a4",
+                "a5"
+              ]
+            },
+            {
+              "marcar": [
+                "e5"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: clava el alfil y saca tu rey de la orilla.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "a4",

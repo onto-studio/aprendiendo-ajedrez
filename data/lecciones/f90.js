@@ -17,16 +17,100 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "El peón más lejano sirve de señuelo.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Empújalo y lleva tu rey al otro lado.",
+          "di": "Tu peón h está lejos de todos.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "h2",
+                "h8"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Avánzalo: su rey tiene que ir a buscarlo.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "h2",
+                "h4"
+              ]
+            },
+            {
+              "mover": [
+                "d6",
+                "e6"
+              ]
+            },
+            {
+              "mover": [
+                "h4",
+                "h5"
+              ]
+            },
+            {
+              "mover": [
+                "e6",
+                "f6"
+              ]
+            },
+            {
+              "mover": [
+                "h5",
+                "h6"
+              ]
+            },
+            {
+              "mover": [
+                "f6",
+                "g6"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Mientras tanto tu rey come los peones del otro lado.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "e5",
+                "b5"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: empújalo y lleva tu rey al otro lado.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "h2",

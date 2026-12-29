@@ -17,16 +17,105 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "Tu torre y tu rey pueden formar un escudo contra torre y alfil.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "No te dejes encerrar y tapa los jaques.",
+          "di": "Tu rey está en la orilla: cuidado con los jaques.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "h5"
+              ],
+              "tipo": "sol"
+            },
+            {
+              "flecha": [
+                "g2",
+                "h2"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Súbelo a h6 y ofrece cambiar torres en g7.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "h5",
+                "h6"
+              ]
+            },
+            {
+              "mover": [
+                "h3",
+                "f5"
+              ]
+            },
+            {
+              "mover": [
+                "e7",
+                "g7"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Si se cambian, un alfil solo no puede ganar.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "h5",
+                "h6"
+              ]
+            },
+            {
+              "mover": [
+                "h3",
+                "f5"
+              ]
+            },
+            {
+              "mover": [
+                "e7",
+                "g7"
+              ]
+            },
+            {
+              "flecha": [
+                "g7",
+                "g2"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: no te dejes encerrar y tapa los jaques.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "h5",

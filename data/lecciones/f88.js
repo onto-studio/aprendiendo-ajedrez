@@ -17,16 +17,144 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "El rey puede frenar dos peones separados si elige bien el orden.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Mira cuál corre más y atrápalo primero.",
+          "di": "Sus peones quieren a1 y d1.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "a4",
+                "a1"
+              ]
+            },
+            {
+              "flecha": [
+                "d5",
+                "d1"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Ve primero por el peón a.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "c2",
+                "c3"
+              ]
+            },
+            {
+              "mover": [
+                "g7",
+                "h6"
+              ]
+            },
+            {
+              "mover": [
+                "c3",
+                "b4"
+              ]
+            },
+            {
+              "mover": [
+                "d5",
+                "d4"
+              ]
+            },
+            {
+              "mover": [
+                "b4",
+                "a4"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Cuadrado del peón d: tu rey vuelve a entrar en él.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "c2",
+                "c3"
+              ]
+            },
+            {
+              "mover": [
+                "g7",
+                "h6"
+              ]
+            },
+            {
+              "mover": [
+                "c3",
+                "b4"
+              ]
+            },
+            {
+              "mover": [
+                "d5",
+                "d4"
+              ]
+            },
+            {
+              "mover": [
+                "b4",
+                "a4"
+              ]
+            },
+            {
+              "marcar": [
+                "a1",
+                "a2",
+                "a3",
+                "a4",
+                "b1",
+                "b2",
+                "b3",
+                "b4",
+                "c1",
+                "c2",
+                "c3",
+                "c4",
+                "d1",
+                "d2",
+                "d3",
+                "d4"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: mira cuál corre más y atrápalo primero.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "c2",

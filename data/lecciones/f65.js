@@ -17,16 +17,88 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "La torre rival está atada delante de su peón: tu rey espera cerca de la esquina.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Cuando su rey se aleje del peón, dale jaques.",
+          "di": "Su torre está delante de su peón: si se va, el peón queda solo.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "a1"
+              ],
+              "tipo": "x"
+            },
+            {
+              "flecha": [
+                "a8",
+                "a2"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Tu rey espera en g2 o h2.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "g2",
+                "h2"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Si su rey va a cuidar el peón, dale jaques desde atrás.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "f2",
+                "g2"
+              ]
+            },
+            {
+              "mover": [
+                "g7",
+                "f6"
+              ]
+            },
+            {
+              "flecha": [
+                "a8",
+                "f8"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: cuando su rey se aleje del peón, dale jaques.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "f2",

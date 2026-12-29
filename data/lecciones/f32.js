@@ -17,16 +17,99 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "La torre tiene más recursos de lo que parece.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Ataca los peones de lado y por detrás.",
+          "di": "Sus peones quieren f1 y g1.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "f4",
+                "f1"
+              ]
+            },
+            {
+              "flecha": [
+                "g3",
+                "g1"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "La torre ataca el peón de atrás desde f6.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "h6",
+                "f6"
+              ]
+            },
+            {
+              "flecha": [
+                "f6",
+                "f4"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Si g avanza, ponte detrás de él: no lo sueltes.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "h6",
+                "f6"
+              ]
+            },
+            {
+              "mover": [
+                "g3",
+                "g2"
+              ]
+            },
+            {
+              "mover": [
+                "f6",
+                "g6"
+              ]
+            },
+            {
+              "flecha": [
+                "g6",
+                "g2"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: ataca los peones de lado y por detrás.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "h6",

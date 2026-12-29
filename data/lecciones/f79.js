@@ -17,16 +17,116 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Con peones trabados gana quien llega a las casillas clave.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Camina con el rey hacia el peón rival.",
+          "di": "Tu meta es el peón b6: llegar a su lado y comerlo.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "b6"
+              ],
+              "tipo": "objetivo"
+            },
+            {
+              "marcar": [
+                "a6",
+                "c6",
+                "d6"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Camina hacia el centro: g3, f4, e5, d5.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "g3",
+                "f4",
+                "e5",
+                "d5"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Su rey no puede cuidar todas las casillas.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "h2",
+                "g3"
+              ]
+            },
+            {
+              "mover": [
+                "a8",
+                "b7"
+              ]
+            },
+            {
+              "mover": [
+                "g3",
+                "f4"
+              ]
+            },
+            {
+              "mover": [
+                "b7",
+                "c7"
+              ]
+            },
+            {
+              "mover": [
+                "f4",
+                "e5"
+              ]
+            },
+            {
+              "mover": [
+                "c7",
+                "d7"
+              ]
+            },
+            {
+              "mover": [
+                "e5",
+                "d5"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: camina con el rey hacia el peón rival.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "h2",

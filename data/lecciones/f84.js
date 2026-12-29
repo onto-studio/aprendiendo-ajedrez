@@ -17,16 +17,79 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "Si el peón pasado está cerca, el que defiende tiene contrajuego.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Son tablas: el rival tiene con qué defenderse.",
+          "di": "Los peones de la columna a están trabados.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "a6",
+                "a7"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Tu peón d está muy cerca de su rey.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "d3"
+              ],
+              "tipo": "x"
+            },
+            {
+              "flecha": [
+                "d2",
+                "d8"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "El rival lo frena y todavía puede defender a7: tablas.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "c4",
+                "c5",
+                "d5",
+                "d6"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: son tablas: el rival tiene con qué defenderse.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "d1",

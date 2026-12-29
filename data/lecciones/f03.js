@@ -17,16 +17,109 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Si tu rey pisa una casilla clave delante del peón, el peón corona.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Primero avanza el rey, después el peón.",
+          "di": "Estas son las casillas clave del peón de f5.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "e6",
+                "f6",
+                "g6",
+                "e7",
+                "f7",
+                "g7"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Tu rey ya pisa una: el peón va a coronar.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "e6",
+                "f6",
+                "g6",
+                "e7",
+                "f7",
+                "g7"
+              ],
+              "tipo": "zona"
+            },
+            {
+              "marcar": [
+                "e6"
+              ],
+              "tipo": "sol"
+            },
+            {
+              "flecha": [
+                "f5",
+                "f8"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Primero avanza el rey y abre el camino; el peón va detrás.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "e6",
+                "f6"
+              ]
+            },
+            {
+              "mover": [
+                "f8",
+                "e8"
+              ]
+            },
+            {
+              "mover": [
+                "f6",
+                "g7"
+              ]
+            },
+            {
+              "flecha": [
+                "f5",
+                "f8"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: primero avanza el rey, después el peón.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "e6",

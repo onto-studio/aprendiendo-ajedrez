@@ -17,16 +17,87 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "Un corte por la fila no basta si el que defiende tiene lado largo.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Da jaques desde el lado.",
+          "di": "Tu torre está delante de su peón.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "e1",
+                "e5"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Hazla trabajar de lado: desde a1 puede dar jaques.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "e1",
+                "a1"
+              ]
+            },
+            {
+              "flecha": [
+                "a1",
+                "a6"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Alterna a1 y d1 para jaquear o cortar a su rey.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "e1",
+                "a1"
+              ]
+            },
+            {
+              "flecha": [
+                "a1",
+                "d1"
+              ]
+            },
+            {
+              "flecha": [
+                "d1",
+                "d6"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: da jaques desde el lado.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "e1",

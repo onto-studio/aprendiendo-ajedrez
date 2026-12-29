@@ -17,16 +17,74 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "Si tu rival no está arrinconado, puede defenderse.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Con calma y sin adelantar peones antes de tiempo.",
+          "di": "Su rey está delante de tus peones.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "g7",
+                "g6"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Y su torre los ataca por la fila 5.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": "linea:b5-h5",
+              "tipo": "luz"
+            }
+          ]
+        },
+        {
+          "di": "Puedes mejorar tu torre, pero si él no se equivoca son tablas.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "a6",
+                "g6"
+              ]
+            },
+            {
+              "flecha": [
+                "a6",
+                "c6"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: con calma y sin adelantar peones antes de tiempo.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "a6",

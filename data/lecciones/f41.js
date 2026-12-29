@@ -17,16 +17,79 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Dos peones juntos en sexta suelen ganar aunque los alfiles sean distintos.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Lleva tu rey al lado que el alfil rival no puede cubrir.",
+          "di": "Tus peones en sexta quieren e7 y f7.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "e6",
+                "e7"
+              ]
+            },
+            {
+              "flecha": [
+                "f6",
+                "f7"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Su alfil va por casillas oscuras; tu alfil manda en las claras.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": "linea:a3-f8",
+              "tipo": "luz"
+            },
+            {
+              "marcar": "linea:b5-e8",
+              "tipo": "luz"
+            }
+          ]
+        },
+        {
+          "di": "Tu rey entra por f5, g6 y f7, donde su alfil no puede tocarlo.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "f5",
+                "g6",
+                "f7"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: lleva tu rey al lado que el alfil rival no puede cubrir.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "d3",

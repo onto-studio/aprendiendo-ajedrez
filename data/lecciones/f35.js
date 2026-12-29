@@ -17,16 +17,85 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Si una diagonal del alfil rival es muy corta, el peón pasa.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Obliga al alfil a la diagonal corta y échalo.",
+          "di": "Su alfil cuida b7 desde una diagonal larga y desde otra corta.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": "linea:a8-h1",
+              "tipo": "luz"
+            },
+            {
+              "marcar": "linea:a6-c8",
+              "tipo": "luz"
+            }
+          ]
+        },
+        {
+          "di": "La corta tiene solo tres casillas: ahí no le alcanza.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "a6",
+                "b7",
+                "c8"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Tu alfil va a c8 y b7 para echarlo y abrir paso.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "f5",
+                "c8"
+              ]
+            },
+            {
+              "mover": [
+                "f3",
+                "e4"
+              ]
+            },
+            {
+              "mover": [
+                "c8",
+                "b7"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: obliga al alfil a la diagonal corta y échalo.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "f5",

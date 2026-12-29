@@ -17,16 +17,150 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Un peón lejano distrae al rey rival.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Deja que lo persiga y corre a comer los otros.",
+          "di": "Tu peón d, libre, distrae a su rey.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "d5",
+                "d8"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Tu rey va por el otro lado a comer h6.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "d4",
+                "e5",
+                "f5",
+                "g6"
+              ],
+              "tipo": "zona"
+            },
+            {
+              "marcar": [
+                "h6"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Él come d5, tú comes h6 y tu peón h corona.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "c4",
+                "d4"
+              ]
+            },
+            {
+              "mover": [
+                "d6",
+                "d7"
+              ]
+            },
+            {
+              "mover": [
+                "d4",
+                "e5"
+              ]
+            },
+            {
+              "mover": [
+                "d7",
+                "e7"
+              ]
+            },
+            {
+              "mover": [
+                "e5",
+                "f5"
+              ]
+            },
+            {
+              "mover": [
+                "e7",
+                "d6"
+              ]
+            },
+            {
+              "mover": [
+                "f5",
+                "g6"
+              ]
+            },
+            {
+              "mover": [
+                "d6",
+                "d5"
+              ]
+            },
+            {
+              "mover": [
+                "g6",
+                "h6"
+              ]
+            },
+            {
+              "mover": [
+                "d5",
+                "e6"
+              ]
+            },
+            {
+              "mover": [
+                "h6",
+                "g7"
+              ]
+            },
+            {
+              "flecha": [
+                "h5",
+                "h8"
+              ]
+            },
+            {
+              "marcar": [
+                "h8"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: deja que lo persiga y corre a comer los otros.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "c4",

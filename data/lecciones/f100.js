@@ -17,16 +17,81 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Con el peón de torre hay menos sitio para defenderse.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Usa la dama para separar rey y torre.",
+          "di": "Su torre está protegida por el peón.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "a6",
+                "b5"
+              ]
+            },
+            {
+              "marcar": [
+                "b5"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Con jaques, la dama intenta separarlos del rey.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "g6",
+                "f7"
+              ]
+            },
+            {
+              "flecha": [
+                "g6",
+                "d6"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Tu rey se acerca por a4 para meter presión.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "b4",
+                "a4"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: usa la dama para separar rey y torre.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "b4",

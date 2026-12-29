@@ -17,16 +17,84 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "Con un peón de la orilla a punto de coronar, el ahogado puede salvarte.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Quédate pegado a tu peón y busca el rincón.",
+          "di": "Tu peón de torre quiere coronar en h8.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "h7",
+                "h8"
+              ]
+            },
+            {
+              "marcar": [
+                "h8"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Tu rey se queda pegado al peón, en estas casillas.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "g6",
+                "g7",
+                "g8",
+                "h8"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "En la esquina aparecen ahogados: por eso la dama no puede acercar tranquila a su rey.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "h8"
+              ],
+              "tipo": "objetivo"
+            },
+            {
+              "marcar": [
+                "g8"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: quédate pegado a tu peón y busca el rincón.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "f7",

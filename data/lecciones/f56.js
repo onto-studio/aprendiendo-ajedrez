@@ -17,16 +17,93 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "Con peón central o de alfil, la torre detrás y el rey al lado aguantan.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Ataca el peón desde atrás y aparta el rey al lado corto.",
+          "di": "La torre se va atrás del peón, lejos.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "f4",
+                "f8"
+              ]
+            },
+            {
+              "marcar": "linea:e4-e8",
+              "tipo": "luz"
+            }
+          ]
+        },
+        {
+          "di": "Tu rey se queda en la primera fila, junto al camino del peón.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "d1",
+                "e1",
+                "f1"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Cuando su rey avance, la torre da jaque o ataca el peón.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "f4",
+                "f8"
+              ]
+            },
+            {
+              "mover": [
+                "d4",
+                "d3"
+              ]
+            },
+            {
+              "mover": [
+                "f8",
+                "e8"
+              ]
+            },
+            {
+              "flecha": [
+                "e8",
+                "e4"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: ataca el peón desde atrás y aparta el rey al lado corto.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "f4",

@@ -17,16 +17,111 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "Un peón pasado protegido obliga al rey a vigilarlo.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Aquí se defiende quedándose cerca del cuadrado.",
+          "di": "Su peón f4 es pasado y está protegido.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "f4",
+                "f1"
+              ]
+            },
+            {
+              "flecha": [
+                "g5",
+                "f4"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Este es su cuadrado: tu rey no debe salir de ahí.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "c1",
+                "c2",
+                "c3",
+                "c4",
+                "d1",
+                "d2",
+                "d3",
+                "d4",
+                "e1",
+                "e2",
+                "e3",
+                "e4",
+                "f1",
+                "f2",
+                "f3",
+                "f4"
+              ],
+              "tipo": "zona"
+            },
+            {
+              "marcar": [
+                "e4"
+              ],
+              "tipo": "sol"
+            }
+          ]
+        },
+        {
+          "di": "Desde dentro puedes comer lo que te dejen: son tablas.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "c1",
+                "c2",
+                "c3",
+                "c4",
+                "d1",
+                "d2",
+                "d3",
+                "d4",
+                "e1",
+                "e2",
+                "e3",
+                "e4",
+                "f1",
+                "f2",
+                "f3",
+                "f4"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: aquí se defiende quedándose cerca del cuadrado.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "e4",

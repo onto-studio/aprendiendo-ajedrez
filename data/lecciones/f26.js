@@ -17,16 +17,79 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Los peones cerca de la orilla tienen sus propias reglas.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Separa al rey de su peón con jaques.",
+          "di": "Jaque en c7 para alejar a su rey de su peón.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "e7",
+                "c7"
+              ]
+            },
+            {
+              "flecha": [
+                "c7",
+                "c3"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Mientras él se mueve, tu rey baja.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "d8",
+                "d7"
+              ]
+            },
+            {
+              "flecha": [
+                "d7",
+                "c5"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "La torre puede frenar el peón en la columna b o en la primera fila.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": "linea:b1-b4",
+              "tipo": "luz"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: separa al rey de su peón con jaques.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "e7",

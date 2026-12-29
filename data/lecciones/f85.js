@@ -17,16 +17,94 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Cuando el pasado está junto a los trabados hay detalles finos.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "No muevas el peón de torre antes de tiempo.",
+          "di": "Tu peón f7 encierra a su rey en la última fila.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "f8"
+              ],
+              "tipo": "x"
+            },
+            {
+              "flecha": [
+                "f7",
+                "f8"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "No muevas h2 todavía: primero el rey.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "e6",
+                "f6"
+              ]
+            },
+            {
+              "mover": [
+                "h7",
+                "h5"
+              ]
+            },
+            {
+              "mover": [
+                "h2",
+                "h3"
+              ]
+            },
+            {
+              "mover": [
+                "h5",
+                "h4"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Con tu rey en g6 y g7 lo dejas sin casillas.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "g6",
+                "g7"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: no muevas el peón de torre antes de tiempo.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "e6",

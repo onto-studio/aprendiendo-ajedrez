@@ -17,16 +17,135 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Dos peones bien colocados pueden encerrar al alfil rival.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Avanza paso a paso y ciérrale las casillas.",
+          "di": "Los dos peones le van cerrando casillas al alfil rival.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "f2",
+                "f4"
+              ]
+            },
+            {
+              "flecha": [
+                "e2",
+                "e4"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Avanza paso a paso, siempre protegidos.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "f2",
+                "f4"
+              ]
+            },
+            {
+              "mover": [
+                "g7",
+                "f8"
+              ]
+            },
+            {
+              "mover": [
+                "e2",
+                "e4"
+              ]
+            },
+            {
+              "mover": [
+                "f7",
+                "e7"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Al final, con e5, su alfil queda enjaulado.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "f2",
+                "f4"
+              ]
+            },
+            {
+              "mover": [
+                "g7",
+                "f8"
+              ]
+            },
+            {
+              "mover": [
+                "e2",
+                "e4"
+              ]
+            },
+            {
+              "mover": [
+                "f7",
+                "e7"
+              ]
+            },
+            {
+              "mover": [
+                "d3",
+                "c4"
+              ]
+            },
+            {
+              "mover": [
+                "f8",
+                "g7"
+              ]
+            },
+            {
+              "mover": [
+                "e4",
+                "e5"
+              ]
+            },
+            {
+              "marcar": [
+                "g7"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: avanza paso a paso y ciérrale las casillas.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "f2",

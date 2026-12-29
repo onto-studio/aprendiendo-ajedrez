@@ -17,16 +17,81 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "El alfil y el caballo juntos forman una barrera que encierra al rey.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Lleva al rey rival al rincón del color de tu alfil.",
+          "di": "Tu alfil va por las claras: el mate será en a8 o en h1.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "a8",
+                "h1"
+              ],
+              "tipo": "objetivo"
+            },
+            {
+              "marcar": "linea:a2-g8",
+              "tipo": "luz"
+            }
+          ]
+        },
+        {
+          "di": "El caballo cubre las casillas que el alfil no puede.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "b2",
+                "b4",
+                "c5",
+                "e5",
+                "f4",
+                "f2",
+                "e1",
+                "c1"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Acerca el rey antes de dar jaques.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "d5",
+                "e5"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: lleva al rey rival al rincón del color de tu alfil.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "d5",

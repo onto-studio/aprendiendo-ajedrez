@@ -17,16 +17,118 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Los peones doblados cuestan más para crear un pasado, pero se puede.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Entrega peones para abrir camino a tu rey.",
+          "di": "Con f y g puedes crear un peón libre.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "f4",
+                "f5"
+              ]
+            },
+            {
+              "flecha": [
+                "g4",
+                "g5"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Jaque con f5 y se cambian peones.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "f4",
+                "f5"
+              ]
+            },
+            {
+              "mover": [
+                "g6",
+                "f5"
+              ]
+            },
+            {
+              "mover": [
+                "g4",
+                "f5"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Luego tu rey avanza: f4, e5.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "f4",
+                "f5"
+              ]
+            },
+            {
+              "mover": [
+                "g6",
+                "f5"
+              ]
+            },
+            {
+              "mover": [
+                "g4",
+                "f5"
+              ]
+            },
+            {
+              "mover": [
+                "e6",
+                "f6"
+              ]
+            },
+            {
+              "mover": [
+                "e4",
+                "f4"
+              ]
+            },
+            {
+              "marcar": [
+                "e5",
+                "e6"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: entrega peones para abrir camino a tu rey.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "f4",

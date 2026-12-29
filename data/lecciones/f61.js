@@ -17,16 +17,81 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Tu torre corta y además amenaza mate.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Atento a las amenazas de mate: ahorran mucho trabajo.",
+          "di": "La torre en b1 encierra a su rey en la orilla.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": "linea:b1-b8",
+              "tipo": "luz"
+            },
+            {
+              "marcar": [
+                "a6"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Si tu rey se acerca, aparecen amenazas de mate.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "c4",
+                "c5",
+                "c6"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Entonces el peón avanza solo.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "d4",
+                "d8"
+              ]
+            },
+            {
+              "marcar": [
+                "d8"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: atento a las amenazas de mate: ahorran mucho trabajo.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "d3",

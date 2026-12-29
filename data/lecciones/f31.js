@@ -17,16 +17,99 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Si el rey ayuda a la torre y llega delante, frena los dos peones.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Ataca por detrás y corta al rey rival.",
+          "di": "Sus dos peones quieren bajar a d1 y e1.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "d3",
+                "d1"
+              ]
+            },
+            {
+              "flecha": [
+                "e3",
+                "e1"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Tu rey en e1 les tapa el paso.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "e1"
+              ],
+              "tipo": "objetivo"
+            },
+            {
+              "marcar": [
+                "d1",
+                "d2",
+                "e2"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "La torre sube a a8 y ataca desde atrás por la columna e.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "a1",
+                "a8"
+              ]
+            },
+            {
+              "mover": [
+                "e4",
+                "d4"
+              ]
+            },
+            {
+              "mover": [
+                "a8",
+                "e8"
+              ]
+            },
+            {
+              "marcar": "linea:e3-e8",
+              "tipo": "luz"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: ataca por detrás y corta al rey rival.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "a1",

@@ -17,16 +17,139 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Hay que sacar tu rey del rincón con ayuda de la torre.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Arma un refugio con la torre para salir sin jaques.",
+          "di": "Tu rey está atrapado: su torre domina la columna b.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": "linea:b1-b8",
+              "tipo": "luz"
+            },
+            {
+              "marcar": [
+                "a8"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Tu torre da la vuelta para llegar a b8.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "e2",
+                "h2"
+              ]
+            },
+            {
+              "mover": [
+                "f7",
+                "e7"
+              ]
+            },
+            {
+              "mover": [
+                "h2",
+                "h8"
+              ]
+            },
+            {
+              "mover": [
+                "e7",
+                "d6"
+              ]
+            },
+            {
+              "mover": [
+                "h8",
+                "b8"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Con la columna tapada, tu rey sale por b7.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "e2",
+                "h2"
+              ]
+            },
+            {
+              "mover": [
+                "f7",
+                "e7"
+              ]
+            },
+            {
+              "mover": [
+                "h2",
+                "h8"
+              ]
+            },
+            {
+              "mover": [
+                "e7",
+                "d6"
+              ]
+            },
+            {
+              "mover": [
+                "h8",
+                "b8"
+              ]
+            },
+            {
+              "mover": [
+                "b1",
+                "a1"
+              ]
+            },
+            {
+              "mover": [
+                "a8",
+                "b7"
+              ]
+            },
+            {
+              "marcar": [
+                "b7"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: arma un refugio con la torre para salir sin jaques.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "e2",

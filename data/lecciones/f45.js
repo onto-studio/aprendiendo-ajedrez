@@ -17,16 +17,77 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "Un solo alfil puede vigilar los dos peones desde una diagonal.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "El que defiende no se mueve de su puesto.",
+          "di": "Desde c7 su alfil frena tu peón c.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "c6",
+                "c7"
+              ]
+            },
+            {
+              "marcar": [
+                "c7"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Y en la misma diagonal vigila f4, delante de tu otro peón.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": "linea:b8-h2",
+              "tipo": "luz"
+            },
+            {
+              "marcar": [
+                "f4"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Mientras no salga de esa diagonal, no puedes pasar.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": "linea:b8-h2",
+              "tipo": "luz"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: el que defiende no se mueve de su puesto.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "e4",

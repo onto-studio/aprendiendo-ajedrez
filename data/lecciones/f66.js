@@ -17,16 +17,139 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "La torre ataca el peón de costado y lo ata.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Espera atacando el peón; cuando avance, ponte detrás.",
+          "di": "Tu torre va a mirar el peón desde el costado.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "a8",
+                "f8"
+              ]
+            },
+            {
+              "flecha": [
+                "f8",
+                "f3"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Jaque en f8 y luego a f3: desde ahí atacas a3.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "f2",
+                "g2"
+              ]
+            },
+            {
+              "mover": [
+                "g7",
+                "f6"
+              ]
+            },
+            {
+              "mover": [
+                "a8",
+                "f8"
+              ]
+            },
+            {
+              "mover": [
+                "f6",
+                "e5"
+              ]
+            },
+            {
+              "mover": [
+                "f8",
+                "f3"
+              ]
+            },
+            {
+              "marcar": "linea:a3-f3",
+              "tipo": "luz"
+            }
+          ]
+        },
+        {
+          "di": "Si su rey se acerca a la torre, jaques de lado.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "f2",
+                "g2"
+              ]
+            },
+            {
+              "mover": [
+                "g7",
+                "f6"
+              ]
+            },
+            {
+              "mover": [
+                "a8",
+                "f8"
+              ]
+            },
+            {
+              "mover": [
+                "f6",
+                "e5"
+              ]
+            },
+            {
+              "mover": [
+                "f8",
+                "f3"
+              ]
+            },
+            {
+              "mover": [
+                "e5",
+                "d4"
+              ]
+            },
+            {
+              "flecha": [
+                "f3",
+                "f4"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: espera atacando el peón; cuando avance, ponte detrás.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "f2",

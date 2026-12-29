@@ -17,16 +17,125 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "Ocupar una casilla clave no siempre alcanza para ganar.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "A veces se salva la partida dejando caer un peón.",
+          "di": "Avanza f4: los peones quedan trabados.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "f3",
+                "f4"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Deja que coman f4 y ponte frente a su rey.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "f3",
+                "f4"
+              ]
+            },
+            {
+              "mover": [
+                "d4",
+                "e4"
+              ]
+            },
+            {
+              "mover": [
+                "g1",
+                "g2"
+              ]
+            },
+            {
+              "mover": [
+                "e4",
+                "f4"
+              ]
+            },
+            {
+              "mover": [
+                "g2",
+                "f2"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Cara a cara con su rey, no lo dejas pasar: tablas.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "f3",
+                "f4"
+              ]
+            },
+            {
+              "mover": [
+                "d4",
+                "e4"
+              ]
+            },
+            {
+              "mover": [
+                "g1",
+                "g2"
+              ]
+            },
+            {
+              "mover": [
+                "e4",
+                "f4"
+              ]
+            },
+            {
+              "mover": [
+                "g2",
+                "f2"
+              ]
+            },
+            {
+              "marcar": [
+                "e3",
+                "f3",
+                "g3"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: a veces se salva la partida dejando caer un peón.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "f3",

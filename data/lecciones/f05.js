@@ -17,16 +17,101 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "También se hace tablas encerrando al rey rival junto a la orilla.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "No dejes que su rey salga de delante de su propio peón.",
+          "di": "Su peón va hacia a1 y su rey quiere ayudarlo.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "a5",
+                "a1"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Cuando su rey va a la orilla, ponte en c2.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "d2",
+                "c1"
+              ]
+            },
+            {
+              "mover": [
+                "b3",
+                "a2"
+              ]
+            },
+            {
+              "mover": [
+                "c1",
+                "c2"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Le cierras b1, b2 y b3: su rey queda encerrado delante de su peón.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "d2",
+                "c1"
+              ]
+            },
+            {
+              "mover": [
+                "b3",
+                "a2"
+              ]
+            },
+            {
+              "mover": [
+                "c1",
+                "c2"
+              ]
+            },
+            {
+              "marcar": [
+                "b1",
+                "b2",
+                "b3"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: no dejes que su rey salga de delante de su propio peón.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "d2",

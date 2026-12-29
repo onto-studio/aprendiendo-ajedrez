@@ -17,16 +17,115 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "A veces basta con esperar para que el rival quede obligado a moverse mal.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Una jugada de espera de la torre puede ganar la partida.",
+          "di": "La torre mira al peón desde atrás.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "e4",
+                "e2"
+              ]
+            },
+            {
+              "marcar": "linea:e2-e5",
+              "tipo": "luz"
+            }
+          ]
+        },
+        {
+          "di": "Cuando el peón avanza, baja la torre a e1 y espera.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "e4",
+                "e2"
+              ]
+            },
+            {
+              "mover": [
+                "e5",
+                "e4"
+              ]
+            },
+            {
+              "mover": [
+                "e2",
+                "e1"
+              ]
+            },
+            {
+              "flecha": [
+                "e1",
+                "e4"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Ahora es el rival quien debe moverse, y tu rey se acerca.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "e4",
+                "e2"
+              ]
+            },
+            {
+              "mover": [
+                "e5",
+                "e4"
+              ]
+            },
+            {
+              "mover": [
+                "e2",
+                "e1"
+              ]
+            },
+            {
+              "mover": [
+                "f5",
+                "e5"
+              ]
+            },
+            {
+              "mover": [
+                "f7",
+                "e7"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: una jugada de espera de la torre puede ganar la partida.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "e4",

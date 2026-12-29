@@ -17,16 +17,81 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Si la torre defensora está demasiado cerca, el peón central gana.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Cada jugada cuenta: ve despacio y con cuidado.",
+          "di": "Su torre está muy cerca de tu rey: casi no tiene sitio.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "b8",
+                "e8"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Con Kd6 descubres un jaque de tu torre.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "e7",
+                "d6"
+              ]
+            },
+            {
+              "flecha": [
+                "a7",
+                "g7"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Tu rey se acerca a su torre y el peón avanza.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "e6",
+                "e8"
+              ]
+            },
+            {
+              "marcar": [
+                "e8"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: cada jugada cuenta: ve despacio y con cuidado.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "e7",

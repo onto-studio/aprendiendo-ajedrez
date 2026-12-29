@@ -17,16 +17,83 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Si atacas desde atrás con tu rey, el peón de la orilla cae.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Los jaques empujan al rey rival delante de su peón.",
+          "di": "Jaque en h4: su rey tiene que ponerse delante.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "h8",
+                "h4"
+              ]
+            },
+            {
+              "flecha": [
+                "h4",
+                "b4"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Tu rey lo sigue desde atrás y lo empuja.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "b5",
+                "b4",
+                "b3"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Entre rey y torre el peón nunca llega a a1.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "a1"
+              ],
+              "tipo": "objetivo"
+            },
+            {
+              "flecha": [
+                "a4",
+                "a1"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: los jaques empujan al rey rival delante de su peón.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "h8",

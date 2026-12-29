@@ -17,16 +17,105 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Con peones de alfil y torre lo importante es cómo avanzan.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Avanza el peón de alfil en el momento justo.",
+          "di": "Tus peones amenazan avanzar a f6 y h7.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "f5",
+                "f6"
+              ]
+            },
+            {
+              "flecha": [
+                "h6",
+                "h7"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Tu rey va a f6.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "g5",
+                "f6"
+              ]
+            },
+            {
+              "mover": [
+                "g1",
+                "h1"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Con jaque en g7 el rey se acomoda y los peones siguen.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "g5",
+                "f6"
+              ]
+            },
+            {
+              "mover": [
+                "g1",
+                "h1"
+              ]
+            },
+            {
+              "mover": [
+                "b7",
+                "g7"
+              ]
+            },
+            {
+              "mover": [
+                "g8",
+                "f8"
+              ]
+            },
+            {
+              "mover": [
+                "f6",
+                "g6"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: avanza el peón de alfil en el momento justo.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "g5",

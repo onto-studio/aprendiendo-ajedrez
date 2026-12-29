@@ -17,16 +17,141 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Dar una vuelta en triángulo con el rey pasa el turno al rival.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Tres jugadas para volver al mismo sitio, pero le toca a él.",
+          "di": "El triángulo: d5, d4 y c4.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "d5",
+                "d4"
+              ]
+            },
+            {
+              "flecha": [
+                "d4",
+                "c4"
+              ]
+            },
+            {
+              "flecha": [
+                "c4",
+                "d5"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Das la vuelta mientras su rey espera.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "d5",
+                "d4"
+              ]
+            },
+            {
+              "mover": [
+                "c8",
+                "d8"
+              ]
+            },
+            {
+              "mover": [
+                "d4",
+                "c4"
+              ]
+            },
+            {
+              "mover": [
+                "d8",
+                "c8"
+              ]
+            },
+            {
+              "mover": [
+                "c4",
+                "d5"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Es la misma posición, pero ahora le toca a él.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "d5",
+                "d4"
+              ]
+            },
+            {
+              "mover": [
+                "c8",
+                "d8"
+              ]
+            },
+            {
+              "mover": [
+                "d4",
+                "c4"
+              ]
+            },
+            {
+              "mover": [
+                "d8",
+                "c8"
+              ]
+            },
+            {
+              "mover": [
+                "c4",
+                "d5"
+              ]
+            },
+            {
+              "marcar": [
+                "d5"
+              ],
+              "tipo": "sol"
+            },
+            {
+              "marcar": [
+                "c8"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: tres jugadas para volver al mismo sitio, pero le toca a él.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "d5",

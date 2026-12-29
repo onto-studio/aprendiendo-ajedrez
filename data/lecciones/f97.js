@@ -17,16 +17,103 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Con el peón en quinta todavía hay forma de ganar.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Avanza el peón cuando tu rey esté bien puesto.",
+          "di": "Su alfil vigila f7.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": "linea:a2-g8",
+              "tipo": "luz"
+            },
+            {
+              "marcar": [
+                "f7"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Tu rey va a f6 y amenaza mate con la torre.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "e5",
+                "f6"
+              ]
+            },
+            {
+              "mover": [
+                "f8",
+                "g8"
+              ]
+            },
+            {
+              "flecha": [
+                "b7",
+                "b8"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Luego entra en e7 y empuja el peón.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "e5",
+                "f6"
+              ]
+            },
+            {
+              "mover": [
+                "f8",
+                "g8"
+              ]
+            },
+            {
+              "mover": [
+                "f6",
+                "e7"
+              ]
+            },
+            {
+              "flecha": [
+                "f5",
+                "f6"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: avanza el peón cuando tu rey esté bien puesto.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "e5",

@@ -17,16 +17,87 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "Si tu rey está detrás del peón, el rival puede lograr tablas.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Da jaques desde un lado y no dejes que el peón avance gratis.",
+          "di": "Su peón quiere llegar a b1.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "b4",
+                "b1"
+              ]
+            },
+            {
+              "marcar": [
+                "b1"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Jaque de lado en h4.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "h8",
+                "h4"
+              ]
+            },
+            {
+              "flecha": [
+                "h4",
+                "c4"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Su rey va por delante del peón y el tuyo llega por detrás: el rival se defiende.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "c6",
+                "c5"
+              ]
+            },
+            {
+              "marcar": [
+                "c3"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: da jaques desde un lado y no dejes que el peón avance gratis.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "h8",

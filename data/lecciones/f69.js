@@ -17,16 +17,92 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "Dos peones centrales y unidos ganan si avanzan bien apoyados.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Corta al rey rival y avanza con orden.",
+          "di": "Dos peones centrales y juntos.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "d4",
+                "d5"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Tu torre en la fila 7 le corta el paso al rey.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": "linea:a7-h7",
+              "tipo": "luz"
+            }
+          ]
+        },
+        {
+          "di": "Mejora la torre y avanza d6 cuando esté protegido.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "g7",
+                "b7"
+              ]
+            },
+            {
+              "mover": [
+                "h6",
+                "g6"
+              ]
+            },
+            {
+              "mover": [
+                "b7",
+                "b6"
+              ]
+            },
+            {
+              "mover": [
+                "g6",
+                "g4"
+              ]
+            },
+            {
+              "mover": [
+                "d5",
+                "d6"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: corta al rey rival y avanza con orden.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "g7",

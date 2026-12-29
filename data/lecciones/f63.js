@@ -17,16 +17,91 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "Si tu rey queda una fila delante del peón rival, hay defensa.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Ataca por un lado y por detrás.",
+          "di": "Su torre te corta por la fila 3.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": "linea:a3-h3",
+              "tipo": "luz"
+            }
+          ]
+        },
+        {
+          "di": "Pero tu rey está una fila delante de su peón.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "e4"
+              ],
+              "tipo": "sol"
+            },
+            {
+              "flecha": [
+                "c5",
+                "c1"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Ataca el peón con la torre desde atrás y desde el lado.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "c1",
+                "b1"
+              ]
+            },
+            {
+              "mover": [
+                "h3",
+                "g3"
+              ]
+            },
+            {
+              "mover": [
+                "b1",
+                "b2"
+              ]
+            },
+            {
+              "flecha": [
+                "b2",
+                "c2"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: ataca por un lado y por detrás.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "c1",

@@ -17,16 +17,92 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Dos peones con el rey rival al fondo pueden ganar.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Acerca tu rey para escapar de los jaques.",
+          "di": "Su rey está atrapado en la última fila.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "g8"
+              ],
+              "tipo": "x"
+            },
+            {
+              "flecha": [
+                "f6",
+                "f8"
+              ]
+            },
+            {
+              "flecha": [
+                "h6",
+                "h8"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Tu rey camina para escapar de los jaques.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "f5",
+                "e6",
+                "d6",
+                "d7",
+                "d8",
+                "e8"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Al final la torre tapa en e7 y un peón corona.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "b7",
+                "e7"
+              ]
+            },
+            {
+              "flecha": [
+                "f6",
+                "f7"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: acerca tu rey para escapar de los jaques.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "g5",

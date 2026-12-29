@@ -17,16 +17,88 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "Al peón de la orilla todavía se le puede dar la vuelta con el caballo.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Da la vuelta con saltos precisos hasta frenar el peón.",
+          "di": "Su peón quiere llegar a h1.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "h3",
+                "h1"
+              ]
+            },
+            {
+              "marcar": [
+                "h1"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "El caballo rodea al rey: jaque en g4 y luego a e3.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "e5",
+                "g4"
+              ]
+            },
+            {
+              "mover": [
+                "h2",
+                "g3"
+              ]
+            },
+            {
+              "mover": [
+                "g4",
+                "e3"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Desde f1 y h2 el caballo frena el peón.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "f1",
+                "h2"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: da la vuelta con saltos precisos hasta frenar el peón.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "e5",

@@ -17,16 +17,80 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "Parece increíble: dos peones unidos pueden no ganar.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Si la torre rival ataca bien, no hay forma de pasar.",
+          "di": "Tus peones unidos están frenados por su rey.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "g6"
+              ],
+              "tipo": "x"
+            },
+            {
+              "flecha": [
+                "g5",
+                "g6"
+              ]
+            },
+            {
+              "flecha": [
+                "h6",
+                "h7"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Su torre vigila la sexta fila y puede dar jaques.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": "linea:a6-f6",
+              "tipo": "luz"
+            }
+          ]
+        },
+        {
+          "di": "Si te apresuras, pierdes un peón.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "g5",
+                "h6"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: si la torre rival ataca bien, no hay forma de pasar.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "b4",

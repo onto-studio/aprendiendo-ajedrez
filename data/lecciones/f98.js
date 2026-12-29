@@ -17,16 +17,85 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "El alfil solo tiene que vigilar la casilla por donde pasa el peón.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Son tablas: aprende la fortaleza.",
+          "di": "Su alfil vigila h7 desde la diagonal.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": "linea:b1-h7",
+              "tipo": "luz"
+            },
+            {
+              "marcar": [
+                "h7"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Su rey está en la esquina, delante del peón.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "h8"
+              ],
+              "tipo": "x"
+            },
+            {
+              "flecha": [
+                "h6",
+                "h8"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Si empujas a h7, lo comen y no queda con qué ganar.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "h6",
+                "h7"
+              ]
+            },
+            {
+              "flecha": [
+                "c2",
+                "h7"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: son tablas: aprende la fortaleza.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "a7",

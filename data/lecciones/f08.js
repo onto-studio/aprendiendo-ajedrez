@@ -17,16 +17,85 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "El caballo aguanta contra la torre si no se separa de su rey.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Rey y caballo juntitos: así no te cazan el caballo.",
+          "di": "Tu caballo está pegado a tu rey y se protegen.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "d1",
+                "e1"
+              ],
+              "tipo": "zona"
+            },
+            {
+              "flecha": [
+                "e1",
+                "d1"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Con jaque en f2 sacas a su rey de encima.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "d1",
+                "f2"
+              ]
+            },
+            {
+              "flecha": [
+                "f2",
+                "d3"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "El caballo vuelve siempre cerca: si se aleja, la torre lo caza.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "d2",
+                "e2",
+                "f1",
+                "f2"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: rey y caballo juntitos: así no te cazan el caballo.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "d1",

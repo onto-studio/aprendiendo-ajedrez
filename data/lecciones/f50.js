@@ -17,16 +17,111 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "El rey defensor y su alfil se reparten el trabajo.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "Que tu rey nunca salga del cuadrado del peón.",
+          "di": "Sus peones quieren b1 y f1.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "b3",
+                "b1"
+              ]
+            },
+            {
+              "flecha": [
+                "f5",
+                "f1"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Este es el cuadrado del peón f: tu rey está dentro.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "b1",
+                "b2",
+                "b3",
+                "b4",
+                "b5",
+                "c1",
+                "c2",
+                "c3",
+                "c4",
+                "c5",
+                "d1",
+                "d2",
+                "d3",
+                "d4",
+                "d5",
+                "e1",
+                "e2",
+                "e3",
+                "e4",
+                "e5",
+                "f1",
+                "f2",
+                "f3",
+                "f4",
+                "f5"
+              ],
+              "tipo": "zona"
+            },
+            {
+              "marcar": [
+                "e5"
+              ],
+              "tipo": "sol"
+            }
+          ]
+        },
+        {
+          "di": "Del peón b se encarga tu alfil desde b2.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "c1",
+                "b2"
+              ]
+            },
+            {
+              "flecha": [
+                "b2",
+                "b3"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: que tu rey nunca salga del cuadrado del peón.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "c1",

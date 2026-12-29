@@ -17,16 +17,88 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "Para dar jaques de lado, la torre necesita mucho espacio.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "El rey al lado corto, la torre al lado largo.",
+          "di": "Su peón está por coronar en e1.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "e2",
+                "e1"
+              ]
+            },
+            {
+              "marcar": [
+                "e1"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Jaque de lado desde lejos.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "a7",
+                "a1"
+              ]
+            },
+            {
+              "flecha": [
+                "a1",
+                "e1"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Todo este espacio es el lado largo: aquí trabaja tu torre.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "a1",
+                "a2",
+                "a3",
+                "a4",
+                "b1",
+                "b2",
+                "b3",
+                "b4"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: el rey al lado corto, la torre al lado largo.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "a7",

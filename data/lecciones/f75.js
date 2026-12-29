@@ -17,16 +17,134 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas."
-        },
-        {
-          "di": "Con tu torre delante de tu peón, queda atada y es difícil ganar.",
+          "di": "Tú juegas con blancas. Con buen juego de los dos, son tablas.",
           "hacer": []
         },
         {
-          "di": "El rival te persigue a jaques: son tablas.",
+          "di": "Tu torre está atada: si sale de a8, pierdes el peón a7.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "a8"
+              ],
+              "tipo": "x"
+            },
+            {
+              "flecha": [
+                "a1",
+                "a7"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Su rey se queda en g7 o h7, donde no estorba su torre.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "g7",
+                "h7"
+              ],
+              "tipo": "zona"
+            }
+          ]
+        },
+        {
+          "di": "Cuando tu rey llega a b6, lo persigue a jaques desde atrás.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "g2",
+                "f3"
+              ]
+            },
+            {
+              "mover": [
+                "a1",
+                "a2"
+              ]
+            },
+            {
+              "mover": [
+                "f3",
+                "e4"
+              ]
+            },
+            {
+              "mover": [
+                "a2",
+                "a1"
+              ]
+            },
+            {
+              "mover": [
+                "e4",
+                "d5"
+              ]
+            },
+            {
+              "mover": [
+                "a1",
+                "a2"
+              ]
+            },
+            {
+              "mover": [
+                "d5",
+                "c6"
+              ]
+            },
+            {
+              "mover": [
+                "a2",
+                "a1"
+              ]
+            },
+            {
+              "mover": [
+                "c6",
+                "b6"
+              ]
+            },
+            {
+              "mover": [
+                "a1",
+                "b1"
+              ]
+            },
+            {
+              "marcar": "linea:b1-b5",
+              "tipo": "luz"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: el rival te persigue a jaques: son tablas.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "g2",

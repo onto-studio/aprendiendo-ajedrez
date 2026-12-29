@@ -17,16 +17,141 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "La dama da jaques hasta obligar al rey a taparle el paso a su peón.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Cuando el rey se pone delante, acerca tu rey un paso.",
+          "di": "Su peón quiere coronar en g1.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "g2",
+                "g1"
+              ]
+            },
+            {
+              "marcar": [
+                "g1"
+              ],
+              "tipo": "objetivo"
+            }
+          ]
+        },
+        {
+          "di": "Con jaques, obliga a su rey a ponerse delante de su peón.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "d6",
+                "f4"
+              ]
+            },
+            {
+              "mover": [
+                "f2",
+                "e2"
+              ]
+            },
+            {
+              "mover": [
+                "f4",
+                "g3"
+              ]
+            },
+            {
+              "mover": [
+                "e2",
+                "f1"
+              ]
+            },
+            {
+              "mover": [
+                "g3",
+                "f3"
+              ]
+            },
+            {
+              "mover": [
+                "f1",
+                "g1"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Ahora el peón está tapado: tienes tiempo de acercar tu rey.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "d6",
+                "f4"
+              ]
+            },
+            {
+              "mover": [
+                "f2",
+                "e2"
+              ]
+            },
+            {
+              "mover": [
+                "f4",
+                "g3"
+              ]
+            },
+            {
+              "mover": [
+                "e2",
+                "f1"
+              ]
+            },
+            {
+              "mover": [
+                "g3",
+                "f3"
+              ]
+            },
+            {
+              "mover": [
+                "f1",
+                "g1"
+              ]
+            },
+            {
+              "mover": [
+                "g8",
+                "g7"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: cuando el rey se pone delante, acerca tu rey un paso.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "d6",

@@ -17,16 +17,89 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "Un caballo en el rincón casi no tiene saltos y se vuelve un blanco.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Busca el golpe directo con la torre.",
+          "di": "El caballo rival no tiene dónde saltar: todas sus casillas están tomadas.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "e7",
+                "f6",
+                "h6"
+              ],
+              "tipo": "x"
+            },
+            {
+              "flecha": [
+                "g8",
+                "h6"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Lleva la torre a h7: tu rey la protege.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "flecha": [
+                "a7",
+                "h7"
+              ]
+            },
+            {
+              "flecha": [
+                "g6",
+                "h7"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "¡Jaque mate!",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "a7",
+                "h7"
+              ]
+            },
+            {
+              "marcar": [
+                "h8"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: busca el golpe directo con la torre.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "a7",

@@ -17,16 +17,88 @@ export default {
       "modo": "suelta",
       "pasos": [
         {
-          "hacer": [],
-          "di": "Tú juegas con blancas. Jugando bien, esto se gana."
-        },
-        {
-          "di": "La forma más sencilla de ganar: la torre corta al rey por una fila.",
+          "di": "Tú juegas con blancas. Jugando bien, esto se gana.",
           "hacer": []
         },
         {
-          "di": "Con el rey rival cortado, avanza tu rey y luego el peón.",
+          "di": "Tu torre corta al rey rival por la fila 5.",
           "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": "linea:a5-h5",
+              "tipo": "luz"
+            }
+          ]
+        },
+        {
+          "di": "Su rey no puede subir al camino de tu peón.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "marcar": [
+                "b5",
+                "b6",
+                "b7",
+                "b8"
+              ],
+              "tipo": "x"
+            }
+          ]
+        },
+        {
+          "di": "Mejora la torre, sube el rey y después el peón.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
+            {
+              "mover": [
+                "c5",
+                "c6"
+              ]
+            },
+            {
+              "mover": [
+                "a8",
+                "b8"
+              ]
+            },
+            {
+              "mover": [
+                "c6",
+                "a6"
+              ]
+            },
+            {
+              "flecha": [
+                "b3",
+                "a4"
+              ]
+            }
+          ]
+        },
+        {
+          "di": "Recuerda: con el rey rival cortado, avanza tu rey y luego el peón.",
+          "hacer": [
+            {
+              "limpiar": true
+            },
+            {
+              "reiniciar": true
+            },
             {
               "flecha": [
                 "c5",
