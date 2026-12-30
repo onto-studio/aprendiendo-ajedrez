@@ -1,6 +1,6 @@
 # Licencia del contenido: CC BY 4.0
 
-Copyright (c) 2026 Ontoterrorist
+Copyright (c) 2026 Onto-studio
 
 Estos materiales se publican bajo la licencia **Creative Commons Atribución 4.0 Internacional (CC BY 4.0)**.
 
@@ -18,7 +18,7 @@ Puedes copiar, redistribuir, adaptar y usar estos materiales, incluso con fines 
 
 Basta una línea visible, por ejemplo:
 
-> "De Peón a Rey" de Ontoterrorist, CC BY 4.0. https://github.com/ontoterrorist/de-peon-a-rey
+> "De Peón a Rey" de Onto-studio, CC BY 4.0. https://github.com/onto-studio/de-peon-a-rey
 
 Indica también si hiciste cambios.
 

@@ -41,7 +41,7 @@ La app no envía datos a ningún sitio: no hay cuentas, analítica, anuncios, fu
 
 ## Licencia del proyecto
 
-Copyright (c) 2026 Ontoterrorist. Son varias licencias, cada una para lo suyo. El código propio fue MIT hasta el commit `c42d1d1` y es GPL-3.0 desde que se incorporaron Maia-3 y Stockfish (GPL-3.0), porque la app los distribuye junto a su código:
+Copyright (c) 2026 Onto-studio. Son varias licencias, cada una para lo suyo. El código propio fue MIT hasta el commit `c42d1d1` y es GPL-3.0 desde que se incorporaron Maia-3 y Stockfish (GPL-3.0), porque la app los distribuye junto a su código:
 
 | Qué | Licencia | Archivo |
 | --- | --- | --- |
