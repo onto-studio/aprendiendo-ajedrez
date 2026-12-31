@@ -101,3 +101,26 @@
 }
 /* Apaisado: tres filas del alto de su contenido y una cuarta que se lleva el resto, para que el tablero ocupe todo el alto aunque haya poco texto al lado. */
 @media (min-aspect-ratio: 11/10) { .herr-con-tablero.primos-partida { grid-template-rows: repeat(3, min-content) minmax(0, 1fr); } }
+
+/* Computador y tablet apaisada: el tablero grande y al centro de la pantalla, el primo pegado a su derecha, y debajo el estado con los botones.
+   Las dos columnas de los lados miden lo mismo, así el tablero queda al medio. */
+@media (min-aspect-ratio: 11/10) and (min-height: 481px) {
+  .app[data-diapositiva="primos-partida"][data-diapositiva] {
+    --lado-primo: clamp(220px, 24vw, 340px);
+    --tablero-partida: min(calc(100dvh - 160px), calc(100vw - 2 * var(--lado-primo) - 40px), 760px);
+    grid-template-columns: minmax(0, 1fr) calc(var(--tablero-partida) + 20px) minmax(0, 1fr);
+    grid-template-rows: auto minmax(0, 1fr);
+    grid-template-areas: "barra barra barra" ". escena guia";
+  }
+  .app[data-diapositiva="primos-partida"] .guia { justify-self: start; width: 100%; max-width: var(--lado-primo); padding: 0; }
+  .herr.herr-con-tablero.primos-partida { display: flex; flex-flow: row wrap; justify-content: center; align-content: flex-start; align-items: center; gap: 10px 16px; }
+  .herr.herr-con-tablero.primos-partida > .herr-tablero { order: -1; flex: none; width: var(--tablero-partida); height: var(--tablero-partida); margin-inline: calc((100% - var(--tablero-partida)) / 2); container-type: normal; }
+  .herr.primos-partida .tablero { width: 100%; }
+  /* Estado y botones comparten una fila (el estado en dos renglones) para que el tablero se quede con el alto; al terminar, el estado sobra. */
+  .herr.herr-con-tablero.primos-partida { padding-bottom: 6px; }
+  .primos-partida .herr-estado { flex: 1 1 0; min-width: 0; max-width: 250px; font-size: 0.95rem; line-height: 1.25; }
+  .primos-partida:has(> .primos-final:not([hidden])) > .herr-estado { display: none; }
+  .primos-partida .primos-final { flex-direction: row; flex-wrap: wrap; justify-content: center; }
+  .primos-partida .primos-final .primo-cita { display: none; }
+  .primos-partida .primos-nota { flex-basis: 100%; }
+}
